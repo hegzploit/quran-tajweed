@@ -1,0 +1,397 @@
+{
+  "id": "dar-al-maarifa-tahfeez",
+  "name": {
+    "ar": "مصحف التجويد والتحفيظ — دار المعرفة",
+    "en": "Tajweed and Memorisation Mushaf — Dar al-Maʿrifa, Damascus"
+  },
+  "riwayah": "hafs-an-asim",
+  "corpusVersion": "0.4.2",
+  "source": "sources/dar-al-maarifa-tahfeez.md",
+  "printed": [
+    "ar"
+  ],
+  "classes": [
+    {
+      "id": "madd-lazim",
+      "label": {
+        "ar": "مدّ ٦ حركات لزوماً",
+        "en": "Necessary madd, 6 counts"
+      },
+      "color": "#c73754",
+      "priority": 0,
+      "hukums": [
+        "madd-lazim-kalimi-muthaqqal",
+        "madd-lazim-kalimi-mukhaffaf",
+        "madd-lazim-harfi"
+      ],
+      "audit": "audit/dar-al-maarifa-tahfeez.json#madd-lazim"
+    },
+    {
+      "id": "madd-wajib",
+      "label": {
+        "ar": "مدّواجب ٤ أو ٥ حركات",
+        "en": "Obligatory madd, 4 or 5 counts"
+      },
+      "color": "#fe3242",
+      "priority": 1,
+      "hukums": [
+        "madd-muttasil",
+        "madd-munfasil",
+        "madd-silah-kubra"
+      ],
+      "marks": true,
+      "audit": "audit/dar-al-maarifa-tahfeez.json#madd-wajib"
+    },
+    {
+      "id": "madd-jaiz",
+      "label": {
+        "ar": "مدّ ٢ أو ٤ أو ٦ جوازاً",
+        "en": "Permissible madd, 2, 4 or 6 counts"
+      },
+      "color": "#fb6c4d",
+      "priority": 2,
+      "hukums": [
+        "madd-arid-lissukoon"
+      ],
+      "audit": "audit/dar-al-maarifa-tahfeez.json#madd-jaiz"
+    },
+    {
+      "id": "madd-2",
+      "label": {
+        "ar": "مدّ حركتان",
+        "en": "Madd of 2 counts"
+      },
+      "color": "#fca045",
+      "priority": 3,
+      "hukums": [
+        "madd-tabee-kalimi",
+        "madd-silah-sughra"
+      ],
+      "letters": [
+        "ٰ",
+        "ۥ",
+        "ۦ"
+      ],
+      "exceptLetters": [
+        "ى"
+      ],
+      "marks": true,
+      "audit": "audit/dar-al-maarifa-tahfeez.json#madd-2",
+      "rules": [
+        "madd-tabee-kalimi.1",
+        "madd-tabee-kalimi.2",
+        "madd-tabee-kalimi.3"
+      ]
+    },
+    {
+      "id": "madd-2-ya",
+      "label": {
+        "ar": "مدّ حركتان",
+        "en": "Madd of 2 counts"
+      },
+      "color": "#fca045",
+      "priority": 4,
+      "rules": [
+        "madd-tabee-kalimi.1"
+      ],
+      "target": "focus-marks",
+      "letters": [
+        "ى"
+      ],
+      "exceptWordEnd": true,
+      "marks": true,
+      "audit": "audit/dar-al-maarifa-tahfeez.json#madd-2-ya"
+    },
+    {
+      "id": "silent-ya",
+      "label": {
+        "ar": "ادغام ، ومالا يُلفَظ",
+        "en": "Idghām, and letters not pronounced"
+      },
+      "color": "#a5a3a4",
+      "priority": 5,
+      "rules": [
+        "madd-tabee-kalimi.1"
+      ],
+      "letters": [
+        "ى"
+      ],
+      "exceptWordEnd": true,
+      "audit": "audit/dar-al-maarifa-tahfeez.json#silent-ya"
+    },
+    {
+      "id": "madd-2-waw",
+      "label": {
+        "ar": "مدّ حركتان",
+        "en": "Madd of 2 counts"
+      },
+      "color": "#fca045",
+      "priority": 6,
+      "rules": [
+        "silent-letter.2"
+      ],
+      "target": "focus-marks",
+      "marks": true,
+      "audit": "audit/dar-al-maarifa-tahfeez.json#madd-2-waw"
+    },
+    {
+      "id": "silent-al",
+      "label": {
+        "ar": "ادغام ، ومالا يُلفَظ",
+        "en": "Idghām, and letters not pronounced"
+      },
+      "color": "#a5a3a4",
+      "priority": 7,
+      "hukums": [
+        "laam-shamsiyyah"
+      ],
+      "target": "focus",
+      "audit": "audit/dar-al-maarifa-tahfeez.json#silent-al"
+    },
+    {
+      "id": "silent",
+      "label": {
+        "ar": "ادغام ، ومالا يُلفَظ",
+        "en": "Idghām, and letters not pronounced"
+      },
+      "color": "#a5a3a4",
+      "priority": 8,
+      "hukums": [
+        "silent-letter"
+      ],
+      "rules": [
+        "suqut-hamzat-al-wasl.1",
+        "silent-letter.2"
+      ],
+      "audit": "audit/dar-al-maarifa-tahfeez.json#silent"
+    },
+    {
+      "id": "idgham",
+      "label": {
+        "ar": "ادغام ، ومالا يُلفَظ",
+        "en": "Idghām, and letters not pronounced"
+      },
+      "color": "#a5a3a4",
+      "priority": 9,
+      "hukums": [
+        "idgham-bi-ghunnah-noon",
+        "idgham-bila-ghunnah-noon"
+      ],
+      "target": "focus-first",
+      "audit": "audit/dar-al-maarifa-tahfeez.json#idgham"
+    },
+    {
+      "id": "idgham-tanween",
+      "label": {
+        "ar": "ادغام ، ومالا يُلفَظ",
+        "en": "Idghām, and letters not pronounced"
+      },
+      "color": "#a5a3a4",
+      "priority": 17,
+      "hukums": [
+        "idgham-bi-ghunnah-tanween",
+        "idgham-bila-ghunnah-tanween"
+      ],
+      "target": "focus-first",
+      "marks": true,
+      "audit": "audit/dar-al-maarifa-tahfeez.json#idgham-tanween"
+    },
+    {
+      "id": "idgham-mutajanisain",
+      "label": {
+        "ar": "ادغام ، ومالا يُلفَظ",
+        "en": "Idghām, and letters not pronounced"
+      },
+      "color": "#a5a3a4",
+      "priority": 20,
+      "rules": [
+        "mutamathilain-idgham-kamil.32",
+        "mutamathilain-idgham-kamil.33",
+        "mutamathilain-idgham-kamil.34",
+        "mutamathilain-idgham-kamil.35",
+        "mutamathilain-idgham-kamil.36",
+        "mutamathilain-idgham-kamil.37"
+      ],
+      "target": "focus-first",
+      "audit": "audit/dar-al-maarifa-tahfeez.json#idgham-mutajanisain"
+    },
+    {
+      "id": "ghunnah",
+      "label": {
+        "ar": "إخفاء، ومواقع الغُنَّة (حركتان)",
+        "en": "Ikhfāʾ and ghunnah (2 counts)"
+      },
+      "color": "#5e996e",
+      "priority": 10,
+      "hukums": [
+        "ikhfa-haqiqi-noon",
+        "ikhfa-shafawi-meem",
+        "noon-mushaddadah",
+        "meem-mushaddadah"
+      ],
+      "audit": "audit/dar-al-maarifa-tahfeez.json#ghunnah"
+    },
+    {
+      "id": "ghunnah-iqlab",
+      "label": {
+        "ar": "إخفاء، ومواقع الغُنَّة (حركتان)",
+        "en": "Ikhfāʾ and ghunnah (2 counts)"
+      },
+      "color": "#5e996e",
+      "priority": 11,
+      "hukums": [
+        "iqlab-noon"
+      ],
+      "target": "focus-marks",
+      "marks": true,
+      "audit": "audit/dar-al-maarifa-tahfeez.json#ghunnah-iqlab"
+    },
+    {
+      "id": "iqlab",
+      "label": {
+        "ar": "ادغام ، ومالا يُلفَظ",
+        "en": "Idghām, and letters not pronounced"
+      },
+      "color": "#a5a3a4",
+      "priority": 12,
+      "hukums": [
+        "iqlab-noon"
+      ],
+      "audit": "audit/dar-al-maarifa-tahfeez.json#iqlab"
+    },
+    {
+      "id": "ghunnah-idgham",
+      "label": {
+        "ar": "إخفاء، ومواقع الغُنَّة (حركتان)",
+        "en": "Ikhfāʾ and ghunnah (2 counts)"
+      },
+      "color": "#5e996e",
+      "priority": 13,
+      "hukums": [
+        "idgham-bi-ghunnah-noon",
+        "idgham-bi-ghunnah-tanween",
+        "idgham-shafawi-meem"
+      ],
+      "target": "focus-last",
+      "audit": "audit/dar-al-maarifa-tahfeez.json#ghunnah-idgham"
+    },
+    {
+      "id": "raa-tafkheem",
+      "label": {
+        "ar": "تفخيم",
+        "en": "Tafkhīm"
+      },
+      "color": "#49759c",
+      "priority": 14,
+      "hukums": [
+        "raa-tafkheem"
+      ],
+      "audit": "audit/dar-al-maarifa-tahfeez.json#raa-tafkheem"
+    },
+    {
+      "id": "tafkheem",
+      "label": {
+        "ar": "تفخيم",
+        "en": "Tafkhīm"
+      },
+      "color": "#49759c",
+      "priority": 18,
+      "hukums": [
+        "tafkheem-rank-1-tahhan",
+        "tafkheem-rank-2-tahhan",
+        "tafkheem-rank-3-relative-tahhan",
+        "tafkheem-rank-4-jazari"
+      ],
+      "target": "focus",
+      "audit": "audit/dar-al-maarifa-tahfeez.json#tafkheem"
+    },
+    {
+      "id": "qalqalah",
+      "label": {
+        "ar": "قلقلة",
+        "en": "Qalqalah"
+      },
+      "color": "#069be4",
+      "priority": 15,
+      "hukums": [
+        "qalqalah-sughra",
+        "qalqalah-mutatarrifa",
+        "qalqalah-kubra"
+      ],
+      "audit": "audit/dar-al-maarifa-tahfeez.json#qalqalah"
+    },
+    {
+      "id": "ghunnah-tanween",
+      "label": {
+        "ar": "إخفاء، ومواقع الغُنَّة (حركتان)",
+        "en": "Ikhfāʾ and ghunnah (2 counts)"
+      },
+      "color": "#5e996e",
+      "priority": 16,
+      "hukums": [
+        "ikhfa-haqiqi-tanween"
+      ],
+      "marks": true,
+      "audit": "audit/dar-al-maarifa-tahfeez.json#ghunnah-tanween"
+    },
+    {
+      "id": "ghunnah-iqlab-tanween",
+      "label": {
+        "ar": "إخفاء، ومواقع الغُنَّة (حركتان)",
+        "en": "Ikhfāʾ and ghunnah (2 counts)"
+      },
+      "color": "#5e996e",
+      "priority": 19,
+      "hukums": [
+        "iqlab-tanween"
+      ],
+      "target": "focus-last",
+      "marks": true,
+      "audit": "audit/dar-al-maarifa-tahfeez.json#ghunnah-iqlab-tanween"
+    }
+  ],
+  "uncoloured": [
+    "tafkheem-rank-1-jazari",
+    "tafkheem-rank-2-jazari",
+    "tafkheem-rank-3-jazari",
+    "tafkheem-rank-5-relative-jazari",
+    "always-tarqeeq",
+    "ikhfa-ghunnah-tarqeeq",
+    "ikhfa-ghunnah-tafkheem",
+    "lam-jalalah-tafkheem",
+    "lam-jalalah-tarqeeq",
+    "raa-tarqeeq",
+    "raa-either-permissible",
+    "alef-tafkheem",
+    "alef-tarqeeq",
+    "mutamathilain-idgham-kamil",
+    "mutamathilain-izhar",
+    "mutajanisain-idgham-naqis",
+    "mutajanisain-ikhfa-shafawi",
+    "izhar-halqi-noon",
+    "izhar-halqi-tanween",
+    "idgham-kamil-noon",
+    "idgham-kamil-tanween",
+    "idgham-naqis-noon",
+    "idgham-naqis-tanween",
+    "izhar-mutlaq",
+    "leen-waw",
+    "leen-yaa",
+    "madd-iwad",
+    "seven-alefs",
+    "seven-alefs-khulf",
+    "madd-badal",
+    "izhar-shafawi-meem",
+    "suqut-hamzat-al-wasl"
+  ],
+  "missing": [
+    {
+      "class": "lam-jalalah-tafkheem",
+      "label": {
+        "ar": "تفخيم لام لفظ الجلالة",
+        "en": "Heavy lām of the word Allah"
+      },
+      "reason": "The print colours the lām of the word Allah in the تفخيم colour after a fatḥah or ḍammah. The corpus rules for it (lam-jalalah-tafkheem) are disabled, so they produce no spans."
+    }
+  ]
+}

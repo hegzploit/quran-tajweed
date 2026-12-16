@@ -2,7 +2,7 @@
 
 Read this before you ship anything that colours text with these rules.
 
-The corpus covers seven topics in depth and says nothing outside them. The
+The corpus covers its topics in depth and says nothing outside them. The
 problem: "nothing" looks exactly like "no rule applies here". A reader who sees
 only these colours will assume that rules the corpus never included simply do
 not exist. For a tool that teaches recitation, that is the more damaging kind
@@ -19,9 +19,13 @@ of mistake.
 | المشددتان | 2 | النون والميم المشددتان |
 | المد | 13 | طبيعي، عوض، صلة صغرى، لين، بدل، واجب متصل، جائز منفصل، **لازم** |
 | القلقلة | 3 | صغرى في وسط الكلمة، متطرفة على حرف ساكن في آخرها، وكبرى على رأس الآية |
+| ما يُكتب ولا يُلفظ | 3 | همزة الوصل في الدرج، اللام الشمسية، الحرف المعلَّم بعلامة الزيادة |
 
-القلقلة and المد اللازم were written for this corpus; the source system did not
-have them. Before المد اللازم was added, the engine had nothing to say about
+القلقلة, المد اللازم and ما يُكتب ولا يُلفظ were written for this corpus; the
+source system did not have them. The last was added so the corpus can colour
+the way printed tajweed mushafs do, which grey out what is written and not
+said; its three ahkam were measured letter by letter against Quran.com's
+markup (`packages/schemes/sources/qurancom.md`). Before المد اللازم was added, the engine had nothing to say about
 الحروف المقطعة — the disjoined letters that open some surahs. Every rule in
 these two areas is flagged `needsReview` until
 a qualified reviewer signs it off, and each is tested against passages whose
@@ -34,6 +38,14 @@ output:
   real, but it falls on the last mīm of the spelled name *mīm*, and the spelled
   name is not in the text. Marking it would mean marking the written mīm, which
   is a different letter.
+
+- **The lām of lafẓ al-jalālah is not marked as اللام الشمسية.** It is
+  covered by `mutamathilain-idgham-kamil.23`. Whether it should *also* count as
+  a lām shamsiyyah is a question of classification on which mushafs differ, and
+  the corpus does not settle it: a scheme that wants it greyed can map that rule.
+- **همزة الوصل at the start of an āyah is not marked.** A reader who begins
+  there pronounces it. One who joins the āyah to the one before drops it, which
+  the text cannot know.
 
 One of them is deliberately less detailed than the classical books:
 

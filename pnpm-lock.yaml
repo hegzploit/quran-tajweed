@@ -31,10 +31,10 @@ importers:
 
   packages/cli:
     dependencies:
-      '@quran.ws/tajwid':
+      '@quran.ws/tajweed':
         specifier: workspace:*
         version: link:../core
-      '@quran.ws/tajwid-rules':
+      '@quran.ws/tajweed-rules':
         specifier: workspace:*
         version: link:../rules
 
@@ -42,7 +42,7 @@ importers:
 
   packages/react:
     dependencies:
-      '@quran.ws/tajwid':
+      '@quran.ws/tajweed':
         specifier: workspace:*
         version: link:../core
     devDependencies:
@@ -54,6 +54,8 @@ importers:
         version: 19.2.8
 
   packages/rules: {}
+
+  packages/schemes: {}
 
 packages:
 

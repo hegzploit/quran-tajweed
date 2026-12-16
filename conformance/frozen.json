@@ -6401,9 +6401,9 @@
    "digest": "126377c2429f9d12"
   },
   "raa-tafkheem.2": {
-   "ayahs": 1060,
-   "occurrences": 1196,
-   "digest": "16895d7139b5a546"
+   "ayahs": 1314,
+   "occurrences": 1527,
+   "digest": "dded2a6eeabd0f5a"
   },
   "raa-tafkheem.3": {
    "ayahs": 1,
@@ -6426,9 +6426,9 @@
    "digest": "b39f2c027df6ac99"
   },
   "raa-tarqeeq.2": {
-   "ayahs": 25,
-   "occurrences": 25,
-   "digest": "a05fbc857b85a1d6"
+   "ayahs": 124,
+   "occurrences": 133,
+   "digest": "d5bc3e0f1f789e29"
   },
   "raa-tarqeeq.3": {
    "ayahs": 0,
@@ -7189,6 +7189,46 @@
    "ayahs": 308,
    "occurrences": 321,
    "digest": "2fe1c962580dfdb6"
+  },
+  "suqut-hamzat-al-wasl.1": {
+   "ayahs": 1872,
+   "occurrences": 2711,
+   "digest": "58ea2f2e83792a9d"
+  },
+  "laam-shamsiyyah.1": {
+   "ayahs": 1924,
+   "occurrences": 2579,
+   "digest": "3c9d873487ff6acd"
+  },
+  "laam-shamsiyyah.2": {
+   "ayahs": 17,
+   "occurrences": 17,
+   "digest": "9c1c7fb381e90ed5"
+  },
+  "laam-shamsiyyah.3": {
+   "ayahs": 1,
+   "occurrences": 1,
+   "digest": "56e7a020ebc3a8ac"
+  },
+  "silent-letter.1": {
+   "ayahs": 2240,
+   "occurrences": 3988,
+   "digest": "cc3c80f129e19067"
+  },
+  "silent-letter.2": {
+   "ayahs": 148,
+   "occurrences": 184,
+   "digest": "d56e38f43c40bfc0"
+  },
+  "suqut-hamzat-al-wasl.2": {
+   "ayahs": 4401,
+   "occurrences": 10541,
+   "digest": "e17fdb902fd6c45b"
+  },
+  "laam-shamsiyyah.4": {
+   "ayahs": 122,
+   "occurrences": 127,
+   "digest": "7ef253d5e040c22c"
   }
  }
 }

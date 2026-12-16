@@ -1,16 +1,16 @@
-# @quran.ws/tajwid-rules
+# @quran.ws/tajweed-rules
 
-The tajweed rule corpus: **7 topics → 28 categories → 60 ahkam → 189 rules**, for the riwayah of **Hafs ʿan ʿĀsim**.
+The tajweed rule corpus: **8 topics → 31 categories → 63 ahkam → 197 rules**, for the riwayah of **Hafs ʿan ʿĀsim**.
 
 This package is data only. It has no dependencies and no code. The engine that
-runs it lives in [`@quran.ws/tajwid`](../core).
+runs it lives in [`@quran.ws/tajweed`](../core).
 
 ```bash
-npm install @quran.ws/tajwid-rules
+npm install @quran.ws/tajweed-rules
 ```
 
 ```js
-import corpus from '@quran.ws/tajwid-rules'
+import corpus from '@quran.ws/tajweed-rules'
 
 corpus.riwayah // 'hafs-an-asim'
 corpus.rules.filter((rule) => rule.status === 'stable').length // 166

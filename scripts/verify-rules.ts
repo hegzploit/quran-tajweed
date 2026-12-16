@@ -129,6 +129,75 @@ const EXPECTATIONS: readonly Expectation[] = [
     avoids: ['1:1', '1:2'],
     why: 'ٱلضَّآلِّينَ، ٱلۡحَآقَّةُ، ٱلطَّآمَّةُ، ٱلصَّآخَّةُ، دَآبَّةٍ — ألف مدية يليها حرف مشدد',
   },
+  // The totals below were measured against Quran.com's tajweed markup, letter by
+  // letter over the whole mushaf (scripts/audit-scheme-qurancom.ts), not only
+  // counted here: every place one source marks and the other does not is
+  // accounted for in packages/schemes/sources/qurancom.md.
+  {
+    rule: 'suqut-hamzat-al-wasl.1',
+    matches: ['2:3', '2:4'],
+    // 1:7 and 2:2 have hamzat al-wasl only at the start of a word (.2).
+    avoids: ['1:7', '2:2', '2:15'],
+    exactlyOccurrences: 2711,
+    why: 'بِٱلۡغَيۡبِ، وَٱلَّذِينَ — همزة وصل بعد حرف متصل بها في الكلمة، فتسقط في الدرج',
+  },
+  {
+    rule: 'suqut-hamzat-al-wasl.2',
+    matches: ['1:7', '2:2'],
+    // 2:15 opens with ٱللَّهُ and has no other hamzat al-wasl: at the start of
+    // an āyah the reciter begins there, and the hamzah is pronounced. 2:4 has
+    // only وَٱلَّذِينَ, inside a word (.1).
+    avoids: ['2:15', '1:5', '2:4'],
+    // With .1, the 13,252 places the single rule matched before the split.
+    exactlyOccurrences: 10541,
+    why: 'صِرَٰطَ ٱلَّذِينَ — همزة وصل في أول الكلمة بعد كلمة قبلها، فتسقط في الدرج',
+  },
+  {
+    rule: 'laam-shamsiyyah.4',
+    // فَلِلذَّكَرِ مِثۡلُ حَظِّ ٱلۡأُنثَيَيۡنِ — the hamzat al-waṣl is dropped from the
+    // writing after lām al-jarr, and the lām of al still merges into the dhāl.
+    matches: ['4:176', '2:83'],
+    // ٱلۡحَمۡدُ لِلَّهِ: lām al-jarr on lafẓ al-jalālah, not a lām al-taʿrīf before a shamsī letter.
+    avoids: ['1:2'],
+    exactlyOccurrences: 127,
+    why: 'لِلذَّكَرِ، لِلنَّاسِ — لام التعريف بعد لام الجر وقبل حرف شمسي، تُكتب ولا تُلفظ',
+  },
+  {
+    rule: 'laam-shamsiyyah.1',
+    matches: ['1:1', '1:7'],
+    // قُلۡ هُوَ ٱللَّهُ أَحَدٌ: the lām of lafẓ al-jalālah is not counted here.
+    avoids: ['112:1'],
+    exactlyOccurrences: 2579,
+    why: 'ٱلرَّحۡمَٰنِ، ٱلضَّآلِّينَ — لام التعريف قبل حرف شمسي',
+  },
+  {
+    rule: 'laam-shamsiyyah.2',
+    matches: ['2:225', '2:159'],
+    avoids: ['112:1', '1:1'],
+    exactlyOccurrences: 17,
+    why: 'بِٱللَّغۡوِ، ٱللَّٰعِنُونَ — لام التعريف قبل لام مشددة، دون لفظ الجلالة',
+  },
+  {
+    rule: 'laam-shamsiyyah.3',
+    matches: ['62:11'],
+    exactlyOccurrences: 1,
+    why: 'ٱللَّهۡوِ — الموضع الوحيد',
+  },
+  {
+    rule: 'silent-letter.1',
+    matches: ['2:5', '2:6', '2:259', '3:144'],
+    avoids: ['1:1', '1:7'],
+    exactlyOccurrences: 3988,
+    why: 'أُوْلَٰٓئِكَ، كَفَرُواْ، مِاْئَةَ، أَفَإِيْن — حرف عليه علامة الزيادة',
+  },
+  {
+    rule: 'silent-letter.2',
+    matches: ['2:3', '2:43'],
+    // ٱلسَّمَٰوَٰتِ: the wāw carries a fatḥa and is pronounced.
+    avoids: ['2:33'],
+    exactlyOccurrences: 184,
+    why: 'ٱلصَّلَوٰةَ، ٱلزَّكَوٰةَ — واو مرسومة مكان الألف',
+  },
   {
     rule: 'madd-lazim-kalimi-mukhaffaf.1',
     matches: ['10:51', '10:91'],

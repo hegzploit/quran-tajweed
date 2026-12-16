@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://quran.ws/schema/tajweed-scheme-0.1.json",
+  "title": "Tajweed Mushaf Colour Scheme",
+  "description": "The colour legend of one printed tajweed mushaf, mapped onto the ahkam of @quran.ws/tajweed-rules. Every hukum of the corpus is either in a class or listed as uncoloured.",
+  "type": "object",
+  "required": ["id", "name", "riwayah", "corpusVersion", "source", "printed", "classes", "uncoloured"],
+  "additionalProperties": false,
+  "$defs": {
+    "label": {
+      "type": "object",
+      "required": ["ar"],
+      "additionalProperties": { "type": "string" },
+      "properties": { "ar": { "type": "string", "minLength": 1 } }
+    },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" }
+  },
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": { "$ref": "#/$defs/id" },
+    "name": { "$ref": "#/$defs/label" },
+    "riwayah": { "const": "hafs-an-asim" },
+    "corpusVersion": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$",
+      "description": "The corpus version the mapping was audited against."
+    },
+    "source": {
+      "type": "string",
+      "description": "Path, relative to the package, of the record of the copy this scheme was taken from."
+    },
+    "printed": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^[a-z]{2,3}$" },
+      "uniqueItems": true,
+      "description": "The languages the print's legend is written in. Every class label carries these keys, quoted exactly from the print; any other key is ours. Empty when the source has no printed legend."
+    },
+    "classes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label", "color", "priority"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "label": {
+            "$ref": "#/$defs/label",
+            "description": "The legend entry, quoted exactly as the mushaf prints it."
+          },
+          "color": {
+            "type": "string",
+            "pattern": "^#[0-9a-f]{6}$",
+            "description": "Sampled from the print, lower-case hex."
+          },
+          "priority": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Lower wins where two classes meet on one letter. Unique within a scheme."
+          },
+          "hukums": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+          "rules": {
+            "type": "array",
+            "items": { "type": "string" },
+            "uniqueItems": true,
+            "description": "Single rules, for a hukum the mushaf splits. Wins over hukums."
+          },
+          "target": { "enum": ["focus", "span", "focus-first", "focus-last", "focus-marks", "focus-from-previous", "span-from-previous"] },
+          "letters": {
+            "description": "Draw a span only where its letters, marks included, hold one of these characters.",
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^.$" }
+          },
+          "exceptLetters": {
+            "description": "Do not draw a span where its letters, marks included, hold one of these characters.",
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": { "type": "string", "pattern": "^.$" }
+          },
+          "exceptWordEnd": {
+            "description": "Do not draw a span whose letter ends its word, waqf signs aside: the ى of فَسَوَّىٰهُنَّ but not of عَلَىٰ.",
+            "type": "boolean"
+          },
+          "marks": {
+            "description": "Colour marks apart from their letter: where the target holds only marks (the dagger alef of ذَٰلِكَ), only those marks and the marks after them on the letter are drawn in this class.",
+            "type": "boolean"
+          },
+          "audit": { "type": "string" }
+        }
+      }
+    },
+    "uncoloured": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true,
+      "description": "Ahkam this mushaf does not colour, each listed on purpose."
+    },
+    "missing": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["class", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "class": { "type": "string" },
+          "label": { "$ref": "#/$defs/label" },
+          "reason": { "type": "string" }
+        }
+      }
+    }
+  }
+}

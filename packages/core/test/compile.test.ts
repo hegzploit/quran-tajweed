@@ -30,6 +30,7 @@ const BA = '\u{0628}'
 const TA = '\u{062A}'
 const NOON = '\u{0646}'
 const HA = '\u{0647}'
+const RA = '\u{0631}'
 const LAM = '\u{0644}'
 
 /** Compiles a pattern and reports what it finds in normalised text. */
@@ -64,6 +65,14 @@ describe('parsing', () => {
 
   it('reads a run of tatweel as a wildcard letter', () => {
     expect(parseGroup(TATWEEL.repeat(6) + FATHA)).toEqual([`.${FATHA}`])
+  })
+
+  it('reads tatweel after a mark as carrying it on, not as a second letter', () => {
+    // raa-tafkheem.2 writes its ḍammah as ـــُـــ. Read as a letter, a ḍammah and
+    // another letter, it missed every رۡ straight after a ḍammah (تُرۡجَعُونَ).
+    expect(parseGroup(`[${TATWEEL.repeat(5)}${DAMMA}${TATWEEL.repeat(5)} ${TATWEEL}${FATHA}]`)).toEqual([`.${DAMMA}`, `.${FATHA}`])
+    expect(findIn(`[${TATWEEL.repeat(5)}${DAMMA}${TATWEEL.repeat(5)}] + ر${SUKOON}`, TA + DAMMA + RA + SUKOON)).toHaveLength(1)
+    expect(findIn(`[${TATWEEL.repeat(5)}${DAMMA}${TATWEEL.repeat(5)}] + ر${SUKOON}`, TA + DAMMA + BA + RA + SUKOON)).toHaveLength(0)
   })
 })
 

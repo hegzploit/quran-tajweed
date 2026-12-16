@@ -25,6 +25,10 @@ jobs:
       - name: Validate the rule corpus
         run: pnpm rules:validate
 
+      - name: Validate the mushaf colour schemes against the corpus
+        # Every hukum must be placed in every scheme: in a class, or uncoloured.
+        run: pnpm schemes:validate
+
       - name: Audit rule descriptions against their patterns
         run: pnpm rules:audit
 

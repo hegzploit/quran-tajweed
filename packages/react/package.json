@@ -1,6 +1,6 @@
 {
-  "name": "@quran.ws/tajwid-react",
-  "version": "0.1.0",
+  "name": "@quran.ws/tajweed-react",
+  "version": "0.2.0",
   "description": "React components for rendering Quranic text with its tajweed rulings marked.",
   "license": "MIT",
   "publishConfig": {
@@ -15,7 +15,7 @@
   "files": ["dist/", "README.md"],
   "scripts": { "build": "tsc -p tsconfig.json" },
   "peerDependencies": { "react": ">=18" },
-  "dependencies": { "@quran.ws/tajwid": "workspace:*" },
+  "dependencies": { "@quran.ws/tajweed": "workspace:*" },
   "devDependencies": { "@types/react": "^19.0.1", "react": "^19.0.0" },
   "repository": {
     "type": "git",

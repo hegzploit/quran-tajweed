@@ -349,3 +349,31 @@ Each addition is the ruling the rule already gives the same tanween on an
 undoubled letter: the Jazariyyah gives tanween one ruling with the sakin noon
 («وحكم تنوين ونون يلفى ... إظهار ادغام وقلب اخفا»), and a shadda on the letter
 that carries it does not change what follows it.
+
+## A rāʾ sākinah after a ḍammah was not read as heavy
+
+`raa-tafkheem.2` writes its letters as `ـــــــَ`, `ـــــــُـــــــ`, `ـــَّـــ` and
+`ـــــُّـــــ`: a letter and its vowel, the tatweel on both sides only carrying the
+mark. The group compiler read a run of tatweel anywhere as a wildcard letter, so
+`ـــُـــ` became a letter, a ḍammah, *and another letter*. A rāʾ straight after a
+ḍammah (تُرۡجَعُونَ، فَٱنصُرۡنَا، ٱلۡقُرۡءَانِ) was missed, and a rāʾ two letters
+after one was claimed: أُمِرۡتُ came out heavy though its rāʾ follows a kasrah.
+`raa-tarqeeq.2` had the same fault on the kasrah side: لِفِرۡعَوۡنَ matched, but
+بِقُرۡءَانٍ was claimed light.
+
+The compiler now drops a run of tatweel that follows a mark, as it already did
+before a closing bracket. No pattern changed. Both editions move the same way:
+
+| | Was | Now | Added | Removed |
+|---|---|---|---|---|
+| `raa-tafkheem.2` | 1,196 | 1,527 | 351 | 20 |
+| `raa-tarqeeq.2` | 25 | 133 | 118 | 10 |
+
+The removed spans are the misreadings above, or the same rāʾ found from a
+different start. One heavy rāʾ is lost: لَّٱرۡتَابَ (29:48) was claimed only because
+the stray wildcard stepped over its hamzat al-waṣl. A rāʾ after hamzat al-waṣl
+is `raa-tafkheem.4`, which stays disabled until the notation can name that
+letter; وَٱرۡحَمۡنَآ (2:286) is the same case and was never claimed.
+
+Found by reading the Dār al-Maʿrifa muṣḥaf against its colour scheme: the print
+colours every one of these rāʾs.

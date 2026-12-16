@@ -71,6 +71,11 @@
       .mark:hover { background: color-mix(in srgb, currentColor 12%, transparent); }
       #summary { color: var(--muted); font-size: 0.875rem; margin-top: 0.75rem; }
       #topics { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+      #legend { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem 1rem; padding: 0; margin: 0.75rem 0 0; font-size: 0.875rem; }
+      #legend li { display: inline-flex; align-items: center; gap: 0.35rem; }
+      #legend .swatch { width: 0.75rem; height: 0.75rem; border-radius: 2px; display: inline-block; }
+      #legend .gap { color: var(--muted); }
+      #legend .gap .swatch { border: 1px dashed currentColor; }
       .chip {
         display: inline-flex; align-items: center; gap: 0.4rem;
         border: 1px solid var(--line); border-radius: 999px;
@@ -131,7 +136,7 @@
           Pick an ayah and see which tajweed rules apply to it, and exactly where.
           Click a marked stretch for the ruling behind it.
           Everything — the corpus, the engine and the text — runs in this page, so nothing is sent anywhere and it works offline.
-          The corpus covers seven topics and is silent outside them, so no match means no <em>modelled</em> rule matched.
+          The corpus covers a fixed set of topics and is silent outside them, so no match means no <em>modelled</em> rule matched.
         </p>
       </header>
 
@@ -143,7 +148,13 @@
         </div>
         <div class="controls">
           <label><input type="checkbox" id="overlapping" /> show overlapping rulings</label>
+          <label>Colours
+            <select id="scheme" aria-label="Colour scheme">
+              <option value="">by topic</option>
+            </select>
+          </label>
         </div>
+        <ul id="legend" hidden></ul>
       </div>
 
       <div class="panel">
@@ -174,7 +185,7 @@
       <div class="panel" id="details"></div>
 
       <footer>
-        Built from <code>@quran.ws/tajwid-rules</code> and <code>@quran.ws/tajwid</code>.
+        Built from <code>@quran.ws/tajweed-rules</code> and <code>@quran.ws/tajweed</code>.
         Rules marked “awaiting reviewer sign-off” have been verified against the text but not signed off by a qualified reviewer.
       </footer>
     </div>

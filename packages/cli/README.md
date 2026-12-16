@@ -1,9 +1,9 @@
-# @quran.ws/tajwid-cli
+# @quran.ws/tajweed-cli
 
 ```bash
-npx @quran.ws/tajwid-cli rules qalqalah
-npx @quran.ws/tajwid-cli explain madd-lazim-harfi.1
-npx @quran.ws/tajwid-cli gaps
+npx @quran.ws/tajweed-cli rules qalqalah
+npx @quran.ws/tajweed-cli explain madd-lazim-harfi.1
+npx @quran.ws/tajweed-cli gaps
 ```
 
 The CLI does two kinds of thing.

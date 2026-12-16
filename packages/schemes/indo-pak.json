@@ -1,0 +1,185 @@
+{
+  "id": "indo-pak",
+  "name": {
+    "ar": "المصحف الهندي الباكستاني الملوّن، ثلاثة عشر سطرًا — لفظ نور",
+    "en": "13 Line Script Colour Coded Tajweed Rules — Lafz-e-Noor"
+  },
+  "riwayah": "hafs-an-asim",
+  "corpusVersion": "0.4.2",
+  "source": "sources/indo-pak.md",
+  "printed": [
+    "en",
+    "ur"
+  ],
+  "classes": [
+    {
+      "id": "qalqala",
+      "label": {
+        "ar": "قلقلة",
+        "en": "QALQALA",
+        "ur": "قلقلہ"
+      },
+      "color": "#ef171f",
+      "priority": 0,
+      "hukums": [
+        "qalqalah-sughra",
+        "qalqalah-kubra",
+        "qalqalah-mutatarrifa"
+      ],
+      "audit": "audit/indo-pak.json#qalqala"
+    },
+    {
+      "id": "idghaam",
+      "label": {
+        "ar": "إدغام",
+        "en": "IDGHAAM",
+        "ur": "ادغام"
+      },
+      "color": "#007e39",
+      "priority": 1,
+      "hukums": [
+        "idgham-bi-ghunnah-noon",
+        "idgham-bi-ghunnah-tanween"
+      ],
+      "rules": [
+        "mutamathilain-idgham-kamil.25",
+        "mutamathilain-idgham-kamil.26",
+        "mutamathilain-idgham-kamil.27",
+        "mutamathilain-idgham-kamil.28"
+      ],
+      "target": "span-from-previous",
+      "audit": "audit/indo-pak.json#idghaam"
+    },
+    {
+      "id": "idghaam-meem-saakin",
+      "label": {
+        "ar": "إدغام الميم الساكنة",
+        "en": "IDGHAAM MEEM SAAKIN",
+        "ur": "ادغام میم ساکن"
+      },
+      "color": "#99cc33",
+      "priority": 2,
+      "hukums": [
+        "idgham-shafawi-meem"
+      ],
+      "target": "span",
+      "audit": "audit/indo-pak.json#idghaam-meem-saakin"
+    },
+    {
+      "id": "ikhfa-meem-saakin",
+      "label": {
+        "ar": "إخفاء الميم الساكنة",
+        "en": "IKHFA MEEM SAAKIN",
+        "ur": "اخفاء میم ساکن"
+      },
+      "color": "#ff0099",
+      "priority": 3,
+      "hukums": [
+        "ikhfa-shafawi-meem"
+      ],
+      "target": "span",
+      "audit": "audit/indo-pak.json#ikhfa-meem-saakin"
+    },
+    {
+      "id": "ikhfa",
+      "label": {
+        "ar": "إخفاء",
+        "en": "IKHFA",
+        "ur": "اخفاء"
+      },
+      "color": "#0099cc",
+      "priority": 4,
+      "hukums": [
+        "ikhfa-haqiqi-noon",
+        "ikhfa-haqiqi-tanween"
+      ],
+      "target": "span-from-previous",
+      "audit": "audit/indo-pak.json#ikhfa"
+    },
+    {
+      "id": "ghunna",
+      "label": {
+        "ar": "غنة",
+        "en": "GHUNNA",
+        "ur": "غنہ"
+      },
+      "color": "#f78322",
+      "priority": 5,
+      "hukums": [
+        "noon-mushaddadah",
+        "meem-mushaddadah"
+      ],
+      "target": "focus-from-previous",
+      "audit": "audit/indo-pak.json#ghunna"
+    },
+    {
+      "id": "qalb",
+      "label": {
+        "ar": "قلب",
+        "en": "QALB",
+        "ur": "اقلاب"
+      },
+      "color": "#333399",
+      "priority": 6,
+      "hukums": [
+        "iqlab-noon",
+        "iqlab-tanween"
+      ],
+      "target": "span-from-previous",
+      "audit": "audit/indo-pak.json#qalb"
+    }
+  ],
+  "uncoloured": [
+    "tafkheem-rank-1-jazari",
+    "tafkheem-rank-2-jazari",
+    "tafkheem-rank-3-jazari",
+    "tafkheem-rank-4-jazari",
+    "tafkheem-rank-5-relative-jazari",
+    "tafkheem-rank-1-tahhan",
+    "tafkheem-rank-2-tahhan",
+    "tafkheem-rank-3-relative-tahhan",
+    "always-tarqeeq",
+    "ikhfa-ghunnah-tarqeeq",
+    "ikhfa-ghunnah-tafkheem",
+    "lam-jalalah-tafkheem",
+    "lam-jalalah-tarqeeq",
+    "raa-tafkheem",
+    "raa-tarqeeq",
+    "raa-either-permissible",
+    "alef-tafkheem",
+    "alef-tarqeeq",
+    "mutamathilain-idgham-kamil",
+    "mutamathilain-izhar",
+    "mutajanisain-idgham-naqis",
+    "mutajanisain-ikhfa-shafawi",
+    "izhar-halqi-noon",
+    "izhar-halqi-tanween",
+    "idgham-bila-ghunnah-noon",
+    "idgham-bila-ghunnah-tanween",
+    "idgham-kamil-noon",
+    "idgham-kamil-tanween",
+    "idgham-naqis-noon",
+    "idgham-naqis-tanween",
+    "izhar-mutlaq",
+    "madd-tabee-kalimi",
+    "leen-waw",
+    "leen-yaa",
+    "madd-iwad",
+    "madd-silah-sughra",
+    "seven-alefs",
+    "seven-alefs-khulf",
+    "madd-badal",
+    "madd-muttasil",
+    "madd-munfasil",
+    "madd-silah-kubra",
+    "izhar-shafawi-meem",
+    "madd-lazim-kalimi-muthaqqal",
+    "madd-lazim-kalimi-mukhaffaf",
+    "madd-lazim-harfi",
+    "madd-arid-lissukoon",
+    "suqut-hamzat-al-wasl",
+    "laam-shamsiyyah",
+    "silent-letter"
+  ],
+  "missing": []
+}
