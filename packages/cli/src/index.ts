@@ -10,12 +10,14 @@
  * in.
  */
 
-import { readFileSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
+import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 
 import corpus from '@quran.ws/tajweed-rules' with { type: 'json' }
 import {
   Tajweed,
+  drawEdition,
   editionDigest,
   orderedReferences,
   resolveOverlaps,
@@ -25,6 +27,7 @@ import {
   type Corpus,
   type Edition,
   type Rule,
+  type Scheme,
   type Span,
 } from '@quran.ws/tajweed'
 
@@ -37,6 +40,9 @@ const USAGE = `tajweed — rule-driven tajweed for Quranic text
   tajweed gaps                       rules the notation cannot express yet, grouped
   tajweed annotate [options]         report where rules apply in a piece of text
   tajweed verify --edition <file>    check an edition against the shipped annotations
+  tajweed draws --edition <file> --scheme <id|file> --out <file>
+                                     write a scheme's colouring of an edition, word by word,
+                                     for a renderer such as quran-engine
 
 Options for annotate:
   --text <text>        analyse this text
@@ -306,6 +312,37 @@ async function commandVerify(options: Options): Promise<void> {
   console.log(`\nMatches the corpus riwayah. Compare the sha256 against an annotation set's edition.sha256.`)
 }
 
+/** A scheme by its id in @quran.ws/tajweed-schemes, or a scheme file of your own. */
+function readScheme(idOrPath: string): Scheme {
+  let path = resolve(idOrPath)
+  if (!existsSync(path)) {
+    try {
+      path = createRequire(import.meta.url).resolve(`@quran.ws/tajweed-schemes/${idOrPath}`)
+    } catch {
+      fail(`${idOrPath} is neither a scheme file nor a scheme of @quran.ws/tajweed-schemes.`)
+    }
+  }
+  return JSON.parse(readFileSync(path, 'utf8')) as Scheme
+}
+
+async function commandDraws(options: Options): Promise<void> {
+  const editionPath = first(options, 'edition')
+  const schemeId = first(options, 'scheme')
+  const out = first(options, 'out')
+  if (!editionPath || !schemeId || !out) {
+    fail('usage: tajweed draws --edition <file> --scheme <id|file> --out <file>')
+  }
+  const edition = readEdition(editionPath)
+  if (edition.riwayah !== typed.riwayah) {
+    fail(`This corpus is ${typed.riwayah}; the edition is ${edition.riwayah}.`)
+  }
+  const scheme = readScheme(schemeId)
+  const engine = new Tajweed(typed)
+  const bytes = await drawEdition(edition, scheme, (text) => engine.analyze(text), typed.version)
+  writeFileSync(resolve(out), bytes)
+  console.log(`wrote ${out}: ${scheme.id} over ${edition.id}, ${(bytes.length / 1024).toFixed(0)} KiB`)
+}
+
 const [, , command, ...rest] = process.argv
 const options = parseArgs(rest)
 
@@ -324,6 +361,9 @@ switch (command) {
     break
   case 'verify':
     await commandVerify(options)
+    break
+  case 'draws':
+    await commandDraws(options)
     break
   case undefined:
   case '--help':

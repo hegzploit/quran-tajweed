@@ -50,5 +50,31 @@ Lafz-e-Noor, Arabic and English for the 16-line print. Quran.com has no printed
 legend, so `printed` is empty and every label is ours. A label in a language not
 listed is ours too, and says nothing about the print.
 
+## Draws: the colours by word
+
+Each release also carries `draws/<id>.qtd`, one file a scheme: for every word
+of the Qurʾān, which of its letters the scheme colours, and with which class.
+It holds no Qurʾānic text. The words and letters are those of the KFGQPC text
+(`editions/hafs-quran-text.json`), the text that
+[quran-engine](https://github.com/quran-ws/quran-engine) draws, so the engine
+colours a page from the file with no analysis of its own. A file is 140 to
+340 KiB; an app ships only the schemes it offers.
+
+```ts
+import { readFileSync } from 'node:fs'
+import { createRequire } from 'node:module'
+import { decodeDraws } from '@quran.ws/tajweed'
+
+const file = createRequire(import.meta.url).resolve('@quran.ws/tajweed-schemes/draws/dar-al-maarifa')
+const draws = decodeDraws(readFileSync(file))
+draws.ayah(2, 5)   // [{ word, first, last, classIndex, marksOnly }, …]
+```
+
+Unlike text, a draw can colour a mark apart from its letter (`marksOnly`),
+as the Dār al-Maʿrifa print colours a dagger alef on a black letter. Waqf
+and sajdah signs are never coloured. The layout is in
+[`packages/core/src/draws.ts`](../core/src/draws.ts); `tajweed draws` writes
+one for a scheme of your own.
+
 How schemes work, why their colours are paper colours, and how to add a
 mushaf: [`docs/schemes.md`](../../docs/schemes.md).

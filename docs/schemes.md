@@ -75,6 +75,11 @@ one. Text cannot: a mark is shaped with its letter, and `toHtml` widens every
 span to whole letters. A scheme colours the letter that carries the mark, and
 its audit records those places as `agree-letter`.
 
+A renderer that draws each letter as its own shape can do what text cannot.
+The draws of a scheme (`packages/schemes/draws/<id>.qtd`, written by
+`drawEdition`) mark such a run `marksOnly`, and quran-engine colours the mark
+and leaves its letter in ink.
+
 ## The colours are paper colours
 
 A scheme's colours are the ones its source prints or documents, for a light
