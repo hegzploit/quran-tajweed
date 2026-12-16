@@ -1,6 +1,6 @@
 {
   "name": "@quran.ws/tajweed-cli",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Command line for the tajweed rule corpus and engine.",
   "license": "MIT",
   "publishConfig": {
