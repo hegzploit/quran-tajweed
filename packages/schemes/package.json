@@ -9,6 +9,7 @@
   "type": "module",
   "exports": {
     "./schema": "./schema/scheme.schema.json",
+    "./draws/*": "./draws/*.qtd",
     "./*": "./*.json"
   },
   "files": [
@@ -16,6 +17,7 @@
     "schema/",
     "sources/",
     "audit/",
+    "draws/",
     "README.md",
     "LICENSE"
   ],

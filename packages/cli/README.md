@@ -27,6 +27,11 @@ positions, for piping into something else).
 annotation set records to say which text it describes. If the digests do not
 match, the positions in that set describe different text.
 
+`tajweed draws --edition <file> --scheme <id|file> --out <file>` writes a
+scheme's colours by word as one binary file (`.qtd`), for a renderer that
+colours letters itself, such as quran-engine. `--scheme` is an id of
+`@quran.ws/tajweed-schemes` or a scheme file of your own.
+
 ## Why an edition file
 
 A tajweed annotation is a pair of positions into one specific string, and two

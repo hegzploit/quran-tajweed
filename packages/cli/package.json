@@ -12,7 +12,8 @@
   "scripts": { "build": "tsc -p tsconfig.json" },
   "dependencies": {
     "@quran.ws/tajweed": "workspace:*",
-    "@quran.ws/tajweed-rules": "workspace:*"
+    "@quran.ws/tajweed-rules": "workspace:*",
+    "@quran.ws/tajweed-schemes": "workspace:*"
   },
   "repository": {
     "type": "git",

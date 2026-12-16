@@ -7,3 +7,6 @@ coverage/
 # Reference snapshots from the implementation this was ported from.
 conformance/reference.json
 data/
+
+# Built by `pnpm draws`, shipped in @quran.ws/tajweed-schemes.
+packages/schemes/draws/

@@ -15,6 +15,21 @@ export {
   type SchemeSpan,
   type SchemeTarget,
 } from './scheme.js'
+export {
+  decodeDraws,
+  drawEdition,
+  drawsHeader,
+  drawsOfAyah,
+  encodeDraws,
+  DRAW_MARKS_ONLY,
+  DRAWS_MAGIC,
+  DRAWS_VERSION,
+  type Draw,
+  type Draws,
+  type DrawsAyah,
+  type DrawsClass,
+  type DrawsHeader,
+} from './draws.js'
 export { bridgeJoins, clusterEnd, ZWJ } from './shaping.js'
 export {
   editionDigest,

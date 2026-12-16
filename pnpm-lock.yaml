@@ -37,6 +37,9 @@ importers:
       '@quran.ws/tajweed-rules':
         specifier: workspace:*
         version: link:../rules
+      '@quran.ws/tajweed-schemes':
+        specifier: workspace:*
+        version: link:../schemes
 
   packages/core: {}
 
