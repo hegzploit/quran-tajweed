@@ -7086,9 +7086,9 @@
    "digest": "70ebac90529e1e42"
   },
   "madd-munfasil.1": {
-   "ayahs": 1080,
-   "occurrences": 1359,
-   "digest": "de14570ff56dbf2b"
+   "ayahs": 1296,
+   "occurrences": 1705,
+   "digest": "4d1ff2c8db35d357"
   },
   "madd-munfasil.2": {
    "ayahs": 1,
@@ -7174,6 +7174,21 @@
    "ayahs": 3,
    "occurrences": 3,
    "digest": "834c4fe8b32beca1"
+  },
+  "madd-munfasil.5": {
+   "ayahs": 235,
+   "occurrences": 240,
+   "digest": "c8084a1bf0f54aff"
+  },
+  "madd-muttasil.4": {
+   "ayahs": 2,
+   "occurrences": 2,
+   "digest": "0a5e203c83ac1fc9"
+  },
+  "madd-silah-kubra.1": {
+   "ayahs": 308,
+   "occurrences": 321,
+   "digest": "2fe1c962580dfdb6"
   }
  }
 }

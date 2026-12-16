@@ -1,6 +1,6 @@
 # @quran.ws/tajwid-rules
 
-The tajweed rule corpus: **7 topics → 28 categories → 59 ahkam → 186 rules**, for the riwayah of **Hafs ʿan ʿĀsim**.
+The tajweed rule corpus: **7 topics → 28 categories → 60 ahkam → 189 rules**, for the riwayah of **Hafs ʿan ʿĀsim**.
 
 This package is data only. It has no dependencies and no code. The engine that
 runs it lives in [`@quran.ws/tajwid`](../core).

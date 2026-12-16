@@ -66,7 +66,7 @@ describe('Tajweed', () => {
   describe('filtering', () => {
     it('selects by rule, hukum, category or topic id', () => {
       expect(new Tajweed(typed, { only: ['madd-muttasil.1'] }).rules).toHaveLength(1)
-      expect(new Tajweed(typed, { only: ['madd-muttasil'] }).rules).toHaveLength(3)
+      expect(new Tajweed(typed, { only: ['madd-muttasil'] }).rules).toHaveLength(4)
 
       const byTopic = new Tajweed(typed, { only: ['madd'] })
       expect(byTopic.rules.length).toBeGreaterThan(3)

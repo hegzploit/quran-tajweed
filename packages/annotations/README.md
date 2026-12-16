@@ -1,7 +1,7 @@
 # @quran.ws/tajwid-annotations
 
-Precomputed tajweed annotations for the whole muṣḥaf: **154,405 spans** from
-**168 rules**, across **6,235 of the 6,236 āyāt** of the riwāyah of
+Precomputed tajweed annotations for the whole muṣḥaf: **155,314 spans** from
+**171 rules**, across **6,235 of the 6,236 āyāt** of the riwāyah of
 **Ḥafṣ ʿan ʿĀṣim**.
 
 This package is data only. It has no dependencies and no code. It exists so an
@@ -19,7 +19,7 @@ import annotations from '@quran.ws/tajwid-annotations'
 annotations.corpusVersion   // '0.4.2'
 annotations.riwayah         // 'hafs-an-asim'
 annotations.edition.sha256  // 'b5d29736…' — the text these offsets are measured against
-annotations.ruleIds.length  // 168
+annotations.ruleIds.length  // 171
 ```
 
 ## The shape
