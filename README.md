@@ -14,7 +14,7 @@ Use it for Tajweed colouring, explaining rules while reading, and building recit
 
 | | |
 |---|---|
-| **Package** | `@quran.ws/tajweed-annotations` · `0.2.0` |
+| **Package** | `@quran.ws/tajweed-annotations` · `0.2.1` |
 | **Rules** | 197 authored · 179 produce spans |
 | **Spans** | 175,901 precomputed |
 | **Licence** | CC BY 4.0 (the corpus, annotations and editions) · MIT (the engine and tools) |

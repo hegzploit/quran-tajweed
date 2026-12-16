@@ -1,6 +1,6 @@
 {
   "name": "@quran.ws/tajweed-rules",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A scholar-authored corpus of tajweed rules for the riwayah of Hafs 'an 'Asim, as versioned JSON.",
   "license": "CC-BY-4.0",
   "publishConfig": {
