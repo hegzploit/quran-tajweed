@@ -13,24 +13,28 @@ import { useMemo, type CSSProperties, type ReactElement, type ReactNode } from '
 import {
   Tajweed,
   TOPIC_COLORS,
+  applyScheme,
   bridgeJoins,
   clusterEnd,
   resolveOverlaps,
+  schemeLegend,
   toFocus,
   type Corpus,
+  type Scheme,
+  type SchemeSpan,
   type Span,
   type TajweedOptions,
-} from '@quran.ws/tajwid'
+} from '@quran.ws/tajweed'
 
 const WAQF_MARKS = new Set(['\u{06DA}', '\u{06D7}', '\u{06D6}', '\u{06D9}', '\u{06D8}', '\u{06DE}', '\u{06E9}'])
 
 export interface TajweedTextProps {
   /** The ayah text, exactly as your source has it. It is never modified. */
   readonly text: string
-  /** The rule corpus. Pass `@quran.ws/tajwid-rules`. */
+  /** The rule corpus. Pass `@quran.ws/tajweed-rules`. */
   readonly corpus: Corpus
   /**
-   * Precomputed spans. Supply these from `@quran.ws/tajwid-annotations` in production —
+   * Precomputed spans. Supply these from `@quran.ws/tajweed-annotations` in production —
    * the Quran is a fixed corpus, so there is no reason to analyse it in a
    * browser. Omit to analyse `text` on the fly, which is what a playground or an
    * arbitrary passage needs.
@@ -38,10 +42,16 @@ export interface TajweedTextProps {
   readonly spans?: readonly Span[]
   /** Passed to the engine when `spans` is omitted. */
   readonly options?: TajweedOptions
-  /** Colour per topic id. Defaults to the topic palette in @quran.ws/tajwid. */
+  /** Colour per topic id. Defaults to the topic palette in @quran.ws/tajweed. */
   readonly colors?: Readonly<Record<string, string>>
   /** Show all overlapping rulings rather than the topmost. Off by default. */
   readonly overlapping?: boolean
+  /**
+   * Colour as a printed tajweed mushaf does — its legend classes and its order
+   * of precedence — instead of by topic. Pass a scheme from
+   * `@quran.ws/tajweed-schemes`. Replaces `colors` and `overlapping`.
+   */
+  readonly scheme?: Scheme
   /** Called when a marked stretch is clicked. */
   readonly onSpanClick?: (span: Span) => void
   readonly className?: string
@@ -60,7 +70,7 @@ export interface TajweedTextProps {
  * zero-width joiner where the letters either side would have joined — a browser
  * shapes every element on its own, so without that the word comes apart at each
  * change of colour. Neither reaches the offsets, and neither is part of the
- * text: see `clusterEnd` and `bridgeJoins` in @quran.ws/tajwid.
+ * text: see `clusterEnd` and `bridgeJoins` in @quran.ws/tajweed.
  */
 export function TajweedText({
   text,
@@ -69,6 +79,7 @@ export function TajweedText({
   options,
   colors = TOPIC_COLORS,
   overlapping = false,
+  scheme,
   onSpanClick,
   className,
   style,
@@ -78,15 +89,18 @@ export function TajweedText({
     [corpus, options, spans],
   )
 
-  const resolved = useMemo(() => {
+  const resolved = useMemo((): readonly Span[] => {
+    const all = spans ?? engine?.analyze(text) ?? []
+    // A scheme narrows each span to what its mushaf colours and settles overlaps by its own order.
+    if (scheme) return applyScheme(text, all, scheme)
     // Only the focus is coloured: the letters a ruling is about, not its condition.
-    const found = toFocus(spans ?? engine?.analyze(text) ?? [])
+    const found = toFocus(all)
     return overlapping ? [...found].sort((a, b) => a.start - b.start) : resolveOverlaps(found)
-  }, [spans, engine, text, overlapping])
+  }, [spans, engine, text, overlapping, scheme])
 
   const describe = useMemo(() => describer(corpus), [corpus])
 
-  const pieces = useMemo(() => layout(text, resolved), [text, resolved])
+  const pieces = useMemo(() => layout(text, resolved, scheme !== undefined), [text, resolved, scheme])
   const bridged = useMemo(() => bridgeJoins(pieces.map((piece) => piece.text)), [pieces])
 
   const children: ReactNode[] = []
@@ -100,15 +114,17 @@ export function TajweedText({
     }
 
     const label = describe(span)
+    const classed = scheme ? (span as SchemeSpan) : undefined
 
     children.push(
       <span
         key={`${span.ruleId}-${span.start}-${index}`}
-        className="tajweed-span"
+        className={classed ? `tajweed-span tajweed-${classed.classId}` : 'tajweed-span'}
         data-rule={span.ruleId}
         data-hukum={span.hukumId}
         data-topic={span.topicId}
-        style={{ color: colors[span.topicId] ?? 'currentColor' }}
+        data-class={classed?.classId}
+        style={{ color: classed ? classed.color : (colors[span.topicId] ?? 'currentColor') }}
         title={label}
         // Colour alone conveys nothing to a reader who cannot see it, which for
         // something meant to teach recitation defeats the purpose.
@@ -159,14 +175,15 @@ interface Piece {
  * by the letters on BOTH sides of its cut — and because every boundary here is a
  * cut, including the ones made around a waqf mark inside a span.
  */
-function layout(text: string, spans: readonly Span[]): Piece[] {
+/** `exact`: the spans are a scheme's, already whole letters or marks drawn on their own. */
+function layout(text: string, spans: readonly Span[], exact = false): Piece[] {
   const characters = Array.from(text)
   const pieces: Piece[] = []
   let cursor = 0
 
   for (const span of spans) {
-    const start = clusterEnd(text, span.start)
-    const end = clusterEnd(text, span.end)
+    const start = exact ? span.start : clusterEnd(text, span.start)
+    const end = exact ? span.end : clusterEnd(text, span.end)
     if (start < cursor) {
       continue
     }
@@ -216,6 +233,14 @@ export interface TajweedLegendProps {
   /** Restrict to the topics actually present in what is being shown. */
   readonly topics?: readonly string[]
   readonly colors?: Readonly<Record<string, string>>
+  /**
+   * Show this mushaf's legend instead of the topics: its classes, labelled as
+   * the print labels them, and the classes the corpus cannot produce yet,
+   * marked as not covered.
+   */
+  readonly scheme?: Scheme
+  /** The words that mark a legend class with no rule behind it yet. */
+  readonly notCoveredLabel?: string
   readonly className?: string
 }
 
@@ -226,29 +251,47 @@ export interface TajweedLegendProps {
  * and is silent outside them, and an unlabelled wash of colour implies a completeness
  * the data does not have. See docs/coverage.md.
  */
-export function TajweedLegend({ corpus, topics, colors = TOPIC_COLORS, className }: TajweedLegendProps): ReactElement {
-  const shown = corpus.topics.filter((topic) => !topics || topics.includes(topic.id))
+export function TajweedLegend({
+  corpus,
+  topics,
+  colors = TOPIC_COLORS,
+  scheme,
+  notCoveredLabel = 'غير مشمول',
+  className,
+}: TajweedLegendProps): ReactElement {
+  const entries: { id: string; label: string; color?: string }[] = scheme
+    ? [
+        // One entry per printed colour, however many classes draw in it.
+        ...schemeLegend(scheme).map((entry) => ({ id: entry.classIds[0]!, label: entry.label.ar, color: entry.color })),
+        // A class the print has and the corpus cannot produce is shown, and said
+        // to be missing: leaving it out would claim the colouring is complete.
+        ...(scheme.missing ?? []).map((gap) => ({ id: gap.class, label: `${gap.label?.ar ?? gap.class} (${notCoveredLabel})` })),
+      ]
+    : corpus.topics
+        .filter((topic) => !topics || topics.includes(topic.id))
+        .map((topic) => ({ id: topic.id, label: topic.label.ar, color: colors[topic.id] ?? 'currentColor' }))
 
   return (
     <ul className={className} style={{ listStyle: 'none', display: 'flex', flexWrap: 'wrap', gap: '0.75rem', padding: 0 }}>
-      {shown.map((topic) => (
-        <li key={topic.id} style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+      {entries.map((entry) => (
+        <li key={entry.id} style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
           <span
             aria-hidden="true"
             style={{
               width: '0.75rem',
               height: '0.75rem',
               borderRadius: '2px',
-              background: colors[topic.id] ?? 'currentColor',
+              background: entry.color ?? 'transparent',
+              border: entry.color ? undefined : '1px dashed currentColor',
               display: 'inline-block',
             }}
           />
-          <span lang="ar">{topic.label.ar}</span>
+          <span lang="ar">{entry.label}</span>
         </li>
       ))}
     </ul>
   )
 }
 
-export { TOPIC_COLORS, bridgeJoins, clusterEnd } from '@quran.ws/tajwid'
-export type { Span, Corpus } from '@quran.ws/tajwid'
+export { TOPIC_COLORS, applyScheme, bridgeJoins, clusterEnd, schemeCss } from '@quran.ws/tajweed'
+export type { Span, Corpus, Scheme, SchemeSpan } from '@quran.ws/tajweed'

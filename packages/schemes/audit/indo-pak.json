@@ -1,0 +1,794 @@
+{
+  "source": "sources/indo-pak.md — Lafz-e-Noor 13-line colour-coded tajweed Qurʾān, archive.org item tajweed-para, paras 1, 4, 16 and 30 (sha256 in the source file)",
+  "method": "Each sampled page rendered from the PDF at 300 dpi, and at 600 dpi where a colour was in doubt, and read word by word against this scheme applied to the corpus annotations for the same āyāt. Pages are the printed page numbers: para 1 starts at page 1, para 4 at 87, para 16 at 423, para 30 at 821.",
+  "scheme": "indo-pak",
+  "corpusVersion": "0.4.2",
+  "pages": {
+    "6": "2:5–13",
+    "7": "2:13–20",
+    "27": "2:121–125",
+    "28": "2:126–130",
+    "92": "3:118–123",
+    "112": "4:12–16",
+    "430": "19:26–36",
+    "450": "20:130–135",
+    "824": "79:28–80:3",
+    "827": "81:19–82:8",
+    "828": "82:9–83:9",
+    "829": "83:9–30",
+    "830": "83:31–84:12",
+    "831": "84:13–85:8",
+    "832": "85:8–86:2",
+    "835": "88:11–89:7",
+    "837": "89:27–90:17",
+    "842": "96:9–98:1",
+    "843": "98:1–99:2",
+    "846": "103:1–105:2",
+    "847": "105:2–107:7"
+  },
+  "verdicts": {
+    "agree": "the print and the scheme colour the same letters the same way",
+    "diverge": "the print and the scheme differ; the reason follows"
+  },
+  "sweeps": [
+    {
+      "what": "Every madd letter at the end of a word that is dropped before a hamzat al-waṣl, where a coloured run passes over it (178 places, found by applying this scheme to the whole corpus). Each place was located in the scans of all 30 paras and read.",
+      "places": 178,
+      "agree": 176,
+      "diverge": [
+        {
+          "page": 828,
+          "ayah": "83:2",
+          "word": "عَلَى ٱلنَّاسِ",
+          "verdict": "diverge",
+          "reason": "the print leaves the ى black; it colours the same words at 2:143, 10:60, 27:73 and 40:61, and the 176 other places"
+        },
+        {
+          "page": 625,
+          "ayah": "37:88",
+          "word": "فِي ٱلنُّجُومِ",
+          "verdict": "diverge",
+          "reason": "the print draws the ي of فِي blue, with the ikhfāʾ of نَظۡرَةٗ that ends on the fāʾ; the scheme draws it orange, with the ghunnah of ٱلنُّ"
+        }
+      ]
+    }
+  ],
+  "classes": {
+    "qalqala": {
+      "checked": 18,
+      "surahs": [
+        2,
+        3,
+        4,
+        19,
+        20,
+        85,
+        89,
+        106
+      ],
+      "diverge": 2,
+      "checks": [
+        {
+          "page": 6,
+          "ayah": "2:7",
+          "word": "أَبۡصَٰرِهِمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 7,
+          "ayah": "2:17",
+          "word": "يُبۡصِرُونَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 28,
+          "ayah": "2:126",
+          "word": "وَٱرۡزُقۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 92,
+          "ayah": "3:118",
+          "word": "قَدۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 92,
+          "ayah": "3:120",
+          "word": "مُحِيطٌ",
+          "verdict": "agree"
+        },
+        {
+          "page": 92,
+          "ayah": "3:123",
+          "word": "بِبَدۡرٖ",
+          "verdict": "agree"
+        },
+        {
+          "page": 112,
+          "ayah": "4:13",
+          "word": "يُدۡخِلۡهُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 112,
+          "ayah": "4:15",
+          "word": "يَجۡعَلَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 430,
+          "ayah": "19:30",
+          "word": "عَبۡدُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 430,
+          "ayah": "19:34",
+          "word": "ٱبۡنُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 450,
+          "ayah": "20:130",
+          "word": "قَبۡلَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 450,
+          "ayah": "20:130",
+          "word": "وَأَطۡرَافَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 835,
+          "ayah": "89:1",
+          "word": "وَٱلۡفَجۡرِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 835,
+          "ayah": "89:6",
+          "word": "بِعَادٍ",
+          "verdict": "agree"
+        },
+        {
+          "page": 835,
+          "ayah": "89:8",
+          "word": "يُخۡلَقۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 847,
+          "ayah": "106:4",
+          "word": "أَطۡعَمَهُم",
+          "verdict": "agree"
+        },
+        {
+          "page": 7,
+          "ayah": "2:19",
+          "word": "وَبَرۡقٞ",
+          "verdict": "diverge",
+          "reason": "at a pause mark the print shows both readings: the letter red for a qalqalah if one stops, and the next letter green for an idghām if one reads on; the scheme follows the corpus, which reads on, and draws the idghām only"
+        },
+        {
+          "page": 831,
+          "ayah": "85:6",
+          "word": "قُعُودٞ",
+          "verdict": "diverge",
+          "reason": "at a pause mark the print shows both readings: the letter red for a qalqalah if one stops, and the next letter green for an idghām if one reads on; the scheme follows the corpus, which reads on, and draws the idghām only"
+        }
+      ]
+    },
+    "idghaam": {
+      "checked": 15,
+      "surahs": [
+        2,
+        3,
+        4,
+        19,
+        20,
+        88,
+        105,
+        106
+      ],
+      "diverge": 1,
+      "checks": [
+        {
+          "page": 6,
+          "ayah": "2:5",
+          "word": "هُدٗى مِّن",
+          "verdict": "agree"
+        },
+        {
+          "page": 6,
+          "ayah": "2:7",
+          "word": "غِشَٰوَةٞ وَلَهُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 6,
+          "ayah": "2:8",
+          "word": "مَن يَقُولُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 28,
+          "ayah": "2:126",
+          "word": "ءَامِنٗا وَٱرۡزُقۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 92,
+          "ayah": "3:120",
+          "word": "سَيِّئَةٞ يَفۡرَحُواْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 112,
+          "ayah": "4:12",
+          "word": "وَصِيَّةٖ يُوصَىٰ",
+          "verdict": "agree"
+        },
+        {
+          "page": 112,
+          "ayah": "4:15",
+          "word": "مِن نِّسَآئِكُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 112,
+          "ayah": "4:15",
+          "word": "أَرۡبَعَةٗ مِّنكُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 430,
+          "ayah": "19:35",
+          "word": "أَن يَتَّخِذَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 450,
+          "ayah": "20:132",
+          "word": "رِزۡقٗاۖ نَّحۡنُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 450,
+          "ayah": "20:133",
+          "word": "بِـَٔايَةٖ مِّن",
+          "verdict": "agree"
+        },
+        {
+          "page": 835,
+          "ayah": "88:13",
+          "word": "سُرُرٞ مَّرۡفُوعَةٞ",
+          "verdict": "agree"
+        },
+        {
+          "page": 847,
+          "ayah": "105:5",
+          "word": "كَعَصۡفٖ مَّأۡكُولِۭ",
+          "verdict": "agree"
+        },
+        {
+          "page": 847,
+          "ayah": "106:4",
+          "word": "جُوعٖ وَءَامَنَهُم",
+          "verdict": "agree"
+        },
+        {
+          "page": 847,
+          "ayah": "105:2–3",
+          "word": "تَضۡلِيلٖ ۝ وَأَرۡسَلَ",
+          "verdict": "diverge",
+          "reason": "the print reads on across the āyah end and colours the ruling there; the corpus works one āyah at a time, so it has no ruling across āyāt"
+        }
+      ]
+    },
+    "idghaam-meem-saakin": {
+      "checked": 10,
+      "surahs": [
+        2,
+        83,
+        85,
+        97,
+        104,
+        106
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 6,
+          "ayah": "2:10",
+          "word": "قُلُوبِهِم مَّرَضٞ",
+          "verdict": "agree"
+        },
+        {
+          "page": 7,
+          "ayah": "2:19",
+          "word": "ءَاذَانِهِم مِّنَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 7,
+          "ayah": "2:20",
+          "word": "لَهُم مَّشَوۡاْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 828,
+          "ayah": "83:4",
+          "word": "أَنَّهُم مَّبۡعُوثُونَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 829,
+          "ayah": "83:14",
+          "word": "قُلُوبِهِم مَّا",
+          "verdict": "agree"
+        },
+        {
+          "page": 832,
+          "ayah": "85:20",
+          "word": "وَرَآئِهِم مُّحِيطُۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 842,
+          "ayah": "97:4",
+          "word": "رَبِّهِم مِّن",
+          "verdict": "agree"
+        },
+        {
+          "page": 846,
+          "ayah": "104:8",
+          "word": "عَلَيۡهِم مُّؤۡصَدَةٞ",
+          "verdict": "agree"
+        },
+        {
+          "page": 847,
+          "ayah": "106:4",
+          "word": "أَطۡعَمَهُم مِّن",
+          "verdict": "agree"
+        },
+        {
+          "page": 847,
+          "ayah": "106:4",
+          "word": "وَءَامَنَهُم مِّنۡ",
+          "verdict": "agree"
+        }
+      ]
+    },
+    "ikhfa-meem-saakin": {
+      "checked": 10,
+      "surahs": [
+        2,
+        20,
+        81,
+        83,
+        84,
+        88,
+        96,
+        105
+      ],
+      "diverge": 4,
+      "checks": [
+        {
+          "page": 6,
+          "ayah": "2:8",
+          "word": "هُم بِمُؤۡمِنِينَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 28,
+          "ayah": "2:126",
+          "word": "مِنۡهُم بِٱللَّهِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 450,
+          "ayah": "20:133",
+          "word": "تَأۡتِهِم بَيِّنَةُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 450,
+          "ayah": "20:134",
+          "word": "أَهۡلَكۡنَٰهُم بِعَذَابٖ",
+          "verdict": "agree"
+        },
+        {
+          "page": 829,
+          "ayah": "83:17",
+          "word": "كُنتُم بِهِۦ",
+          "verdict": "agree"
+        },
+        {
+          "page": 831,
+          "ayah": "84:24",
+          "word": "فَبَشِّرۡهُم بِعَذَابٍ",
+          "verdict": "agree"
+        },
+        {
+          "page": 827,
+          "ayah": "81:22",
+          "word": "صَاحِبُكُم بِمَجۡنُونٖ",
+          "verdict": "diverge",
+          "reason": "the print leaves this ikhfāʾ of the mīm black; it colours the same ruling at 2:8, 2:126, 20:133, 20:134, 83:17 and 84:24"
+        },
+        {
+          "page": 835,
+          "ayah": "88:22",
+          "word": "عَلَيۡهِم بِمُصَيۡطِرٍ",
+          "verdict": "diverge",
+          "reason": "the print leaves this ikhfāʾ of the mīm black; it colours the same ruling at 2:8, 2:126, 20:133, 20:134, 83:17 and 84:24"
+        },
+        {
+          "page": 842,
+          "ayah": "96:14",
+          "word": "يَعۡلَم بِأَنَّ",
+          "verdict": "diverge",
+          "reason": "the print leaves this ikhfāʾ of the mīm black; it colours the same ruling at 2:8, 2:126, 20:133, 20:134, 83:17 and 84:24; the bāʾ goes to the ghunnah of أَنَّ instead"
+        },
+        {
+          "page": 847,
+          "ayah": "105:4",
+          "word": "تَرۡمِيهِم بِحِجَارَةٖ",
+          "verdict": "diverge",
+          "reason": "the print leaves this ikhfāʾ of the mīm black; it colours the same ruling at 2:8, 2:126, 20:133, 20:134, 83:17 and 84:24"
+        }
+      ]
+    },
+    "ikhfa": {
+      "checked": 20,
+      "surahs": [
+        2,
+        3,
+        4,
+        19,
+        20,
+        79,
+        82,
+        83,
+        88,
+        105,
+        107
+      ],
+      "diverge": 3,
+      "checks": [
+        {
+          "page": 6,
+          "ayah": "2:6",
+          "word": "ءَأَنذَرۡتَهُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 6,
+          "ayah": "2:6",
+          "word": "تُنذِرۡهُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 6,
+          "ayah": "2:9",
+          "word": "أَنفُسَهُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 6,
+          "ayah": "2:10",
+          "word": "مَرَضٞ فَزَادَهُمُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 28,
+          "ayah": "2:126",
+          "word": "قَلِيلٗا ثُمَّ",
+          "verdict": "agree"
+        },
+        {
+          "page": 92,
+          "ayah": "3:118",
+          "word": "إِن كُنتُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 92,
+          "ayah": "3:120",
+          "word": "حَسَنَةٞ تَسُؤۡهُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 112,
+          "ayah": "4:12",
+          "word": "مِن ذَٰلِكَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 112,
+          "ayah": "4:13",
+          "word": "جَنَّٰتٖ تَجۡرِي",
+          "verdict": "agree"
+        },
+        {
+          "page": 430,
+          "ayah": "19:26",
+          "word": "صَوۡمٗا فَلَنۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 430,
+          "ayah": "19:29",
+          "word": "مَن كَانَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 824,
+          "ayah": "79:37",
+          "word": "مَن طَغَىٰ",
+          "verdict": "agree"
+        },
+        {
+          "page": 827,
+          "ayah": "82:1",
+          "word": "ٱلسَّمَآءُ ٱنفَطَرَتۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 827,
+          "ayah": "82:2",
+          "word": "ٱلۡكَوَاكِبُ ٱنتَثَرَتۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 830,
+          "ayah": "83:31",
+          "word": "وَإِذَا ٱنقَلَبُوٓاْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 835,
+          "ayah": "88:12",
+          "word": "عَيۡنٞ جَارِيَةٞ",
+          "verdict": "agree"
+        },
+        {
+          "page": 847,
+          "ayah": "107:5",
+          "word": "عَن صَلَاتِهِمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 430,
+          "ayah": "19:33–34",
+          "word": "حَيّٗا ۝ ذَٰلِكَ",
+          "verdict": "diverge",
+          "reason": "the print reads on across the āyah end and colours the ruling there; the corpus works one āyah at a time, so it has no ruling across āyāt"
+        },
+        {
+          "page": 450,
+          "ayah": "20:134",
+          "word": "بِعَذَابٖ مِّن قَبۡلِهِۦ",
+          "verdict": "diverge",
+          "reason": "where the idghām and the ikhfāʾ share a mīm, this page draws the mīm blue with only its shadda green; 4:15 draws the whole mīm green, as the scheme does. Text cannot colour the shadda apart from its letter"
+        },
+        {
+          "page": 847,
+          "ayah": "105:4",
+          "word": "حِجَارَةٖ مِّن سِجِّيلٖ",
+          "verdict": "diverge",
+          "reason": "where the idghām and the ikhfāʾ share a mīm, this page draws the mīm blue with only its shadda green; 4:15 draws the whole mīm green, as the scheme does. Text cannot colour the shadda apart from its letter"
+        }
+      ]
+    },
+    "ghunna": {
+      "checked": 19,
+      "surahs": [
+        2,
+        4,
+        19,
+        20,
+        79,
+        83,
+        85,
+        96,
+        104
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 6,
+          "ayah": "2:6",
+          "word": "إِنَّ",
+          "verdict": "agree"
+        },
+        {
+          "page": 6,
+          "ayah": "2:8",
+          "word": "وَمِنَ ٱلنَّاسِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 6,
+          "ayah": "2:8",
+          "word": "ءَامَنَّا",
+          "verdict": "agree"
+        },
+        {
+          "page": 6,
+          "ayah": "2:13",
+          "word": "ءَامَنَ ٱلنَّاسُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 7,
+          "ayah": "2:18",
+          "word": "صُمُّۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 27,
+          "ayah": "2:122",
+          "word": "وَأَنِّي",
+          "verdict": "agree"
+        },
+        {
+          "page": 28,
+          "ayah": "2:126",
+          "word": "عَذَابِ ٱلنَّارِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 112,
+          "ayah": "4:15",
+          "word": "عَلَيۡهِنَّ",
+          "verdict": "agree"
+        },
+        {
+          "page": 430,
+          "ayah": "19:28",
+          "word": "أُمُّكِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 450,
+          "ayah": "20:130",
+          "word": "أَطۡرَافَ ٱلنَّهَارِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 450,
+          "ayah": "20:131",
+          "word": "تَمُدَّنَّ",
+          "verdict": "agree"
+        },
+        {
+          "page": 824,
+          "ayah": "79:34",
+          "word": "ٱلطَّآمَّةُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 824,
+          "ayah": "79:40",
+          "word": "وَنَهَى ٱلنَّفۡسَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 828,
+          "ayah": "83:2",
+          "word": "عَلَى ٱلنَّاسِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 831,
+          "ayah": "85:5",
+          "word": "ٱلنَّارِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 842,
+          "ayah": "96:15",
+          "word": "بِٱلنَّاصِيَةِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 846,
+          "ayah": "104:4",
+          "word": "لَيُنۢبَذَنَّ",
+          "verdict": "agree"
+        },
+        {
+          "page": 27,
+          "ayah": "2:124",
+          "word": "لِلنَّاسِ إِمَامٗا",
+          "verdict": "agree"
+        },
+        {
+          "page": 27,
+          "ayah": "2:125",
+          "word": "مَثَابَةٗ لِّلنَّاسِ",
+          "verdict": "agree"
+        }
+      ]
+    },
+    "qalb": {
+      "checked": 10,
+      "surahs": [
+        2,
+        3,
+        4,
+        19,
+        90,
+        96,
+        98,
+        104
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 6,
+          "ayah": "2:10",
+          "word": "أَلِيمُۢ بِمَا",
+          "verdict": "agree"
+        },
+        {
+          "page": 7,
+          "ayah": "2:18",
+          "word": "صُمُّۢ بُكۡمٌ",
+          "verdict": "agree"
+        },
+        {
+          "page": 7,
+          "ayah": "2:19",
+          "word": "مُحِيطُۢ بِٱلۡكَٰفِرِينَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 92,
+          "ayah": "3:119",
+          "word": "عَلِيمُۢ بِذَاتِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 112,
+          "ayah": "4:12",
+          "word": "مِنۢ بَعۡدِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 430,
+          "ayah": "19:32",
+          "word": "وَبَرَّۢا بِوَٰلِدَتِي",
+          "verdict": "agree"
+        },
+        {
+          "page": 837,
+          "ayah": "90:2",
+          "word": "حِلُّۢ بِهَٰذَا",
+          "verdict": "agree"
+        },
+        {
+          "page": 842,
+          "ayah": "96:15",
+          "word": "لَنَسۡفَعَۢا بِٱلنَّاصِيَةِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 843,
+          "ayah": "98:4",
+          "word": "مِنۢ بَعۡدِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 846,
+          "ayah": "104:4",
+          "word": "لَيُنۢبَذَنَّ",
+          "verdict": "agree"
+        }
+      ]
+    }
+  }
+}

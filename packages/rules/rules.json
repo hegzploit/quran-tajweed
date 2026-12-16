@@ -48,6 +48,12 @@
       "label": {
         "ar": "القلقلة"
       }
+    },
+    {
+      "id": "silent-letters",
+      "label": {
+        "ar": "ما يُكتب ولا يُلفظ"
+      }
     }
   ],
   "categories": [
@@ -247,6 +253,27 @@
       "topic": "madd",
       "label": {
         "ar": "المد العارض للسكون"
+      }
+    },
+    {
+      "id": "hamzat-al-wasl",
+      "topic": "silent-letters",
+      "label": {
+        "ar": "همزة الوصل"
+      }
+    },
+    {
+      "id": "laam-al-tarif",
+      "topic": "silent-letters",
+      "label": {
+        "ar": "لام التعريف"
+      }
+    },
+    {
+      "id": "letters-written-not-pronounced",
+      "topic": "silent-letters",
+      "label": {
+        "ar": "الحروف المكتوبة غير الملفوظة"
       }
     }
   ],
@@ -701,6 +728,27 @@
       "category": "madd-arid",
       "label": {
         "ar": "المد العارض للسكون"
+      }
+    },
+    {
+      "id": "suqut-hamzat-al-wasl",
+      "category": "hamzat-al-wasl",
+      "label": {
+        "ar": "سقوط همزة الوصل في الدرج"
+      }
+    },
+    {
+      "id": "laam-shamsiyyah",
+      "category": "laam-al-tarif",
+      "label": {
+        "ar": "اللام الشمسية"
+      }
+    },
+    {
+      "id": "silent-letter",
+      "category": "letters-written-not-pronounced",
+      "label": {
+        "ar": "حرف يُكتب ولا يُلفظ"
       }
     }
   ],
@@ -3746,6 +3794,134 @@
       },
       "notes": {
         "ar": "هي صلة الهاء إذا وقعت قبل همزة، فتُمد مقدار المد المنفصل (أربع أو خمس حركات لحفص من طريق الشاطبية) وتُرسم في المصحف بعلامة المد فوق الواو أو الياء الصغيرة. ويُطابَق على الرسم لأن التطبيع يحذف الواو والياء الصغيرتين. ولا تكون إلا وصلا، فإن وُقف على الهاء سقطت الصلة."
+      }
+    },
+    {
+      "id": "suqut-hamzat-al-wasl.1",
+      "hukum": "suqut-hamzat-al-wasl",
+      "case": "[ء أ ؤ ئ إ آ ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي ة ى] + ٱ",
+      "focus": [1, 1],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "همزة الوصل بعد حرف متصل بها في الكلمة نفسها، كالباء والواو والفاء واللام: بِٱلۡغَيۡبِ، وَٱلَّذِينَ، فَٱتَّقُواْ"
+      },
+      "notes": {
+        "ar": "تثبت همزة الوصل في الابتداء وتسقط في الوصل. ولا تُعلَّم في أول الآية لأن القارئ يبتدئ بها هناك فينطق بها؛ ولذلك اشتُرط أن يسبقها حرف في الآية نفسها. وفُرِّقت بين قاعدتين بحسب موضعها، لأن بعض المصاحف الملونة تلوّن التي في وسط الكلمة دون التي في أولها."
+      }
+    },
+    {
+      "id": "laam-shamsiyyah.1",
+      "hukum": "laam-shamsiyyah",
+      "case": "ٱ + لْ + [تّ ثّ دّ ذّ رّ زّ سّ شّ صّ ضّ طّ ظّ نّ]",
+      "focus": [1, 1],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "لام التعريف إذا جاء بعدها حرف شمسي غير اللام، فتُدغم فيه"
+      },
+      "notes": {
+        "ar": "تُكتب اللام ولا تُلفظ، ويُشدَّد الحرف الذي بعدها."
+      }
+    },
+    {
+      "id": "laam-shamsiyyah.2",
+      "hukum": "laam-shamsiyyah",
+      "case": "ٱ + لْ + لّ + [ء أ ؤ ئ إ ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن و ي ة ى]",
+      "focus": [1, 1],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "لام التعريف إذا جاء بعدها لام مشددة، مثل: ٱللَّغْوِ، ٱللَّطِيفُ، ٱللُّؤْلُؤُ"
+      },
+      "notes": {
+        "ar": "لا يشمل لفظ الجلالة؛ فلامه مصنفة في الإدغام الكامل للمتماثلين (mutamathilain-idgham-kamil.23)، والفصل في عدّها لامًا شمسية مسألة تصنيف لم يُبتّ فيها هنا."
+      }
+    },
+    {
+      "id": "laam-shamsiyyah.3",
+      "hukum": "laam-shamsiyyah",
+      "case": "ٱ + لْ + لّ + هْ",
+      "focus": [1, 1],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "لام التعريف في كلمة «ٱللَّهْوِ» وما كان على صورتها"
+      },
+      "notes": {
+        "ar": "فُصلت عن laam-shamsiyyah.2 لأن الهاء الساكنة هي ما يفرقها عن لفظ الجلالة، والهاء فيه متحركة."
+      }
+    },
+    {
+      "id": "silent-letter.1",
+      "hukum": "silent-letter",
+      "case": "[اْ وْ يْ]",
+      "scope": "within-word",
+      "matchAgainst": "original",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "الألف أو الواو أو الياء المعلَّمة بعلامة الحرف الزائد، فلا تُلفظ وصلًا ولا وقفًا"
+      },
+      "notes": {
+        "ar": "في هذه الطبعة تُرمَّز علامة الحرف الزائد (الصفر المستدير) بالسكون U+0652، والسكون الحقيقي U+06E1؛ فالقاعدة تقرأ النص الأصلي قبل التطبيع. مثالها: ألف واو الجماعة في «كَفَرُواْ»، والواو في «أُوْلَٰٓئِكَ»، والألف في «مِاْئَةَ»، والياء في «أَفَإِيْن»."
+      }
+    },
+    {
+      "id": "silent-letter.2",
+      "hukum": "silent-letter",
+      "case": "وٰ",
+      "scope": "within-word",
+      "matchAgainst": "original",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "الواو المرسومة مكان الألف وعليها ألف خنجرية، مثل: ٱلصَّلَوٰةَ، ٱلزَّكَوٰةَ، ٱلۡحَيَوٰةِ"
+      },
+      "notes": {
+        "ar": "تُكتب الواو ولا تُلفظ، ويُقرأ مكانها ألف. ولا يدخل فيها ما كانت الواو فيه متحركة مثل «ٱلسَّمَٰوَٰتِ»، ولذلك كُتب الحرفان رمزًا واحدًا لا يُسمح بحركة بينهما."
+      }
+    },
+    {
+      "id": "suqut-hamzat-al-wasl.2",
+      "hukum": "suqut-hamzat-al-wasl",
+      "case": "[ء أ ؤ ئ إ آ ا ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي ة ى] + ٱ",
+      "focus": [1, 1],
+      "scope": "across-words",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "همزة الوصل في أول الكلمة، بعد آخر الكلمة التي قبلها: ٱلۡكِتَٰبُ في ذَٰلِكَ ٱلۡكِتَٰبُ"
+      },
+      "notes": {
+        "ar": "تثبت همزة الوصل في الابتداء وتسقط في الوصل. ولا تُعلَّم في أول الآية لأن القارئ يبتدئ بها هناك فينطق بها؛ ولذلك اشتُرط أن يسبقها حرف في الآية نفسها. وفُرِّقت بين قاعدتين بحسب موضعها، لأن بعض المصاحف الملونة تلوّن التي في وسط الكلمة دون التي في أولها."
+      }
+    },
+    {
+      "id": "laam-shamsiyyah.4",
+      "hukum": "laam-shamsiyyah",
+      "case": "لِ + لْ + [تّ ثّ دّ ذّ رّ زّ سّ شّ صّ ضّ طّ ظّ نّ]",
+      "focus": [1, 1],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "لام التعريف بعد لام الجر، وقد حُذفت همزة الوصل خطًّا، وبعدها حرف شمسي: لِلذَّكَرِ، لِلنَّاسِ"
+      },
+      "notes": {
+        "ar": "إذا دخلت لام الجر على المعرَّف بأل حُذفت همزة الوصل من الرسم، فتلي لامُ التعريف لامَ الجر مباشرة. وحكمها حكم لام التعريف: تُكتب ولا تُلفظ إذا جاء بعدها حرف شمسي."
       }
     }
   ]

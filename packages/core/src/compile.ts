@@ -167,6 +167,11 @@ export function parseGroup(group: string): string[] {
     text = text.replaceAll(name, mark)
   }
 
+  // A run of tatweel after a mark only carries it on: `ـــُـــ` is a letter with a
+  // ḍammah, as `ــُ` is, and not that letter and another. Read as a second wildcard,
+  // it kept raa-tafkheem.2 off every رۡ after a ḍammah (تُرۡجَعُونَ، ٱلۡقُرۡءَانِ).
+  text = text.replace(/([\u{064B}-\u{0652}\u{0670}])\u{0640}+/gu, '$1')
+
   // A run of tatweel is a wildcard letter. The trailing-bracket fixup undoes the
   // case where the run sat immediately before the closing bracket and would
   // otherwise leave a stray wildcard at the end of the group.

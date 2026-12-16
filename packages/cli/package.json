@@ -1,5 +1,5 @@
 {
-  "name": "@quran.ws/tajwid-cli",
+  "name": "@quran.ws/tajweed-cli",
   "version": "0.1.0",
   "description": "Command line for the tajweed rule corpus and engine.",
   "license": "MIT",
@@ -11,8 +11,8 @@
   "files": ["dist/", "README.md"],
   "scripts": { "build": "tsc -p tsconfig.json" },
   "dependencies": {
-    "@quran.ws/tajwid": "workspace:*",
-    "@quran.ws/tajwid-rules": "workspace:*"
+    "@quran.ws/tajweed": "workspace:*",
+    "@quran.ws/tajweed-rules": "workspace:*"
   },
   "repository": {
     "type": "git",

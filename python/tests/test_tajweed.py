@@ -10,7 +10,7 @@ import hashlib
 import unittest
 from pathlib import Path
 
-from tajweed import Annotations, Corpus, EditionMismatch, edition_digest
+from tajweed import Annotations, Corpus, EditionMismatch, Scheme, apply_scheme, edition_digest
 
 ROOT = Path(__file__).resolve().parents[2]
 RULES = ROOT / "packages" / "rules" / "rules.json"
@@ -107,3 +107,29 @@ class AnnotationsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SchemeParityTest(unittest.TestCase):
+    """apply_scheme draws exactly what applyScheme in @quran.ws/tajweed draws.
+
+    scheme_parity.json is written by packages/core/test/scheme-parity.test.ts,
+    which also fails if the file falls behind the TypeScript.
+    """
+
+    def test_matches_the_typescript(self):
+        import json
+
+        fixture = json.loads((Path(__file__).parent / "scheme_parity.json").read_text(encoding="utf-8"))
+        edition = json.loads((ROOT / "editions" / "uthmani-hafs.json").read_text(encoding="utf-8"))
+        corpus = Corpus.load(RULES)
+        annotations = Annotations.load(ANNOTATIONS, corpus)
+        scheme = Scheme(fixture["scheme"])
+
+        for reference, expected in fixture["drawn"].items():
+            with self.subTest(reference=reference):
+                drawn = apply_scheme(edition["ayahs"][reference], annotations.spans(reference), scheme)
+                self.assertEqual(
+                    [[d.start, d.end, d.class_id, d.span.rule_id] for d in drawn],
+                    expected,
+                )
+

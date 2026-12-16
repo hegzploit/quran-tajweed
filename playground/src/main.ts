@@ -14,21 +14,26 @@
  * in a separate box that says what it is.
  */
 
-import corpus from '@quran.ws/tajwid-rules' with { type: 'json' }
+import corpus from '@quran.ws/tajweed-rules' with { type: 'json' }
 import edition from '../../editions/uthmani-hafs.json' with { type: 'json' }
 import surahNames from './surahs.json' with { type: 'json' }
+import { SCHEMES } from './schemes.js'
 import {
   Tajweed,
   TOPIC_COLORS,
+  applyScheme,
   bridgeJoins,
   clusterEnd,
   orderedReferences,
   resolveOverlaps,
+  schemeLegend,
   sliceSpan,
   type Corpus,
   type Edition,
+  type Scheme,
+  type SchemeSpan,
   type Span,
-} from '@quran.ws/tajwid'
+} from '@quran.ws/tajweed'
 
 const typed = corpus as unknown as Corpus
 const mushaf = edition as unknown as Edition
@@ -45,6 +50,57 @@ const overlapToggle = document.querySelector<HTMLInputElement>('#overlapping')!
 const details = document.querySelector<HTMLDivElement>('#details')!
 const rulesPanel = document.querySelector<HTMLDivElement>('#rules')!
 const isolatedLabel = document.querySelector<HTMLSpanElement>('#isolated')!
+const schemeSelect = document.querySelector<HTMLSelectElement>('#scheme')!
+const legend = document.querySelector<HTMLUListElement>('#legend')!
+
+/** The mushaf scheme being drawn, or undefined to colour by topic. */
+function currentScheme(): Scheme | undefined {
+  return SCHEMES.find((scheme) => scheme.id === schemeSelect.value)
+}
+
+/** The colour a drawn span is painted: its scheme class's, or its topic's. */
+function colourOf(span: Span): string {
+  return (span as Partial<SchemeSpan>).color ?? TOPIC_COLORS[span.topicId] ?? 'currentColor'
+}
+
+function buildSchemes(): void {
+  for (const scheme of SCHEMES) {
+    const option = document.createElement('option')
+    option.value = scheme.id
+    option.textContent = scheme.name.en ?? scheme.name.ar
+    schemeSelect.append(option)
+  }
+}
+
+/**
+ * The legend of the selected mushaf: its classes in order of precedence, and the
+ * classes its print has that the corpus cannot produce yet, said to be missing
+ * rather than left out — an unlabelled gap reads as a complete colouring.
+ */
+function renderLegend(scheme: Scheme | undefined): void {
+  legend.replaceChildren()
+  legend.hidden = !scheme
+  if (!scheme) return
+  const item = (label: string, colour: string | null): HTMLLIElement => {
+    const li = document.createElement('li')
+    const swatch = document.createElement('span')
+    swatch.className = 'swatch'
+    swatch.setAttribute('aria-hidden', 'true')
+    if (colour) swatch.style.background = colour
+    const text = document.createElement('span')
+    text.lang = 'ar'
+    text.textContent = label
+    li.append(swatch, text)
+    return li
+  }
+  for (const entry of schemeLegend(scheme)) legend.append(item(entry.label.ar, entry.color))
+  for (const gap of scheme.missing ?? []) {
+    const li = item(`${gap.label?.ar ?? gap.class} — not covered yet`, null)
+    li.className = 'gap'
+    li.title = gap.reason
+    legend.append(li)
+  }
+}
 
 /**
  * A single rule to show on its own, or null for all of them.
@@ -148,9 +204,15 @@ function render(): void {
   // The rule list always reflects everything that applies; isolating one changes
   // what is drawn, not what is reported to be there.
   const drawn = isolatedRule ? found.filter((span) => span.ruleId === isolatedRule) : found
-  const shown = overlapToggle.checked
-    ? [...drawn].sort((a, b) => a.start - b.start)
-    : resolveOverlaps(drawn)
+  // A mushaf scheme settles overlaps by its own order, so the toggle does not apply to it.
+  const scheme = currentScheme()
+  overlapToggle.disabled = scheme !== undefined
+  renderLegend(scheme)
+  const shown: readonly Span[] = scheme
+    ? applyScheme(text, drawn, scheme)
+    : overlapToggle.checked
+      ? [...drawn].sort((a, b) => a.start - b.start)
+      : resolveOverlaps(drawn)
 
   reference.textContent = label
   output.replaceChildren()
@@ -191,7 +253,7 @@ function render(): void {
 
     const mark = document.createElement('span')
     mark.className = 'mark'
-    mark.style.color = TOPIC_COLORS[span.topicId] ?? 'currentColor'
+    mark.style.color = colourOf(span)
     mark.textContent = bridged[index]!
     mark.title = describe(span)
     mark.setAttribute('aria-label', describe(span))
@@ -351,6 +413,7 @@ surahSelect.addEventListener('change', () => {
 ayahSelect.addEventListener('change', reset)
 customInput.addEventListener('input', reset)
 overlapToggle.addEventListener('change', render)
+schemeSelect.addEventListener('change', render)
 
 buildSurahs()
 // Al-Fatiha 1:7 to open on: long enough to carry several rulings at once, and it
@@ -359,4 +422,5 @@ surahSelect.value = '1'
 buildAyahs()
 ayahSelect.value = '7'
 buildTopicFilter()
+buildSchemes()
 render()

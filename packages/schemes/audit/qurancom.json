@@ -1,0 +1,132 @@
+{
+ "source": "api.quran.com/api/v4/quran/verses/uthmani_tajweed, all 6,236 āyāt",
+ "method": "scripts/audit-scheme-qurancom.ts: letters aligned by longest common subsequence, compared letter by letter",
+ "scheme": "qurancom",
+ "corpusVersion": "0.4.2",
+ "alignment": {
+  "alignedLetters": 325048,
+  "unalignedLetters": 2552
+ },
+ "report": "reports/scheme-qurancom.json",
+ "classes": {
+  "ghunnah": {
+   "theirLetters": 4823,
+   "ourLetters": 4882,
+   "agree": 4817,
+   "recall": "99.88%",
+   "precision": "98.67%"
+  },
+  "ham-wasl": {
+   "theirLetters": 13252,
+   "ourLetters": 13252,
+   "agree": 13252,
+   "recall": "100.00%",
+   "precision": "100.00%"
+  },
+  "idgham-ghunnah": {
+   "theirLetters": 8554,
+   "ourLetters": 8736,
+   "agree": 8492,
+   "recall": "99.28%",
+   "precision": "97.21%"
+  },
+  "idgham-mutajanisayn": {
+   "theirLetters": 58,
+   "ourLetters": 58,
+   "agree": 58,
+   "recall": "100.00%",
+   "precision": "100.00%"
+  },
+  "idgham-shafawi": {
+   "theirLetters": 1663,
+   "ourLetters": 1663,
+   "agree": 1663,
+   "recall": "100.00%",
+   "precision": "100.00%"
+  },
+  "idgham-wo-ghunnah": {
+   "theirLetters": 2267,
+   "ourLetters": 2307,
+   "agree": 2258,
+   "recall": "99.60%",
+   "precision": "97.88%"
+  },
+  "idgham_mutaqaribayn": {
+   "theirLetters": 13,
+   "ourLetters": 0,
+   "agree": 0,
+   "recall": "0.00%",
+   "precision": "n/a"
+  },
+  "ikhafa": {
+   "theirLetters": 10944,
+   "ourLetters": 10973,
+   "agree": 10863,
+   "recall": "99.26%",
+   "precision": "99.00%"
+  },
+  "ikhafa-shafawi": {
+   "theirLetters": 989,
+   "ourLetters": 989,
+   "agree": 989,
+   "recall": "100.00%",
+   "precision": "100.00%"
+  },
+  "iqlab": {
+   "theirLetters": 1112,
+   "ourLetters": 1184,
+   "agree": 1110,
+   "recall": "99.82%",
+   "precision": "93.75%"
+  },
+  "laam-shamsiyah": {
+   "theirLetters": 2608,
+   "ourLetters": 2597,
+   "agree": 2597,
+   "recall": "99.58%",
+   "precision": "100.00%"
+  },
+  "madda-necessary": {
+   "theirLetters": 143,
+   "ourLetters": 150,
+   "agree": 143,
+   "recall": "100.00%",
+   "precision": "95.33%"
+  },
+  "madda-normal": {
+   "theirLetters": 8834,
+   "ourLetters": 8640,
+   "agree": 8413,
+   "recall": "95.23%",
+   "precision": "97.37%"
+  },
+  "madda-obligatory": {
+   "theirLetters": 5165,
+   "ourLetters": 5159,
+   "agree": 5158,
+   "recall": "99.86%",
+   "precision": "99.98%"
+  },
+  "madda-permissible": {
+   "theirLetters": 4543,
+   "ourLetters": 4535,
+   "agree": 4535,
+   "recall": "99.82%",
+   "precision": "100.00%"
+  },
+  "qalaqah": {
+   "theirLetters": 3834,
+   "ourLetters": 3834,
+   "agree": 3834,
+   "recall": "100.00%",
+   "precision": "100.00%"
+  },
+  "slnt": {
+   "theirLetters": 4159,
+   "ourLetters": 4172,
+   "agree": 4159,
+   "recall": "100.00%",
+   "precision": "99.69%"
+  }
+ }
+}

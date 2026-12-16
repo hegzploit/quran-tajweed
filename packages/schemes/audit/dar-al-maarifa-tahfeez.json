@@ -1,0 +1,1620 @@
+{
+  "source": "sources/dar-al-maarifa-tahfeez.md — archive.org Quran26, مصحف التجويد والتحفيظ، ملون، ط دار المعرفة; single pages from Quran26_jp2.zip, scan n = page + 8",
+  "method": "Each sampled page read from the full-resolution jp2 (about 3830×5680), at full size where a colour was in doubt, word by word against this scheme applied to the corpus annotations for the same āyāt. Every sampled page (2, 5, 9, 13, 14, 49, 106, 187, 305, 483, 604) was read in this copy; book 2134 was read for the classes the two editions share, and the places where they differ are noted in each class.",
+  "scheme": "dar-al-maarifa-tahfeez",
+  "corpusVersion": "0.4.2",
+  "pages": {
+    "2": "2:1–5",
+    "5": "2:25–29",
+    "9": "2:58–61",
+    "13": "2:84–88",
+    "14": "2:89–93",
+    "49": "2:283–286",
+    "106": "4:176–5:2",
+    "187": "9:1–6",
+    "305": "19:1–11",
+    "483": "42:1–10",
+    "604": "112:1–114:6"
+  },
+  "verdicts": {
+    "agree": "the print and the scheme colour the same letter the same way",
+    "agree-letter": "the same ruling in the same colour, but the print colours only a mark (a dagger alef, a small wāw or yāʾ, a tanween) and the scheme colours the letter it is written on, because text cannot colour a mark apart from its letter",
+    "diverge": "the print and the scheme differ; the reason follows"
+  },
+  "classes": {
+    "madd-lazim": {
+      "checked": 6,
+      "surahs": [
+        1,
+        2,
+        5,
+        19,
+        42
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:1",
+          "word": "الٓمٓ",
+          "verdict": "agree"
+        },
+        {
+          "page": 1,
+          "ayah": "1:7",
+          "word": "ٱلضَّآلِّينَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "ءَآمِّينَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:1",
+          "word": "كٓهيعٓصٓ",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:1",
+          "word": "حمٓ",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:2",
+          "word": "عٓسٓقٓ",
+          "verdict": "agree"
+        }
+      ]
+    },
+    "madd-wajib": {
+      "checked": 14,
+      "surahs": [
+        2,
+        4,
+        5,
+        9,
+        19,
+        42
+      ],
+      "diverge": 2,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:4",
+          "word": "بِمَآ",
+          "verdict": "agree"
+        },
+        {
+          "page": 2,
+          "ayah": "2:4",
+          "word": "وَمَآ",
+          "verdict": "agree"
+        },
+        {
+          "page": 2,
+          "ayah": "2:5",
+          "word": "أُوْلَٰٓئِكَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:26",
+          "word": "مَاذَآ",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:284",
+          "word": "يَشَآءُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "وَلَهُۥٓ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "كَانُوٓاْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:1",
+          "word": "يَٰٓأَيُّهَا",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:1",
+          "word": "بَرَآءَةٞ",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:3",
+          "word": "بَرِيٓءٞ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:3",
+          "word": "نِدَآءً",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:6",
+          "word": "أَوۡلِيَآءَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:26",
+          "word": "يَسۡتَحۡيِۦٓ",
+          "verdict": "diverge: the print colours the small yāʾ red (munfaṣil); the corpus has no madd ruling on a small yāʾ before a hamzah in the next word"
+        },
+        {
+          "page": 305,
+          "ayah": "19:2",
+          "word": "زَكَرِيَّآ",
+          "verdict": "diverge: the print colours the madd at the end of the āyah red, read on into إِذۡ of 19:3; the corpus does not join āyāt"
+        }
+      ]
+    },
+    "madd-jaiz": {
+      "checked": 12,
+      "surahs": [
+        2,
+        4,
+        5,
+        9,
+        42,
+        114
+      ],
+      "diverge": 2,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:3",
+          "word": "يُنفِقُونَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 2,
+          "ayah": "2:4",
+          "word": "يُوقِنُونَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:25",
+          "word": "خَٰلِدُونَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "عَلِيمُۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:1",
+          "word": "يُرِيدُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "ٱلۡعِقَابِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:6",
+          "word": "يَعۡلَمُونَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:10",
+          "word": "أُنِيبُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "114:1",
+          "word": "ٱلنَّاسِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "114:4",
+          "word": "ٱلۡخَنَّاسِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 2,
+          "ayah": "2:2",
+          "word": "فِيهِۛ",
+          "verdict": "diverge: the print reads a stop at the waqf sign inside the āyah and colours the stop ruling; the corpus applies stop rulings only at the end of an āyah"
+        },
+        {
+          "page": 49,
+          "ayah": "2:285",
+          "word": "وَٱلۡمُؤۡمِنُونَۚ",
+          "verdict": "diverge: the print reads a stop at the waqf sign inside the āyah and colours the stop ruling; the corpus applies stop rulings only at the end of an āyah"
+        }
+      ]
+    },
+    "madd-2": {
+      "checked": 13,
+      "surahs": [
+        2,
+        5,
+        9,
+        19,
+        42,
+        112,
+        113
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:2",
+          "word": "ذَٰلِكَ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 2,
+          "ayah": "2:2",
+          "word": "ٱلۡكِتَٰبُ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 2,
+          "ayah": "2:5",
+          "word": "عَلَىٰ",
+          "verdict": "agree",
+          "note": "the dagger alef on ى is black in the print, and the scheme leaves it uncoloured (checked again on the white-paper copy Quran26)"
+        },
+        {
+          "page": 49,
+          "ayah": "2:283",
+          "word": "فَرِهَٰنٞ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 49,
+          "ayah": "2:283",
+          "word": "رَبَّهُۥ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 106,
+          "ayah": "5:1",
+          "word": "ٱلۡأَنۡعَٰمِ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "وَرِضۡوَٰنٗا",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 187,
+          "ayah": "9:6",
+          "word": "حَتَّىٰ",
+          "verdict": "agree",
+          "note": "the dagger alef on ى is black in the print, and the scheme leaves it uncoloured (checked again on the white-paper copy Quran26)"
+        },
+        {
+          "page": 305,
+          "ayah": "19:3",
+          "word": "نَادَىٰ",
+          "verdict": "agree",
+          "note": "the dagger alef on ى is black in the print, and the scheme leaves it uncoloured (checked again on the white-paper copy Quran26)"
+        },
+        {
+          "page": 305,
+          "ayah": "19:7",
+          "word": "يَحۡيَىٰ",
+          "verdict": "agree",
+          "note": "the dagger alef on ى is black in the print, and the scheme leaves it uncoloured (checked again on the white-paper copy Quran26)"
+        },
+        {
+          "page": 483,
+          "ayah": "42:7",
+          "word": "ٱلۡقُرَىٰ",
+          "verdict": "agree",
+          "note": "the dagger alef on ى is black in the print, and the scheme leaves it uncoloured (checked again on the white-paper copy Quran26)"
+        },
+        {
+          "page": 604,
+          "ayah": "113:4",
+          "word": "ٱلنَّفَّٰثَٰتِ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 604,
+          "ayah": "112:4",
+          "word": "لَّهُۥ",
+          "verdict": "agree-letter"
+        }
+      ]
+    },
+    "silent-al": {
+      "checked": 12,
+      "surahs": [
+        2,
+        4,
+        5,
+        9,
+        19,
+        42,
+        112,
+        114
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:3",
+          "word": "ٱلصَّلَوٰةَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:29",
+          "word": "ٱلسَّمَآءِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "ٱلثُّلُثَانِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "فَلِلذَّكَرِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "ٱلشَّهۡرَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "وَٱلتَّقۡوَىٰ",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:5",
+          "word": "ٱلزَّكَوٰةَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:4",
+          "word": "ٱلرَّأۡسُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:5",
+          "word": "ٱلرَّحِيمُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "112:2",
+          "word": "ٱلصَّمَدُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "114:1",
+          "word": "ٱلنَّاسِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "114:6",
+          "word": "وَٱلنَّاسِ",
+          "verdict": "agree"
+        }
+      ],
+      "notes": [
+        "The checks refer to the lām. A hamzat al-waṣl that begins a word stays black in the print, and the scheme leaves it black."
+      ]
+    },
+    "silent": {
+      "checked": 13,
+      "surahs": [
+        2,
+        4,
+        5,
+        9,
+        19,
+        42
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:3",
+          "word": "ٱلصَّلَوٰةَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 2,
+          "ayah": "2:3",
+          "word": "بِٱلۡغَيۡبِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 2,
+          "ayah": "2:4",
+          "word": "وَٱلَّذِينَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:25",
+          "word": "ءَامَنُواْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 2,
+          "ayah": "2:5",
+          "word": "أُوْلَٰٓئِكَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "تَضِلُّواْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:1",
+          "word": "بِٱلۡعُقُودِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "فَٱصۡطَادُواْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:2",
+          "word": "وَٱعۡلَمُوٓاْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:5",
+          "word": "ٱلزَّكَوٰةَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:4",
+          "word": "وَٱشۡتَعَلَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:6",
+          "word": "وَٱجۡعَلۡهُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:9",
+          "word": "فَٱللَّهُ",
+          "verdict": "agree"
+        }
+      ],
+      "notes": [
+        "Checks on a word beginning with ٱ (بِٱلۡغَيۡبِ aside) refer to the grey letter inside it: the wāw of ٱلصَّلَوٰة and ٱلزَّكَوٰة, or a hamzat al-waṣl after a prefix."
+      ]
+    },
+    "idgham": {
+      "checked": 10,
+      "surahs": [
+        2,
+        4,
+        5,
+        19,
+        42,
+        112
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:5",
+          "word": "مِّن",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:26",
+          "word": "أَن",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:27",
+          "word": "أَن",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:284",
+          "word": "لِمَن",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:285",
+          "word": "مِن",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "يَكُن",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "مِّن",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:5",
+          "word": "مِن",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "112:4",
+          "word": "يَكُن",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:8",
+          "word": "وَلَٰكِن",
+          "verdict": "agree"
+        }
+      ]
+    },
+    "ghunnah": {
+      "checked": 11,
+      "surahs": [
+        2,
+        4,
+        5,
+        9,
+        19,
+        42,
+        113,
+        114
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:3",
+          "word": "يُنفِقُونَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 2,
+          "ayah": "2:4",
+          "word": "أُنزِلَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:25",
+          "word": "أَنَّ",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:284",
+          "word": "يُحَاسِبۡكُم",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "ٱلۡأُنثَيَيۡنِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:1",
+          "word": "وَأَنتُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:4",
+          "word": "فَأَتِمُّوٓاْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:4",
+          "word": "إِنِّي",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:6",
+          "word": "عَلَيۡهِمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "113:2",
+          "word": "مِن",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "114:1",
+          "word": "ٱلنَّاسِ",
+          "verdict": "agree"
+        }
+      ]
+    },
+    "ghunnah-idgham": {
+      "checked": 10,
+      "surahs": [
+        2,
+        4,
+        5,
+        9,
+        19,
+        42
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 5,
+          "ayah": "2:25",
+          "word": "وَلَهُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:26",
+          "word": "يَضۡرِبَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:26",
+          "word": "يُضِلُّ",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:283",
+          "word": "وَلَمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:284",
+          "word": "يَشَآءُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "وَنِسَآءٗ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "وَإِذَا",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:2",
+          "word": "وَٱعۡلَمُوٓاْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:5",
+          "word": "وَرَآءِي",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:8",
+          "word": "يُدۡخِلُ",
+          "verdict": "agree"
+        }
+      ]
+    },
+    "raa-tafkheem": {
+      "checked": 20,
+      "surahs": [
+        2,
+        4,
+        5,
+        9,
+        19,
+        42,
+        113
+      ],
+      "diverge": 8,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:2",
+          "word": "رَيۡبَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:25",
+          "word": "رُزِقُواْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:283",
+          "word": "رَبَّهُۥ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "تَرَكَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:1",
+          "word": "غَيۡرَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "شَعَٰٓئِرَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:1",
+          "word": "بَرَآءَةٞ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:2",
+          "word": "ذِكۡرُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:5",
+          "word": "يَتَفَطَّرۡنَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "113:1",
+          "word": "بِرَبِّ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:26",
+          "word": "كَثِيرٗا",
+          "verdict": "diverge: the print colours the rāʾ blue; the corpus has no rāʾ ruling on a rāʾ with tanween"
+        },
+        {
+          "page": 187,
+          "ayah": "9:3",
+          "word": "خَيۡرٞ",
+          "verdict": "diverge: as كَثِيرٗا"
+        },
+        {
+          "page": 187,
+          "ayah": "9:5",
+          "word": "غَفُورٞ",
+          "verdict": "diverge: as كَثِيرٗا"
+        },
+        {
+          "page": 305,
+          "ayah": "19:5",
+          "word": "عَاقِرٗا",
+          "verdict": "diverge: as كَثِيرٗا — and the letter is drawn green instead, for the tanween"
+        },
+        {
+          "page": 49,
+          "ayah": "2:286",
+          "word": "إِصۡرٗا",
+          "verdict": "diverge: as عَاقِرٗا"
+        },
+        {
+          "page": 5,
+          "ayah": "2:28",
+          "word": "تُرۡجَعُونَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:7",
+          "word": "قُرۡءَانًا",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:285",
+          "word": "ٱلۡمَصِيرُ",
+          "verdict": "diverge: the print leaves the rāʾ black, read as stopped after a yāʾ sākinah at the end of the āyah (tarqīq for waqf); the corpus reads the rāʾ joined, with its ḍammah"
+        },
+        {
+          "page": 49,
+          "ayah": "2:286",
+          "word": "وَٱرۡحَمۡنَآ",
+          "verdict": "diverge: the print colours the rāʾ blue; raa-tafkheem.4, a rāʾ sākinah after hamzat al-waṣl, is disabled in the corpus"
+        },
+        {
+          "page": 5,
+          "ayah": "2:26",
+          "word": "كَثِيرٗا",
+          "verdict": "diverge: as كَثِيرٗا above, the second one in the āyah"
+        }
+      ],
+      "note": "Legend «تفخيم»: the rāʾ keeps the class of dar-al-maarifa, now shown together with the heavy letters in one colour."
+    },
+    "qalqalah": {
+      "checked": 15,
+      "surahs": [
+        2,
+        4,
+        5,
+        9,
+        19,
+        42,
+        112,
+        113
+      ],
+      "diverge": 3,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:3",
+          "word": "رَزَقۡنَٰهُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:25",
+          "word": "تَجۡرِي",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:284",
+          "word": "تُبۡدُواْ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:1",
+          "word": "يُرِيدُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "ٱلۡهَدۡيَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "يَجۡرِمَنَّكُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:3",
+          "word": "تُبۡتُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:2",
+          "word": "عَبۡدَهُۥ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:8",
+          "word": "وَقَدۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 483,
+          "ayah": "42:8",
+          "word": "يُدۡخِلُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "112:1",
+          "word": "أَحَدٌ",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "113:1",
+          "word": "ٱلۡفَلَقِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 13,
+          "ayah": "2:85",
+          "word": "ٱلۡعَذَابِۗ",
+          "verdict": "diverge: the print reads a stop at the waqf sign inside the āyah and colours the stop ruling; the corpus applies stop rulings only at the end of an āyah"
+        },
+        {
+          "page": 14,
+          "ayah": "2:90",
+          "word": "غَضَبٖۚ",
+          "verdict": "diverge: the print reads a stop at the waqf sign inside the āyah and colours the stop ruling; the corpus applies stop rulings only at the end of an āyah"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "وَلَدٞۚ",
+          "verdict": "diverge: the print reads a stop at the waqf sign inside the āyah and colours the stop ruling; the corpus applies stop rulings only at the end of an āyah"
+        }
+      ]
+    },
+    "ghunnah-tanween": {
+      "checked": 10,
+      "surahs": [
+        2,
+        4,
+        9,
+        19,
+        42
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 49,
+          "ayah": "2:283",
+          "word": "كَاتِبٗا",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 187,
+          "ayah": "9:4",
+          "word": "أَحَدٗا",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 187,
+          "ayah": "9:5",
+          "word": "مَرۡصَدٖ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 305,
+          "ayah": "19:10",
+          "word": "ءَايَةٗ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 305,
+          "ayah": "19:10",
+          "word": "لَيَالٖ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 483,
+          "ayah": "42:7",
+          "word": "فَرِيقٞ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 5,
+          "ayah": "2:28",
+          "word": "أَمۡوَٰتٗا",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 5,
+          "ayah": "2:29",
+          "word": "جَمِيعٗا",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "أُخۡتٞ",
+          "verdict": "agree-letter"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "وَنِسَآءٗ",
+          "verdict": "agree-letter"
+        }
+      ]
+    },
+    "idgham-tanween": {
+      "checked": 1,
+      "surahs": [
+        2
+      ],
+      "diverge": 0,
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:5",
+          "word": "هُدٗى مِّن",
+          "verdict": "agree",
+          "note": "the print draws the tanween as two strokes, one of them grey; the KFGQPC text has one character for it, so the whole tanween is grey"
+        }
+      ],
+      "pending": [
+        "this class was added once marks could be coloured apart from their letter; the full audit of every page covers it"
+      ]
+    },
+    "tafkheem": {
+      "checks": [
+        {
+          "page": 9,
+          "ayah": "2:58",
+          "word": "قُلۡنَا",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:58",
+          "word": "خَطَٰيَٰكُمۡ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree",
+          "note": "خ and ط both blue-grey"
+        },
+        {
+          "page": 9,
+          "ayah": "2:59",
+          "word": "ظَلَمُواْ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:59",
+          "word": "غَيۡرَ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:61",
+          "word": "طَعَامٖ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:61",
+          "word": "مِصۡرٗا",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree",
+          "note": "a heavy letter with sukūn after kasrah: tafkheem-rank-4-jazari"
+        },
+        {
+          "page": 9,
+          "ayah": "2:61",
+          "word": "ٱلۡأَرۡضُ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:61",
+          "word": "بَقۡلِهَا",
+          "print": "qalqalah",
+          "ours": "qalqalah",
+          "verdict": "agree",
+          "note": "a ق with sukūn takes the qalqalah colour, not tafkhīm"
+        },
+        {
+          "page": 305,
+          "ayah": "19:4",
+          "word": "ٱلۡعَظۡمُ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:5",
+          "word": "خِفۡتُ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree",
+          "note": "a heavy letter with kasrah is coloured too"
+        },
+        {
+          "page": 305,
+          "ayah": "19:8",
+          "word": "عَاقِرٗا",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:8",
+          "word": "بَلَغۡتُ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:9",
+          "word": "خَلَقۡتُكَ",
+          "print": "tafkheem + qalqalah",
+          "ours": "tafkheem + qalqalah",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "112:2",
+          "word": "ٱلصَّمَدُ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "113:3",
+          "word": "غَاسِقٍ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 604,
+          "ayah": "114:4",
+          "word": "ٱلۡخَنَّاسِ",
+          "print": "tafkheem",
+          "ours": "tafkheem",
+          "verdict": "agree"
+        },
+        {
+          "page": 5,
+          "ayah": "2:25",
+          "word": "رِّزۡقٗا",
+          "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        },
+        {
+          "page": 13,
+          "ayah": "2:85",
+          "word": "فَرِيقٗا",
+          "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        },
+        {
+          "page": 13,
+          "ayah": "2:85",
+          "word": "بِبَعۡضٖ",
+          "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        },
+        {
+          "page": 13,
+          "ayah": "2:87",
+          "word": "فَفَرِيقٗا",
+          "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        },
+        {
+          "page": 13,
+          "ayah": "2:87",
+          "word": "وَفَرِيقٗا",
+          "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        },
+        {
+          "page": 14,
+          "ayah": "2:89",
+          "word": "مُصَدِّقٞ",
+          "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        },
+        {
+          "page": 14,
+          "ayah": "2:91",
+          "word": "مُصَدِّقٗا",
+          "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        },
+        {
+          "page": 49,
+          "ayah": "2:283",
+          "word": "بَعۡضٗا",
+          "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        },
+        {
+          "page": 483,
+          "ayah": "42:7",
+          "word": "فَرِيقٞ",
+          "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        },
+        {
+          "page": 483,
+          "ayah": "42:7",
+          "word": "وَفَرِيقٞ",
+          "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        }
+      ],
+      "pending": [
+        "More sūrahs, and the heavy letters with tanween."
+      ],
+      "notes": [
+        "The lām of the word Allah after a fatḥah or ḍammah is drawn in this colour too (2:26, 5:2, 42:5, 42:9). The corpus lam-jalalah rules are disabled, so the scheme lists it under missing."
+      ],
+      "checked": 26,
+      "surahs": [
+        2,
+        19,
+        42,
+        112,
+        113,
+        114
+      ],
+      "diverge": 10
+    },
+    "madd-2-waw": {
+      "checks": [
+        {
+          "page": 2,
+          "ayah": "2:3",
+          "word": "ٱلصَّلَوٰةَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 13,
+          "ayah": "2:85",
+          "word": "ٱلۡحَيَوٰةِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 13,
+          "ayah": "2:86",
+          "word": "ٱلۡحَيَوٰةَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:5",
+          "word": "ٱلصَّلَوٰةَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:5",
+          "word": "ٱلزَّكَوٰةَ",
+          "verdict": "agree"
+        }
+      ],
+      "notes": [
+        "The wāw of ٱلصَّلَوٰة, ٱلزَّكَوٰة, ٱلۡحَيَوٰة is grey (class silent) and its small alef is drawn in the madd-2 colour."
+      ],
+      "checked": 5,
+      "surahs": [
+        2,
+        9
+      ],
+      "diverge": 0
+    },
+    "madd-2-ya": {
+      "checks": [
+        {
+          "page": 5,
+          "ayah": "2:29",
+          "word": "فَسَوَّىٰهُنَّ",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:286",
+          "word": "مَوۡلَىٰنَا",
+          "verdict": "agree"
+        },
+        {
+          "page": 2,
+          "ayah": "2:5",
+          "word": "عَلَىٰ",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:61",
+          "word": "أَدۡنَىٰ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "وَٱلتَّقۡوَىٰۖ",
+          "verdict": "agree"
+        }
+      ],
+      "notes": [
+        "A yāʾ with a small alef inside a word: the yāʾ is grey (silent-ya) and the small alef takes the madd-2 colour. A final ىٰ, as in عَلَىٰ, stays black; the scheme leaves it out with exceptWordEnd, which also skips waqf signs after the word. The last three checks are these black final ىٰ."
+      ],
+      "checked": 5,
+      "surahs": [
+        2,
+        5
+      ],
+      "diverge": 0
+    },
+    "silent-ya": {
+      "checks": [
+        {
+          "page": 5,
+          "ayah": "2:29",
+          "word": "فَسَوَّىٰهُنَّ",
+          "verdict": "agree"
+        },
+        {
+          "page": 49,
+          "ayah": "2:286",
+          "word": "مَوۡلَىٰنَا",
+          "verdict": "agree"
+        },
+        {
+          "page": 2,
+          "ayah": "2:5",
+          "word": "عَلَىٰ",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:61",
+          "word": "أَدۡنَىٰ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "5:2",
+          "word": "وَٱلتَّقۡوَىٰۖ",
+          "verdict": "agree"
+        }
+      ],
+      "notes": [
+        "See madd-2-ya."
+      ],
+      "checked": 5,
+      "surahs": [
+        2,
+        5
+      ],
+      "diverge": 0
+    },
+    "ghunnah-iqlab": {
+      "checks": [
+        {
+          "page": 5,
+          "ayah": "2:27",
+          "word": "مِنۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:61",
+          "word": "تُنۢبِتُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:61",
+          "word": "مِنۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 13,
+          "ayah": "2:87",
+          "word": "مِنۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 14,
+          "ayah": "2:91",
+          "word": "أَنۢبِيَآءَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 14,
+          "ayah": "2:92",
+          "word": "مِنۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:4",
+          "word": "أَكُنۢ",
+          "verdict": "agree"
+        }
+      ],
+      "notes": [
+        "Iqlāb: the small mīm is green; the nūn it replaces is grey (class iqlab)."
+      ],
+      "checked": 7,
+      "surahs": [
+        2,
+        19
+      ],
+      "diverge": 0
+    },
+    "iqlab": {
+      "checks": [
+        {
+          "page": 5,
+          "ayah": "2:27",
+          "word": "مِنۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:61",
+          "word": "تُنۢبِتُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 9,
+          "ayah": "2:61",
+          "word": "مِنۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 13,
+          "ayah": "2:87",
+          "word": "مِنۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 14,
+          "ayah": "2:91",
+          "word": "أَنۢبِيَآءَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 14,
+          "ayah": "2:92",
+          "word": "مِنۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 305,
+          "ayah": "19:4",
+          "word": "أَكُنۢ",
+          "verdict": "agree"
+        }
+      ],
+      "notes": [
+        "See ghunnah-iqlab."
+      ],
+      "checked": 7,
+      "surahs": [
+        2,
+        19
+      ],
+      "diverge": 0
+    },
+    "ghunnah-iqlab-tanween": {
+      "checks": [
+        {
+          "page": 13,
+          "ayah": "2:87",
+          "word": "رَسُولُۢ",
+          "verdict": "agree"
+        },
+        {
+          "page": 13,
+          "ayah": "2:88",
+          "word": "غُلۡفُۢۚ",
+          "verdict": "agree"
+        },
+        {
+          "page": 106,
+          "ayah": "4:176",
+          "word": "عَلِيمُۢ",
+          "verdict": "diverge: the print colours the small mīm green, reading on past the end of the āyah; the corpus has no iqlāb span at the end of an āyah"
+        }
+      ],
+      "notes": [
+        "Iqlāb on a tanwīn: only the small mīm is green; the vowel of the tanwīn stays black. A waqf sign after the word does not stop it (غُلۡفُۢۚ). The edition reads on at the end of an āyah too (عَلِيمُۢ); book 2134 does not."
+      ],
+      "checked": 3,
+      "surahs": [
+        2,
+        4
+      ],
+      "diverge": 1
+    },
+    "idgham-mutajanisain": {
+      "checks": [
+        {
+          "page": 187,
+          "ayah": "9:1",
+          "word": "عَٰهَدتُّم",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:4",
+          "word": "عَٰهَدتُّم",
+          "verdict": "agree"
+        },
+        {
+          "page": 187,
+          "ayah": "9:5",
+          "word": "وَجَدتُّمُوهُمۡ",
+          "verdict": "agree"
+        }
+      ],
+      "notes": [
+        "The dāl merged into a following tāʾ is grey, as the legend «إدغام» shows it. The corpus files these under mutamathilain-idgham-kamil.32–37 (disputed), so the class lists those rules."
+      ],
+      "checked": 3,
+      "surahs": [
+        9
+      ],
+      "diverge": 0
+    }
+  },
+  "uncoloured": []
+}

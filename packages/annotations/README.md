@@ -1,25 +1,25 @@
-# @quran.ws/tajwid-annotations
+# @quran.ws/tajweed-annotations
 
-Precomputed tajweed annotations for the whole muṣḥaf: **155,314 spans** from
-**171 rules**, across **6,235 of the 6,236 āyāt** of the riwāyah of
+Precomputed tajweed annotations for the whole muṣḥaf: **175,901 spans** from
+**179 rules**, across **6,235 of the 6,236 āyāt** of the riwāyah of
 **Ḥafṣ ʿan ʿĀṣim**.
 
 This package is data only. It has no dependencies and no code. It exists so an
 app can render tajweed without shipping the engine — the engine that produced
-it is [`@quran.ws/tajwid`](../core), running the corpus in
-[`@quran.ws/tajwid-rules`](../rules).
+it is [`@quran.ws/tajweed`](../core), running the corpus in
+[`@quran.ws/tajweed-rules`](../rules).
 
 ```bash
-npm install @quran.ws/tajwid-annotations
+npm install @quran.ws/tajweed-annotations
 ```
 
 ```js
-import annotations from '@quran.ws/tajwid-annotations'
+import annotations from '@quran.ws/tajweed-annotations'
 
 annotations.corpusVersion   // '0.4.2'
 annotations.riwayah         // 'hafs-an-asim'
 annotations.edition.sha256  // 'b5d29736…' — the text these offsets are measured against
-annotations.ruleIds.length  // 171
+annotations.ruleIds.length  // 179
 ```
 
 ## The shape
@@ -29,24 +29,28 @@ by two more numbers when the ruling is about only part of the match:
 
 ```js
 annotations.spans['1:1']
-// [[8, 10, 52], [17, 18, 22], [22, 25, 129, 24, 25], [30, 31, 22], [33, 38, 166, 35, 36], [33, 36, 131, 35, 36]]
-//    ↑   ↑   ↑
-//    │   │   └─ index into annotations.ruleIds
-//    │   └───── end, half-open
-//    └───────── start — a code-point position, not a UTF-16 index
+// [[4, 8, 177, 7, 8], [8, 10, 52], [12, 16, 177, 15, 16], [15, 20, 172, 16, 17], [17, 18, 22], [22, 25, 129, 24, 25], [25, 29, 177, 28, 29], [28, 33, 172, 29, 30], [30, 31, 22], [33, 38, 166, 35, 36], [33, 36, 131, 35, 36]]
+//   ↑  ↑  ↑    ↑  ↑
+//   │  │  │    └──┴─ focusStart, focusEnd — present only when the focus is narrower
+//   │  │  └───────── index into annotations.ruleIds
+//   │  └──────────── end, half-open
+//   └─────────────── start — a code-point position, not a UTF-16 index
 ```
 
 ```js
-const [start, end, rule] = annotations.spans['1:1'][0]
-annotations.ruleIds[rule]                  // 'mutamathilain-idgham-kamil.23'
-[...ayahText].slice(start, end).join('')   // 'لل'
+const [start, end, rule, focusStart, focusEnd] = annotations.spans['1:1'][0]
+annotations.ruleIds[rule]                            // 'suqut-hamzat-al-wasl.2'
+[...ayahText].slice(start, end).join('')             // 'مِ ٱ'
+[...ayahText].slice(focusStart, focusEnd).join('')   // 'ٱ'
 ```
 
 ### The focus
 
 `start` and `end` cover the whole match, condition included. The fourth and
 fifth numbers, when present, are `focusStart` and `focusEnd`: the letter or
-letters the ruling is about. Colour those. In `[22, 25, 129, 24, 25]` the match
+letters the ruling is about. Colour those. In `[4, 8, 177, 7, 8]` the match is
+`مِ ٱ`, the hamzat al-waṣl and the letter before it that shows the reading
+continues, and the ruling is on `ٱ` alone; in `[22, 25, 129, 24, 25]` the match
 is `مَٰ` and the ruling is on `ٰ` alone; in قلقلة صغرى the match is the
 qalqalah letter and the letter after it, and the focus is the qalqalah letter.
 A three-number span's focus is the whole span. Idgham and izhar, rulings
@@ -77,7 +81,7 @@ is 6,236.
 that edition by a single code point — a different normalisation, a stripped
 mark, a different waqf convention — every span after that point is wrong, and
 nothing will tell you. If the digests do not match, run
-[`@quran.ws/tajwid`](../core) over your own text instead of using this package.
+[`@quran.ws/tajweed`](../core) over your own text instead of using this package.
 
 ## No Quranic text is distributed here
 

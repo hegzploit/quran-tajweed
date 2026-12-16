@@ -9,6 +9,7 @@
  */
 
 import { resolveOverlaps, toFocus } from './engine.js'
+import { applyScheme, type Scheme, type SchemeSpan } from './scheme.js'
 import { bridgeJoins, clusterEndIn } from './shaping.js'
 import { ALLOWED_MARKS, isStackedMark, toCodePoints } from './unicode.js'
 import type { Corpus, Span } from './types.js'
@@ -44,6 +45,8 @@ export const TOPIC_COLORS: Readonly<Record<string, string>> = {
   mushaddadatan: '#a16207',
   madd: '#be123c',
   qalqalah: '#15803d',
+  // Grey, the convention printed tajweed mushafs share for what is written and not said.
+  'silent-letters': '#64748b',
 }
 
 export interface RenderOptions {
@@ -56,6 +59,11 @@ export interface RenderOptions {
   readonly colors?: Readonly<Record<string, string>>
   /** Supplies the tooltip text for a span. Defaults to the rule's Arabic label. */
   readonly describe?: (span: Span) => string
+  /**
+   * Colour as a printed mushaf does: by its legend classes and its order of
+   * precedence. Replaces `colors` and `flatten`. See `applyScheme`.
+   */
+  readonly scheme?: Scheme
 }
 
 /**
@@ -80,12 +88,17 @@ export interface RenderOptions {
  * unaltered, nothing raised, and the reader sent looking at their font.
  */
 export function toHtml(ayahText: string, spans: readonly Span[], corpus: Corpus, options: RenderOptions = {}): string {
-  const { flatten = true, colors = TOPIC_COLORS, describe } = options
+  const { flatten = true, colors = TOPIC_COLORS, describe, scheme } = options
   const label = describe ?? defaultDescribe(corpus)
   const chars = toCodePoints(ayahText)
   // Only the focus is coloured: the letters a ruling is about, not its condition.
-  const focused = toFocus(spans)
-  const ordered = flatten ? resolveOverlaps(focused) : [...focused].sort((a, b) => a.start - b.start)
+  // A scheme narrows each span to its own target and settles overlaps by its own order.
+  const focused = scheme ? applyScheme(ayahText, spans, scheme) : toFocus(spans)
+  const ordered = scheme
+    ? focused
+    : flatten
+      ? resolveOverlaps(focused)
+      : [...focused].sort((a, b) => a.start - b.start)
 
   // Each piece becomes its own element, so each piece is a cut the shaper has to
   // be told about. They are collected before anything is written, because a
@@ -96,8 +109,9 @@ export function toHtml(ayahText: string, spans: readonly Span[], corpus: Corpus,
   for (const span of ordered) {
     // A focus can start on a mark (a tanween ruling is on the tanween). Text
     // cannot colour a mark apart from its letter, so the letter comes with it.
-    const start = clusterStartIn(chars, span.start)
-    const end = clusterEndIn(chars, span.end)
+    // A scheme's spans are already whole letters, or marks it colours on their own.
+    const start = scheme ? span.start : clusterStartIn(chars, span.start)
+    const end = scheme ? span.end : clusterEndIn(chars, span.end)
     if (start < cursor) {
       continue
     }
@@ -137,10 +151,14 @@ export function toHtml(ayahText: string, spans: readonly Span[], corpus: Corpus,
       if (!piece.span) {
         return text
       }
-      const color = colors[piece.span.topicId] ?? 'currentColor'
+      const classed = scheme ? (piece.span as SchemeSpan) : undefined
+      const color = classed ? classed.color : (colors[piece.span.topicId] ?? 'currentColor')
       const description = escapeHtml(label(piece.span))
+      const classAttributes = classed
+        ? ` tajweed-${escapeHtml(classed.classId)}" data-class="${escapeHtml(classed.classId)}`
+        : ''
       return (
-        `<span class="tajweed" data-rule="${escapeHtml(piece.span.ruleId)}" data-topic="${escapeHtml(
+        `<span class="tajweed${classAttributes}" data-rule="${escapeHtml(piece.span.ruleId)}" data-topic="${escapeHtml(
           piece.span.topicId,
         )}" style="color:${color}" title="${description}" aria-label="${description}">` + `${text}</span>`
       )
@@ -156,6 +174,7 @@ const ANSI: Readonly<Record<string, string>> = {
   mushaddadatan: '[38;5;136m',
   madd: '[38;5;161m',
   qalqalah: '[38;5;28m',
+  'silent-letters': '[38;5;245m',
 }
 const RESET = '[0m'
 

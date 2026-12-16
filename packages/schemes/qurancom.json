@@ -1,0 +1,318 @@
+{
+  "$schema": "./schema/scheme.schema.json",
+  "id": "qurancom",
+  "name": {
+    "ar": "ألوان التجويد في Quran.com",
+    "en": "Quran.com tajweed markup classes"
+  },
+  "riwayah": "hafs-an-asim",
+  "corpusVersion": "0.4.2",
+  "source": "sources/qurancom.md",
+  "printed": [],
+  "classes": [
+    {
+      "id": "madda-necessary",
+      "label": {
+        "ar": "المد اللازم",
+        "en": "Necessary madd",
+        "qurancom": "madda_necessary"
+      },
+      "color": "#000ebc",
+      "priority": 0,
+      "hukums": [
+        "madd-lazim-kalimi-muthaqqal",
+        "madd-lazim-kalimi-mukhaffaf",
+        "madd-lazim-harfi"
+      ],
+      "audit": "audit/qurancom.json#madda-necessary"
+    },
+    {
+      "id": "madda-obligatory",
+      "label": {
+        "ar": "المد الواجب",
+        "en": "Obligatory madd (verse level)",
+        "qurancom": "madda_obligatory"
+      },
+      "color": "#2144c1",
+      "priority": 1,
+      "hukums": [
+        "madd-muttasil",
+        "madd-munfasil",
+        "madd-silah-kubra"
+      ],
+      "audit": "audit/qurancom.json#madda-obligatory"
+    },
+    {
+      "id": "madda-permissible",
+      "label": {
+        "ar": "المد الجائز",
+        "en": "Permissible madd",
+        "qurancom": "madda_permissible"
+      },
+      "color": "#4050ff",
+      "priority": 2,
+      "hukums": [
+        "madd-arid-lissukoon"
+      ],
+      "audit": "audit/qurancom.json#madda-permissible"
+    },
+    {
+      "id": "madda-normal",
+      "label": {
+        "ar": "المد الطبيعي",
+        "en": "Normal madd",
+        "qurancom": "madda_normal"
+      },
+      "color": "#537fff",
+      "priority": 3,
+      "hukums": [
+        "madd-silah-sughra",
+        "madd-tabee-kalimi"
+      ],
+      "letters": [
+        "ٰ",
+        "ۥ",
+        "ۦ"
+      ],
+      "exceptLetters": [
+        "ى"
+      ],
+      "audit": "audit/qurancom.json#madda-normal"
+    },
+    {
+      "id": "iqlab",
+      "label": {
+        "ar": "الإقلاب",
+        "en": "Iqlab",
+        "qurancom": "iqlab"
+      },
+      "color": "#26bffd",
+      "priority": 4,
+      "hukums": [
+        "iqlab-noon",
+        "iqlab-tanween"
+      ],
+      "target": "span",
+      "audit": "audit/qurancom.json#iqlab"
+    },
+    {
+      "id": "idgham-shafawi",
+      "label": {
+        "ar": "الإدغام الشفوي",
+        "en": "Idgham shafawi",
+        "qurancom": "idgham_shafawi"
+      },
+      "color": "#58b800",
+      "priority": 5,
+      "hukums": [
+        "idgham-shafawi-meem"
+      ],
+      "audit": "audit/qurancom.json#idgham-shafawi"
+    },
+    {
+      "id": "idgham-mutajanisayn",
+      "label": {
+        "ar": "إدغام المتجانسين",
+        "en": "Idgham mutajanisayn",
+        "qurancom": "idgham_mutajanisayn"
+      },
+      "color": "#a1a1a1",
+      "priority": 6,
+      "rules": [
+        "mutamathilain-idgham-kamil.32",
+        "mutamathilain-idgham-kamil.33",
+        "mutamathilain-idgham-kamil.34",
+        "mutamathilain-idgham-kamil.35",
+        "mutamathilain-idgham-kamil.36",
+        "mutamathilain-idgham-kamil.37"
+      ],
+      "target": "focus-first",
+      "audit": "audit/qurancom.json#idgham-mutajanisayn"
+    },
+    {
+      "id": "idgham-ghunnah",
+      "label": {
+        "ar": "الإدغام بغنة",
+        "en": "Idgham with ghunnah",
+        "qurancom": "idgham_ghunnah"
+      },
+      "color": "#169200",
+      "priority": 7,
+      "hukums": [
+        "idgham-bi-ghunnah-noon",
+        "idgham-bi-ghunnah-tanween"
+      ],
+      "audit": "audit/qurancom.json#idgham-ghunnah"
+    },
+    {
+      "id": "idgham-wo-ghunnah",
+      "label": {
+        "ar": "الإدغام بغير غنة",
+        "en": "Idgham without ghunnah",
+        "qurancom": "idgham_wo_ghunnah"
+      },
+      "color": "#169200",
+      "priority": 8,
+      "hukums": [
+        "idgham-bila-ghunnah-noon",
+        "idgham-bila-ghunnah-tanween"
+      ],
+      "audit": "audit/qurancom.json#idgham-wo-ghunnah"
+    },
+    {
+      "id": "ikhafa-shafawi",
+      "label": {
+        "ar": "الإخفاء الشفوي",
+        "en": "Ikhfa shafawi",
+        "qurancom": "ikhafa_shafawi"
+      },
+      "color": "#d500b7",
+      "priority": 9,
+      "hukums": [
+        "ikhfa-shafawi-meem"
+      ],
+      "target": "span",
+      "audit": "audit/qurancom.json#ikhafa-shafawi"
+    },
+    {
+      "id": "ikhafa",
+      "label": {
+        "ar": "الإخفاء",
+        "en": "Ikhfa",
+        "qurancom": "ikhafa"
+      },
+      "color": "#9400a8",
+      "priority": 10,
+      "hukums": [
+        "ikhfa-haqiqi-noon",
+        "ikhfa-haqiqi-tanween"
+      ],
+      "target": "span",
+      "audit": "audit/qurancom.json#ikhafa"
+    },
+    {
+      "id": "ghunnah",
+      "label": {
+        "ar": "الغنة",
+        "en": "Ghunnah",
+        "qurancom": "ghunnah"
+      },
+      "color": "#ff7e1e",
+      "priority": 11,
+      "hukums": [
+        "noon-mushaddadah",
+        "meem-mushaddadah"
+      ],
+      "audit": "audit/qurancom.json#ghunnah"
+    },
+    {
+      "id": "qalaqah",
+      "label": {
+        "ar": "القلقلة",
+        "en": "Qalqalah",
+        "qurancom": "qalaqah"
+      },
+      "color": "#dd0008",
+      "priority": 12,
+      "hukums": [
+        "qalqalah-sughra",
+        "qalqalah-mutatarrifa",
+        "qalqalah-kubra"
+      ],
+      "audit": "audit/qurancom.json#qalaqah"
+    },
+    {
+      "id": "ham-wasl",
+      "label": {
+        "ar": "همزة الوصل",
+        "en": "Hamzat al-wasl",
+        "qurancom": "ham_wasl"
+      },
+      "color": "#aaaaaa",
+      "priority": 13,
+      "hukums": [
+        "suqut-hamzat-al-wasl"
+      ],
+      "audit": "audit/qurancom.json#ham-wasl"
+    },
+    {
+      "id": "laam-shamsiyah",
+      "label": {
+        "ar": "اللام الشمسية",
+        "en": "Lam shamsiyyah",
+        "qurancom": "laam_shamsiyah"
+      },
+      "color": "#aaaaaa",
+      "priority": 14,
+      "rules": [
+        "laam-shamsiyyah.1",
+        "laam-shamsiyyah.2",
+        "laam-shamsiyyah.3"
+      ],
+      "audit": "audit/qurancom.json#laam-shamsiyah"
+    },
+    {
+      "id": "slnt",
+      "label": {
+        "ar": "الحرف الساكت",
+        "en": "Silent letter",
+        "qurancom": "slnt"
+      },
+      "color": "#aaaaaa",
+      "priority": 15,
+      "hukums": [
+        "silent-letter"
+      ],
+      "audit": "audit/qurancom.json#slnt"
+    }
+  ],
+  "uncoloured": [
+    "tafkheem-rank-1-jazari",
+    "tafkheem-rank-2-jazari",
+    "tafkheem-rank-3-jazari",
+    "tafkheem-rank-4-jazari",
+    "tafkheem-rank-5-relative-jazari",
+    "tafkheem-rank-1-tahhan",
+    "tafkheem-rank-2-tahhan",
+    "tafkheem-rank-3-relative-tahhan",
+    "always-tarqeeq",
+    "ikhfa-ghunnah-tarqeeq",
+    "ikhfa-ghunnah-tafkheem",
+    "lam-jalalah-tafkheem",
+    "lam-jalalah-tarqeeq",
+    "raa-tafkheem",
+    "raa-tarqeeq",
+    "raa-either-permissible",
+    "alef-tafkheem",
+    "alef-tarqeeq",
+    "mutamathilain-idgham-kamil",
+    "mutamathilain-izhar",
+    "mutajanisain-idgham-naqis",
+    "mutajanisain-ikhfa-shafawi",
+    "izhar-halqi-noon",
+    "izhar-halqi-tanween",
+    "idgham-kamil-noon",
+    "idgham-kamil-tanween",
+    "idgham-naqis-noon",
+    "idgham-naqis-tanween",
+    "izhar-mutlaq",
+    "leen-waw",
+    "leen-yaa",
+    "madd-iwad",
+    "seven-alefs",
+    "seven-alefs-khulf",
+    "madd-badal",
+    "izhar-shafawi-meem",
+    "laam-shamsiyyah"
+  ],
+  "missing": [
+    {
+      "class": "idgham_mutaqaribayn",
+      "label": {
+        "ar": "إدغام المتقاربين",
+        "en": "Idgham mutaqaribayn"
+      },
+      "reason": "The corpus covers only المتماثلين and المتجانسين (docs/coverage.md)."
+    }
+  ]
+}

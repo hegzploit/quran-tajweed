@@ -1,0 +1,54 @@
+# @quran.ws/tajweed-schemes
+
+The colour legends of tajweed mushafs, as data. Each scheme says which ahkam of
+[`@quran.ws/tajweed-rules`](../rules) that mushaf colours, in which colour, on
+which letters, and which class wins where two meet on one letter. Each one is
+audited against a copy of its source.
+
+```bash
+npm install @quran.ws/tajweed-schemes
+```
+
+```ts
+import { toHtml } from '@quran.ws/tajweed'
+import qurancom from '@quran.ws/tajweed-schemes/qurancom'
+
+toHtml(text, spans, corpus, { scheme: qurancom })
+```
+
+| Scheme | Source | Audited |
+| --- | --- | --- |
+| `dar-al-maarifa` | The colour-coded tajweed muṣḥaf of Dār al-Maʿrifa, Damascus — its eight-entry legend, colours sampled from the print | 9 pages in 9 sūrahs, every class, word by word against the scan: [`audit/dar-al-maarifa.json`](audit/dar-al-maarifa.json) |
+| `dar-al-maarifa-tahfeez` | Its later edition, مصحف التجويد والتحفيظ: the same legend, but «تفخيم» colours every heavy letter, not only the rāʾ | the tafkhīm class letter by letter on pages 9, 305 and 604; the rest shared with `dar-al-maarifa`: [`audit/dar-al-maarifa-tahfeez.json`](audit/dar-al-maarifa-tahfeez.json) |
+| `indo-pak` | The 13-line colour-coded tajweed Qurʾān of Lafz-e-Noor, Indo-Pak script — its seven-entry legend, colours taken from the legend page | 21 pages in 4 paras, every class in at least six sūrahs, word by word against the scan, and the dropped madd letter at all 178 places in all 30 paras: [`audit/indo-pak.json`](audit/indo-pak.json) |
+| `indo-pak-16-line` | A 16-line colour-coded tajweed Qurʾān in the Indo-Pak script (archive.org `16_line_tajweed_quran`, no publisher named): its four-entry legend, colours taken from the legend page | 5 pages in 7 sūrahs, every class, word by word against the scan: [`audit/indo-pak-16-line.json`](audit/indo-pak-16-line.json) |
+| `qurancom` | Quran.com's `text_uthmani_tajweed` markup and Quran Foundation's documented colours | every āyah, letter by letter: [`audit/qurancom.json`](audit/qurancom.json) |
+
+Each scheme's `sources/<id>.md` records the copy it was taken from and every
+place where it and the corpus differ, with the reason.
+
+## The copies
+
+Each scheme was read against a public copy of its mushaf. The scans are not in
+this repository: they belong to their publishers. These are the links, and each
+source note gives the sha256 of the file that was read, so a later download can
+be checked against it.
+
+| Scheme | Copy | Notes |
+| --- | --- | --- |
+| `dar-al-maarifa` | [Quranpedia, book 2134](https://quranpedia.net/book/2134) (PDF, 685 pages); the same scan on [archive.org](https://archive.org/download/Quran_mtjwdc/mtjwdc.pdf) and [e-quran.com](https://e-quran.com/masahef/pdf/tajweed-mulawan.pdf) | [`sources/dar-al-maarifa.md`](sources/dar-al-maarifa.md) |
+| `dar-al-maarifa-tahfeez` | [archive.org `Quran26`](https://archive.org/details/Quran26) (page images in [`Quran26_jp2.zip`](https://archive.org/download/Quran26/Quran26_jp2.zip)) | [`sources/dar-al-maarifa-tahfeez.md`](sources/dar-al-maarifa-tahfeez.md) |
+| `indo-pak` | [archive.org `tajweed-para`](https://archive.org/details/tajweed-para), one PDF per para: `https://archive.org/download/tajweed-para/N.pdf`, N = 1…30 | [`sources/indo-pak.md`](sources/indo-pak.md) |
+| `indo-pak-16-line` | [archive.org `16_line_tajweed_quran`](https://archive.org/details/16_line_tajweed_quran) ([PDF](https://archive.org/download/16_line_tajweed_quran/16%20line%20tajweed%20quran.pdf), 555 pages) | [`sources/indo-pak-16-line.md`](sources/indo-pak-16-line.md) |
+| `qurancom` | [Quran.com API](https://api.quran.com/api/v4/quran/verses/uthmani_tajweed?chapter_number=1), `text_uthmani_tajweed`; colours from [`quran/qf-api-docs`](https://github.com/quran/qf-api-docs) | [`sources/qurancom.md`](sources/qurancom.md) |
+
+## Labels
+
+A class label is the legend's own text in the languages listed in the scheme's
+`printed` field: Arabic for the Dār al-Maʿrifa prints, English and Urdu for
+Lafz-e-Noor, Arabic and English for the 16-line print. Quran.com has no printed
+legend, so `printed` is empty and every label is ours. A label in a language not
+listed is ours too, and says nothing about the print.
+
+How schemes work, why their colours are paper colours, and how to add a
+mushaf: [`docs/schemes.md`](../../docs/schemes.md).
