@@ -46,7 +46,8 @@ jobs:
           pnpm test
           pnpm rules:validate
           pnpm schemes:validate
-          pnpm edition:check
+          pnpm edition:check editions/uthmani-hafs.json
+          pnpm edition:check editions/hafs-quran-text.json
       - name: Publish what npm does not have
         run: |
           mkdir -p "$RUNNER_TEMP/packs"
