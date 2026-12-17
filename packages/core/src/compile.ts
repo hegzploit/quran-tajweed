@@ -82,6 +82,9 @@ const LETTER_CLASS = '[\\u{0621}-\\u{063A}\\u{0641}-\\u{064A}\\u{0629}]'
 const ANCHORS: Readonly<Record<string, string>> = {
   'نهاية الكلمة': '(?=\\s|$)',
   'بداية الكلمة': '(?<=^|\\s)',
+  // Start of the passage being analysed: with one ayah at a time, a reading that
+  // starts at the ayah, as after stopping at the one before.
+  'بداية الآية': '(?<=^[\\s\\u{06DE}]*)',
   // End of the passage being analysed. Given one ayah at a time — which is how
   // the engine is used — this is رأس الآية, where stopping is the norm and a
   // ruling that depends on stopping is therefore realised.
@@ -227,6 +230,22 @@ export function compileGroup(group: string): string {
   // a madd or leen letter, which is by definition unvowelled. Without this, the
   // bare alternative would match any waw at all — including the vowelled waw of
   // هُوَ — and colour it as an elongation.
+  // An alternative that writes a vowel and then a waw or yeh — ـِي، ـُو — is
+  // describing that vowel drawn out by its madd letter, which carries no vowel of
+  // its own. Without this, ـِي would also match the yeh of يَأۡتِيَ, whose fatḥah,
+  // passed over as a mark between groups, is the vowel that counts.
+  alternatives = alternatives.map((alternative) =>
+    /[\u{064B}-\u{0652}][\u{0648}\u{064A}]$/u.test(alternative)
+      ? `${alternative}(?![\\u{064B}-\\u{0650}])`
+      : alternative,
+  )
+  // A wildcard letter written with its vowel — ـِ — means the vowel that letter is
+  // read with. Where normalisation leaves a second vowel straight after it, that one
+  // is read: ءَاتَىٰنِۦَ ٱللَّهُ (27:36) loses its small yeh and keeps نِ then a
+  // fatḥah, and is read ءَاتَانِيَ.
+  alternatives = alternatives.map((alternative) =>
+    /^\.[\u{064B}-\u{0650}]$/u.test(alternative) ? `${alternative}(?![\\u{064B}-\\u{0650}])` : alternative,
+  )
   alternatives = withSakinOnlyLongVowels(alternatives, WAW)
   alternatives = withSakinOnlyLongVowels(alternatives, YEH)
 

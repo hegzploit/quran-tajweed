@@ -1,6 +1,6 @@
 # @quran.ws/tajweed-rules
 
-The tajweed rule corpus: **8 topics → 31 categories → 63 ahkam → 197 rules**, for the riwayah of **Hafs ʿan ʿĀsim**.
+The tajweed rule corpus: **8 topics → 32 categories → 64 ahkam → 201 rules**, for the riwayah of **Hafs ʿan ʿĀsim**.
 
 This package is data only. It has no dependencies and no code. The engine that
 runs it lives in [`@quran.ws/tajweed`](../core).
@@ -13,7 +13,7 @@ npm install @quran.ws/tajweed-rules
 import corpus from '@quran.ws/tajweed-rules'
 
 corpus.riwayah // 'hafs-an-asim'
-corpus.rules.filter((rule) => rule.status === 'stable').length // 166
+corpus.rules.filter((rule) => rule.status === 'stable').length // 174
 ```
 
 ## Shape
@@ -57,7 +57,7 @@ Quranic annotation marks are always allowed between groups, in every scope.
 
 ## Status, and why disabled rules ship anyway
 
-166 rules are `stable`. 18 are `disabled` — published, but not matched by
+174 rules are `stable`. 16 are `disabled` — published, but not matched by
 default.
 
 They are kept rather than deleted because a silently missing rule looks exactly
@@ -66,7 +66,7 @@ what the CASE notation cannot yet say:
 
 | Gap | Rules | What is missing |
 |---|---|---|
-| `ambiguous-wildcard` | 6 | A group mixing `ــ` with a multi-part sequence compiles as alternatives, because space separates alternatives |
+| `ambiguous-wildcard` | 4 | A group mixing `ــ` with a multi-part sequence compiles as alternatives, because space separates alternatives |
 | `unsupported-optional-group` | 3 | `[همزة وصل أو بدون]` — an optional part |
 | `unsupported-exception` | 2 | `باستثناء كلمة فرق` — excluding one case from a group |
 | `unsupported-negation` | 2 | `وليس بعده ألف` — a rule defined by what does *not* follow |

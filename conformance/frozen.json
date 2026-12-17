@@ -1,5 +1,5 @@
 {
- "corpusVersion": "0.4.2",
+ "corpusVersion": "0.5.0",
  "edition": {
   "id": "uthmani-hafs",
   "sha256": "b5d29736bb3ef49d9d331c4e60a59d83fe899b921e9e8dc35911bd4a18ce55f3",
@@ -6386,14 +6386,24 @@
    "digest": "9898fb47d7fe6f2f"
   },
   "lam-jalalah-tafkheem.1": {
-   "ayahs": 0,
-   "occurrences": 0,
-   "digest": "e3b0c44298fc1c14"
+   "ayahs": 1427,
+   "occurrences": 1954,
+   "digest": "a541f01f131d9735"
+  },
+  "lam-jalalah-tafkheem.2": {
+   "ayahs": 34,
+   "occurrences": 34,
+   "digest": "bc6129944b9e5184"
   },
   "lam-jalalah-tarqeeq.1": {
-   "ayahs": 0,
-   "occurrences": 0,
-   "digest": "e3b0c44298fc1c14"
+   "ayahs": 517,
+   "occurrences": 565,
+   "digest": "048d15a8bf6dce47"
+  },
+  "lam-jalalah-tarqeeq.2": {
+   "ayahs": 145,
+   "occurrences": 149,
+   "digest": "45b22c2bc8f39aed"
   },
   "raa-tafkheem.1": {
    "ayahs": 3835,
@@ -6664,6 +6674,16 @@
    "ayahs": 453,
    "occurrences": 496,
    "digest": "9c90d9d9e913f915"
+  },
+  "mutaqaribain-idgham-kamil.1": {
+   "ayahs": 12,
+   "occurrences": 12,
+   "digest": "9e78fea406f8942c"
+  },
+  "mutaqaribain-idgham-kamil.2": {
+   "ayahs": 1,
+   "occurrences": 1,
+   "digest": "9266421df658db18"
   },
   "mutamathilain-izhar.3": {
    "ayahs": 5,

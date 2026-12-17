@@ -48,6 +48,48 @@ interface Expectation {
 
 const EXPECTATIONS: readonly Expectation[] = [
   {
+    rule: 'lam-jalalah-tafkheem.1',
+    matches: ['2:7', '2:9', '2:26', '4:58', '39:67'],
+    matchesAlso: ['2:109', '27:36'], // يَأۡتِيَ ٱللَّهُ، ءَاتَىٰنِۦَ ٱللَّهُ: the yāʾ is read with a fatḥah
+    avoids: ['77:31', '1:1'], // مِنَ ٱللَّهَبِ is not lafẓ al-jalālah; بِسۡمِ ٱللَّهِ is light
+    exactlyOccurrences: 1954,
+    why: 'لام لفظ الجلالة بعد فتح أو ضم مفخمة: خَتَمَ ٱللَّهُ، إِنَّ ٱللَّهَ، قَالُواْ ٱللَّهُمَّ',
+  },
+  {
+    rule: 'lam-jalalah-tafkheem.2',
+    matches: ['2:255', '2:257', '3:2', '24:35', '112:2'],
+    avoids: ['1:1', '2:7'],
+    exactlyOccurrences: 34,
+    why: 'لفظ الجلالة أول الآية: يبدأ به القارئ مفخمًا — ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَ',
+  },
+  {
+    rule: 'lam-jalalah-tarqeeq.1',
+    matches: ['1:1', '2:8', '3:26', '39:61'],
+    avoids: ['2:7', '2:109', '27:36', '77:31'],
+    exactlyOccurrences: 565,
+    why: 'لام لفظ الجلالة بعد كسر أو تنوين مرققة: بِسۡمِ ٱللَّهِ، قُلِ ٱللَّهُمَّ، وَيُنَجِّي ٱللَّهُ',
+  },
+  {
+    rule: 'lam-jalalah-tarqeeq.2',
+    matches: ['1:2', '2:98', '2:115', '2:156'],
+    avoids: ['2:7'],
+    exactlyOccurrences: 149,
+    why: 'لِلَّهِ: لام الجر المكسورة قبل لام لفظ الجلالة — ٱلۡحَمۡدُ لِلَّهِ',
+  },
+  {
+    rule: 'mutaqaribain-idgham-kamil.1',
+    matches: ['4:158', '17:24', '17:80', '23:118'],
+    avoids: ['83:14', '1:1'], // بَلۡۜ رَانَ: the sakt keeps the lām; ٱلرَّحۡمَٰن is a lām shamsiyyah in one word
+    exactlyOccurrences: 12,
+    why: 'اللام الساكنة في آخر الكلمة وبعدها راء: قُل رَّبِّ، بَل رَّفَعَهُ ٱللَّهُ',
+  },
+  {
+    rule: 'mutaqaribain-idgham-kamil.2',
+    matches: ['77:20'],
+    exactlyOccurrences: 1,
+    why: 'أَلَمۡ نَخۡلُقكُّم — القاف في الكاف إدغامًا كاملًا، في الموضع الوحيد',
+  },
+  {
     rule: 'madd-arid-lissukoon.1',
     matches: ['2:165', '2:167', '2:197'],
     avoids: ['2:1', '1:1'],

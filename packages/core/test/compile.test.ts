@@ -110,6 +110,29 @@ describe('compiled behaviour', () => {
     expect(findIn(`[${YEH} ${YEH + SUKOON}]`, BA + FATHA + YEH + KASRA)).toHaveLength(0)
   })
 
+  it('reads a vowel written with its madd letter as that vowel drawn out, not a vowelled letter', () => {
+    // ـِي is a kasrah and the yeh that draws it out. فِي before the next word is
+    // that; the yeh of يَأۡتِيَ carries its own fatḥah, which is the vowel read.
+    const kasraYeh = `${TATWEEL + KASRA + YEH} + ${HA}`
+    expect(findIn(kasraYeh, TA + KASRA + YEH + ' ' + HA + FATHA, 'either')).toHaveLength(1)
+    expect(findIn(kasraYeh, TA + KASRA + YEH + FATHA + ' ' + HA + FATHA, 'either')).toHaveLength(0)
+  })
+
+  it('reads a wildcard letter with its vowel as the vowel read, not one a second vowel overrides', () => {
+    // ءَاتَىٰنِۦَ (27:36) loses its small yeh to normalisation and keeps نِ and then a
+    // fatḥah; the fatḥah is what is read, so ـِ must not match there.
+    const kasra = `${TATWEEL + KASRA} + ${HA}`
+    expect(findIn(kasra, NOON + KASRA + ' ' + HA + FATHA, 'either')).toHaveLength(1)
+    expect(findIn(kasra, NOON + KASRA + FATHA + ' ' + HA + FATHA, 'either')).toHaveLength(0)
+  })
+
+  it('anchors بداية الآية at the start of the āyah, past a ۞ before it', () => {
+    const start = `بداية الآية + ${HA}`
+    expect(findIn(start, HA + FATHA + BA)).toHaveLength(1)
+    expect(findIn(start, '\u{06DE} ' + HA + FATHA)).toHaveLength(1)
+    expect(findIn(start, BA + FATHA + ' ' + HA + FATHA)).toHaveLength(0)
+  })
+
   it('leaves a bare letter unguarded when the group is not a madd group', () => {
     // Only a group holding BOTH forms is read as a madd group; a group with just
     // the bare letter still matches it however it is vowelled.
