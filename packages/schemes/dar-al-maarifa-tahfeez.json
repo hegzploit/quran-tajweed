@@ -4,8 +4,12 @@
     "ar": "مصحف التجويد والتحفيظ — دار المعرفة",
     "en": "Tajweed and Memorisation Mushaf — Dar al-Maʿrifa, Damascus"
   },
+  "shortName": {
+    "ar": "دار المعرفة: التجويد والتحفيظ",
+    "en": "Dar al-Maʿrifa: Tajweed and Memorisation"
+  },
   "riwayah": "hafs-an-asim",
-  "corpusVersion": "0.4.2",
+  "corpusVersion": "0.5.0",
   "source": "sources/dar-al-maarifa-tahfeez.md",
   "printed": [
     "ar"
@@ -17,7 +21,7 @@
         "ar": "مدّ ٦ حركات لزوماً",
         "en": "Necessary madd, 6 counts"
       },
-      "color": "#c73754",
+      "color": "#9a1040",
       "priority": 0,
       "hukums": [
         "madd-lazim-kalimi-muthaqqal",
@@ -32,7 +36,7 @@
         "ar": "مدّواجب ٤ أو ٥ حركات",
         "en": "Obligatory madd, 4 or 5 counts"
       },
-      "color": "#fe3242",
+      "color": "#ff1f3a",
       "priority": 1,
       "hukums": [
         "madd-muttasil",
@@ -48,7 +52,7 @@
         "ar": "مدّ ٢ أو ٤ أو ٦ جوازاً",
         "en": "Permissible madd, 2, 4 or 6 counts"
       },
-      "color": "#fb6c4d",
+      "color": "#ff7a1a",
       "priority": 2,
       "hukums": [
         "madd-arid-lissukoon"
@@ -61,7 +65,7 @@
         "ar": "مدّ حركتان",
         "en": "Madd of 2 counts"
       },
-      "color": "#fca045",
+      "color": "#e8b830",
       "priority": 3,
       "hukums": [
         "madd-tabee-kalimi",
@@ -89,7 +93,7 @@
         "ar": "مدّ حركتان",
         "en": "Madd of 2 counts"
       },
-      "color": "#fca045",
+      "color": "#e8b830",
       "priority": 4,
       "rules": [
         "madd-tabee-kalimi.1"
@@ -125,7 +129,7 @@
         "ar": "مدّ حركتان",
         "en": "Madd of 2 counts"
       },
-      "color": "#fca045",
+      "color": "#e8b830",
       "priority": 6,
       "rules": [
         "silent-letter.2"
@@ -203,7 +207,7 @@
         "en": "Idghām, and letters not pronounced"
       },
       "color": "#a5a3a4",
-      "priority": 20,
+      "priority": 21,
       "rules": [
         "mutamathilain-idgham-kamil.32",
         "mutamathilain-idgham-kamil.33",
@@ -214,6 +218,20 @@
       ],
       "target": "focus-first",
       "audit": "audit/dar-al-maarifa-tahfeez.json#idgham-mutajanisain"
+    },
+    {
+      "id": "idgham-mutaqaribain",
+      "label": {
+        "ar": "ادغام ، ومالا يُلفَظ",
+        "en": "Idghām, and letters not pronounced"
+      },
+      "color": "#a5a3a4",
+      "priority": 18,
+      "hukums": [
+        "mutaqaribain-idgham-kamil"
+      ],
+      "target": "focus-first",
+      "audit": "audit/dar-al-maarifa-tahfeez.json#idgham-mutaqaribain"
     },
     {
       "id": "ghunnah",
@@ -281,7 +299,7 @@
         "ar": "تفخيم",
         "en": "Tafkhīm"
       },
-      "color": "#49759c",
+      "color": "#264f86",
       "priority": 14,
       "hukums": [
         "raa-tafkheem"
@@ -294,13 +312,14 @@
         "ar": "تفخيم",
         "en": "Tafkhīm"
       },
-      "color": "#49759c",
-      "priority": 18,
+      "color": "#264f86",
+      "priority": 19,
       "hukums": [
         "tafkheem-rank-1-tahhan",
         "tafkheem-rank-2-tahhan",
         "tafkheem-rank-3-relative-tahhan",
-        "tafkheem-rank-4-jazari"
+        "tafkheem-rank-4-jazari",
+        "lam-jalalah-tafkheem"
       ],
       "target": "focus",
       "audit": "audit/dar-al-maarifa-tahfeez.json#tafkheem"
@@ -311,7 +330,7 @@
         "ar": "قلقلة",
         "en": "Qalqalah"
       },
-      "color": "#069be4",
+      "color": "#12a8f0",
       "priority": 15,
       "hukums": [
         "qalqalah-sughra",
@@ -341,7 +360,7 @@
         "en": "Ikhfāʾ and ghunnah (2 counts)"
       },
       "color": "#5e996e",
-      "priority": 19,
+      "priority": 20,
       "hukums": [
         "iqlab-tanween"
       ],
@@ -358,7 +377,6 @@
     "always-tarqeeq",
     "ikhfa-ghunnah-tarqeeq",
     "ikhfa-ghunnah-tafkheem",
-    "lam-jalalah-tafkheem",
     "lam-jalalah-tarqeeq",
     "raa-tarqeeq",
     "raa-either-permissible",
@@ -384,14 +402,5 @@
     "izhar-shafawi-meem",
     "suqut-hamzat-al-wasl"
   ],
-  "missing": [
-    {
-      "class": "lam-jalalah-tafkheem",
-      "label": {
-        "ar": "تفخيم لام لفظ الجلالة",
-        "en": "Heavy lām of the word Allah"
-      },
-      "reason": "The print colours the lām of the word Allah in the تفخيم colour after a fatḥah or ḍammah. The corpus rules for it (lam-jalalah-tafkheem) are disabled, so they produce no spans."
-    }
-  ]
+  "missing": []
 }

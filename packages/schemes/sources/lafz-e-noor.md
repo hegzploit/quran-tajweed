@@ -1,4 +1,4 @@
-# indo-pak — the source
+# lafz-e-noor — the source
 
 The colour-coded tajweed Qurʾān of Lafz-e-Noor: the 13-line Indo-Pak script, in
 the riwāyah of Ḥafṣ, coloured in seven legend entries.
@@ -37,7 +37,7 @@ ghunnah (وَلَٰكِن لَّا, عَن رَّبِّهِمۡ stay black). Eve
 
 ## How the print colours, and how the scheme follows
 
-Read off the pages listed in `audit/indo-pak.json`, at 300 dpi and at 600 dpi
+Read off the pages listed in `audit/lafz-e-noor.json`, at 300 dpi and at 600 dpi
 where a colour was in doubt.
 
 - **Qalqala**: the qalqalah letter alone (أَبۡصَٰرِهِمۡ). This includes the letter at the

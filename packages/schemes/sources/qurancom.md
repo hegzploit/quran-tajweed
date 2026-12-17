@@ -34,7 +34,8 @@ scheme is checked against all of it, not against a sample.
 Two pairs share a colour upstream (`#169200`, `#A1A1A1`). The scheme keeps them
 shared rather than inventing a difference. The Arabic labels in the scheme are
 ours: Quran.com's labels are English, and are kept alongside as `en`, with the
-class name as `qurancom`.
+class name as `qurancom`. `slnt` is «حرف لا يُنطق», a letter written and not
+said; not «الحرف الساكت», which reads as السكت or as a letter with sukūn.
 
 The docs also give a separate eight-entry *Color Key* for the QCF V4 tajweed
 fonts, whose colours are built into the glyphs. That is a different palette for
@@ -83,7 +84,9 @@ measured in `audit/qurancom.json` and listed by āyah in
   with tanwīn — تَلۡوُۥٓاْ (4:135), فَأۡوُۥٓاْ (18:16), لِتَسۡتَوُۥاْ (43:13),
   ٱمۡرُؤٌاْ (4:176), نَبَؤٌاْ (38:67), بَلَٰٓؤٞاْ (44:33) — which Quran.com leaves
   untagged. The mark in the text is the authority.
-- **`idgham_mutaqaribayn`**: the corpus has no المتقاربين. Listed in `missing`.
+- **`idgham_mutaqaribayn`**: all 13 letters agree, 13 of 13 — the lām of قُل رَّبِّ and
+  بَل رَّفَعَهُ (12) and the qāf of نَخۡلُقكُّم (77:20). Neither marks بَلۡۜ رَانَ (83:14),
+  where the sakt keeps the lām.
 - **Nested tags.** Where Quran.com nests one class inside another
   (`<madda_obligatory>ُوٓ<slnt>اْ</slnt></madda_obligatory>`), a letter is
   compared in the innermost class, the colour a browser actually draws.

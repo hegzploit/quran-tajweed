@@ -57,6 +57,8 @@ export interface DrawsHeader {
   readonly format: 'quran-tajweed-draws'
   readonly scheme: string
   readonly name: Label
+  /** The mushaf's short name, for a button or a list. */
+  readonly shortName: Label
   readonly riwayah: string
   readonly corpusVersion: string
   /** The languages the print's legend is written in; see `Scheme.printed`. */
@@ -135,6 +137,7 @@ export function drawsHeader(scheme: Scheme, edition: { id: string; sha256: strin
     format: 'quran-tajweed-draws',
     scheme: scheme.id,
     name: scheme.name,
+    shortName: scheme.shortName,
     riwayah: scheme.riwayah,
     corpusVersion,
     printed: scheme.printed,

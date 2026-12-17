@@ -20,8 +20,8 @@ toHtml(text, spans, corpus, { scheme: qurancom })
 | --- | --- | --- |
 | `dar-al-maarifa` | The colour-coded tajweed muṣḥaf of Dār al-Maʿrifa, Damascus — its eight-entry legend, colours sampled from the print | 9 pages in 9 sūrahs, every class, word by word against the scan: [`audit/dar-al-maarifa.json`](audit/dar-al-maarifa.json) |
 | `dar-al-maarifa-tahfeez` | Its later edition, مصحف التجويد والتحفيظ: the same legend, but «تفخيم» colours every heavy letter, not only the rāʾ | the tafkhīm class letter by letter on pages 9, 305 and 604; the rest shared with `dar-al-maarifa`: [`audit/dar-al-maarifa-tahfeez.json`](audit/dar-al-maarifa-tahfeez.json) |
-| `indo-pak` | The 13-line colour-coded tajweed Qurʾān of Lafz-e-Noor, Indo-Pak script — its seven-entry legend, colours taken from the legend page | 21 pages in 4 paras, every class in at least six sūrahs, word by word against the scan, and the dropped madd letter at all 178 places in all 30 paras: [`audit/indo-pak.json`](audit/indo-pak.json) |
-| `indo-pak-16-line` | A 16-line colour-coded tajweed Qurʾān in the Indo-Pak script (archive.org `16_line_tajweed_quran`, no publisher named): its four-entry legend, colours taken from the legend page | 5 pages in 7 sūrahs, every class, word by word against the scan: [`audit/indo-pak-16-line.json`](audit/indo-pak-16-line.json) |
+| `lafz-e-noor` | The 13-line colour-coded tajweed Qurʾān of Lafz-e-Noor, Indo-Pak script — its seven-entry legend, colours taken from the legend page | 21 pages in 4 paras, every class in at least six sūrahs, word by word against the scan, and the dropped madd letter at all 178 places in all 30 paras: [`audit/lafz-e-noor.json`](audit/lafz-e-noor.json) |
+| `tajweed-quran-16-line` | A 16-line colour-coded tajweed Qurʾān in the Indo-Pak script (archive.org `16_line_tajweed_quran`, no publisher named): its four-entry legend, colours taken from the legend page | 5 pages in 7 sūrahs, every class, word by word against the scan: [`audit/tajweed-quran-16-line.json`](audit/tajweed-quran-16-line.json) |
 | `qurancom` | Quran.com's `text_uthmani_tajweed` markup and Quran Foundation's documented colours | every āyah, letter by letter: [`audit/qurancom.json`](audit/qurancom.json) |
 
 Each scheme's `sources/<id>.md` records the copy it was taken from and every
@@ -38,8 +38,8 @@ be checked against it.
 | --- | --- | --- |
 | `dar-al-maarifa` | [Quranpedia, book 2134](https://quranpedia.net/book/2134) (PDF, 685 pages); the same scan on [archive.org](https://archive.org/download/Quran_mtjwdc/mtjwdc.pdf) and [e-quran.com](https://e-quran.com/masahef/pdf/tajweed-mulawan.pdf) | [`sources/dar-al-maarifa.md`](sources/dar-al-maarifa.md) |
 | `dar-al-maarifa-tahfeez` | [archive.org `Quran26`](https://archive.org/details/Quran26) (page images in [`Quran26_jp2.zip`](https://archive.org/download/Quran26/Quran26_jp2.zip)) | [`sources/dar-al-maarifa-tahfeez.md`](sources/dar-al-maarifa-tahfeez.md) |
-| `indo-pak` | [archive.org `tajweed-para`](https://archive.org/details/tajweed-para), one PDF per para: `https://archive.org/download/tajweed-para/N.pdf`, N = 1…30 | [`sources/indo-pak.md`](sources/indo-pak.md) |
-| `indo-pak-16-line` | [archive.org `16_line_tajweed_quran`](https://archive.org/details/16_line_tajweed_quran) ([PDF](https://archive.org/download/16_line_tajweed_quran/16%20line%20tajweed%20quran.pdf), 555 pages) | [`sources/indo-pak-16-line.md`](sources/indo-pak-16-line.md) |
+| `lafz-e-noor` | [archive.org `tajweed-para`](https://archive.org/details/tajweed-para), one PDF per para: `https://archive.org/download/tajweed-para/N.pdf`, N = 1…30 | [`sources/lafz-e-noor.md`](sources/lafz-e-noor.md) |
+| `tajweed-quran-16-line` | [archive.org `16_line_tajweed_quran`](https://archive.org/details/16_line_tajweed_quran) ([PDF](https://archive.org/download/16_line_tajweed_quran/16%20line%20tajweed%20quran.pdf), 555 pages) | [`sources/tajweed-quran-16-line.md`](sources/tajweed-quran-16-line.md) |
 | `qurancom` | [Quran.com API](https://api.quran.com/api/v4/quran/verses/uthmani_tajweed?chapter_number=1), `text_uthmani_tajweed`; colours from [`quran/qf-api-docs`](https://github.com/quran/qf-api-docs) | [`sources/qurancom.md`](sources/qurancom.md) |
 
 ## Labels
@@ -49,6 +49,21 @@ A class label is the legend's own text in the languages listed in the scheme's
 Lafz-e-Noor, Arabic and English for the 16-line print. Quran.com has no printed
 legend, so `printed` is empty and every label is ours. A label in a language not
 listed is ours too, and says nothing about the print.
+
+`name` is the print's full title. `shortName` is what an app shows on a button
+or in a list, in Arabic and English: the publisher or the print's own name,
+never a script or a layout many prints share.
+
+| Scheme | `shortName.ar` | `shortName.en` |
+| --- | --- | --- |
+| `dar-al-maarifa` | دار المعرفة | Dar al-Maʿrifa |
+| `dar-al-maarifa-tahfeez` | دار المعرفة: التجويد والتحفيظ | Dar al-Maʿrifa: Tajweed and Memorisation |
+| `lafz-e-noor` | لفظ نور، ١٣ سطرًا | Lafz-e-Noor, 13 lines |
+| `tajweed-quran-16-line` | مصحف التجويد، ١٦ سطرًا | 16 Line Tajweed Quran |
+| `qurancom` | Quran.com | Quran.com |
+
+The ids `indo-pak` and `indo-pak-16-line` of 0.2 are `lafz-e-noor` and
+`tajweed-quran-16-line` from 0.3: «Indo-Pak» names a script, not a print.
 
 ## Draws: the colours by word
 

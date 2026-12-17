@@ -1,12 +1,16 @@
 {
-  "id": "indo-pak",
+  "id": "lafz-e-noor",
   "name": {
     "ar": "المصحف الهندي الباكستاني الملوّن، ثلاثة عشر سطرًا — لفظ نور",
     "en": "13 Line Script Colour Coded Tajweed Rules — Lafz-e-Noor"
   },
+  "shortName": {
+    "ar": "لفظ نور، ١٣ سطرًا",
+    "en": "Lafz-e-Noor, 13 lines"
+  },
   "riwayah": "hafs-an-asim",
-  "corpusVersion": "0.4.2",
-  "source": "sources/indo-pak.md",
+  "corpusVersion": "0.5.0",
+  "source": "sources/lafz-e-noor.md",
   "printed": [
     "en",
     "ur"
@@ -26,7 +30,7 @@
         "qalqalah-kubra",
         "qalqalah-mutatarrifa"
       ],
-      "audit": "audit/indo-pak.json#qalqala"
+      "audit": "audit/lafz-e-noor.json#qalqala"
     },
     {
       "id": "idghaam",
@@ -48,7 +52,7 @@
         "mutamathilain-idgham-kamil.28"
       ],
       "target": "span-from-previous",
-      "audit": "audit/indo-pak.json#idghaam"
+      "audit": "audit/lafz-e-noor.json#idghaam"
     },
     {
       "id": "idghaam-meem-saakin",
@@ -63,7 +67,7 @@
         "idgham-shafawi-meem"
       ],
       "target": "span",
-      "audit": "audit/indo-pak.json#idghaam-meem-saakin"
+      "audit": "audit/lafz-e-noor.json#idghaam-meem-saakin"
     },
     {
       "id": "ikhfa-meem-saakin",
@@ -78,7 +82,7 @@
         "ikhfa-shafawi-meem"
       ],
       "target": "span",
-      "audit": "audit/indo-pak.json#ikhfa-meem-saakin"
+      "audit": "audit/lafz-e-noor.json#ikhfa-meem-saakin"
     },
     {
       "id": "ikhfa",
@@ -94,7 +98,7 @@
         "ikhfa-haqiqi-tanween"
       ],
       "target": "span-from-previous",
-      "audit": "audit/indo-pak.json#ikhfa"
+      "audit": "audit/lafz-e-noor.json#ikhfa"
     },
     {
       "id": "ghunna",
@@ -110,7 +114,7 @@
         "meem-mushaddadah"
       ],
       "target": "focus-from-previous",
-      "audit": "audit/indo-pak.json#ghunna"
+      "audit": "audit/lafz-e-noor.json#ghunna"
     },
     {
       "id": "qalb",
@@ -126,7 +130,7 @@
         "iqlab-tanween"
       ],
       "target": "span-from-previous",
-      "audit": "audit/indo-pak.json#qalb"
+      "audit": "audit/lafz-e-noor.json#qalb"
     }
   ],
   "uncoloured": [
@@ -152,6 +156,7 @@
     "mutamathilain-izhar",
     "mutajanisain-idgham-naqis",
     "mutajanisain-ikhfa-shafawi",
+    "mutaqaribain-idgham-kamil",
     "izhar-halqi-noon",
     "izhar-halqi-tanween",
     "idgham-bila-ghunnah-noon",

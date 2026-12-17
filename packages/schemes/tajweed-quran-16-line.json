@@ -1,12 +1,16 @@
 {
-  "id": "indo-pak-16-line",
+  "id": "tajweed-quran-16-line",
   "name": {
     "ar": "مصحف التجويد الملوّن، ستة عشر سطرًا، بأربعة ألوان",
     "en": "16 Line Tajweed Quran, four colours"
   },
+  "shortName": {
+    "ar": "مصحف التجويد، ١٦ سطرًا",
+    "en": "16 Line Tajweed Quran"
+  },
   "riwayah": "hafs-an-asim",
-  "corpusVersion": "0.4.2",
-  "source": "sources/indo-pak-16-line.md",
+  "corpusVersion": "0.5.0",
+  "source": "sources/tajweed-quran-16-line.md",
   "printed": [
     "ar",
     "en"
@@ -24,7 +28,7 @@
         "tafkheem-rank-1-jazari"
       ],
       "target": "span",
-      "audit": "audit/indo-pak-16-line.json#tafkheem-alef"
+      "audit": "audit/tajweed-quran-16-line.json#tafkheem-alef"
     },
     {
       "id": "tafkheem",
@@ -42,7 +46,7 @@
         "raa-tafkheem",
         "lam-jalalah-tafkheem"
       ],
-      "audit": "audit/indo-pak-16-line.json#tafkheem"
+      "audit": "audit/tajweed-quran-16-line.json#tafkheem"
     },
     {
       "id": "qalqala",
@@ -57,7 +61,7 @@
         "qalqalah-kubra",
         "qalqalah-mutatarrifa"
       ],
-      "audit": "audit/indo-pak-16-line.json#qalqala"
+      "audit": "audit/tajweed-quran-16-line.json#qalqala"
     },
     {
       "id": "ghunna",
@@ -72,7 +76,7 @@
         "meem-mushaddadah"
       ],
       "target": "focus-from-previous",
-      "audit": "audit/indo-pak-16-line.json#ghunna"
+      "audit": "audit/tajweed-quran-16-line.json#ghunna"
     },
     {
       "id": "ghunna-idgham",
@@ -94,7 +98,7 @@
         "mutamathilain-idgham-kamil.28"
       ],
       "target": "span-from-previous",
-      "audit": "audit/indo-pak-16-line.json#ghunna-idgham"
+      "audit": "audit/tajweed-quran-16-line.json#ghunna-idgham"
     },
     {
       "id": "ikhfa",
@@ -112,7 +116,7 @@
         "iqlab-tanween"
       ],
       "target": "span-from-previous",
-      "audit": "audit/indo-pak-16-line.json#ikhfa"
+      "audit": "audit/tajweed-quran-16-line.json#ikhfa"
     }
   ],
   "uncoloured": [
@@ -131,6 +135,7 @@
     "mutamathilain-izhar",
     "mutajanisain-idgham-naqis",
     "mutajanisain-ikhfa-shafawi",
+    "mutaqaribain-idgham-kamil",
     "izhar-halqi-noon",
     "izhar-halqi-tanween",
     "idgham-bila-ghunnah-noon",

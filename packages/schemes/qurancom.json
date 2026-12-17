@@ -5,8 +5,12 @@
     "ar": "ألوان التجويد في Quran.com",
     "en": "Quran.com tajweed markup classes"
   },
+  "shortName": {
+    "ar": "Quran.com",
+    "en": "Quran.com"
+  },
   "riwayah": "hafs-an-asim",
-  "corpusVersion": "0.4.2",
+  "corpusVersion": "0.5.0",
   "source": "sources/qurancom.md",
   "printed": [],
   "classes": [
@@ -130,6 +134,21 @@
       "audit": "audit/qurancom.json#idgham-mutajanisayn"
     },
     {
+      "id": "idgham-mutaqaribayn",
+      "label": {
+        "ar": "إدغام المتقاربين",
+        "en": "Idgham mutaqaribayn",
+        "qurancom": "idgham_mutaqaribayn"
+      },
+      "color": "#a1a1a1",
+      "priority": 7,
+      "hukums": [
+        "mutaqaribain-idgham-kamil"
+      ],
+      "target": "focus-first",
+      "audit": "audit/qurancom.json#idgham-mutaqaribayn"
+    },
+    {
       "id": "idgham-ghunnah",
       "label": {
         "ar": "الإدغام بغنة",
@@ -137,7 +156,7 @@
         "qurancom": "idgham_ghunnah"
       },
       "color": "#169200",
-      "priority": 7,
+      "priority": 8,
       "hukums": [
         "idgham-bi-ghunnah-noon",
         "idgham-bi-ghunnah-tanween"
@@ -152,7 +171,7 @@
         "qurancom": "idgham_wo_ghunnah"
       },
       "color": "#169200",
-      "priority": 8,
+      "priority": 9,
       "hukums": [
         "idgham-bila-ghunnah-noon",
         "idgham-bila-ghunnah-tanween"
@@ -167,7 +186,7 @@
         "qurancom": "ikhafa_shafawi"
       },
       "color": "#d500b7",
-      "priority": 9,
+      "priority": 10,
       "hukums": [
         "ikhfa-shafawi-meem"
       ],
@@ -182,7 +201,7 @@
         "qurancom": "ikhafa"
       },
       "color": "#9400a8",
-      "priority": 10,
+      "priority": 11,
       "hukums": [
         "ikhfa-haqiqi-noon",
         "ikhfa-haqiqi-tanween"
@@ -198,7 +217,7 @@
         "qurancom": "ghunnah"
       },
       "color": "#ff7e1e",
-      "priority": 11,
+      "priority": 12,
       "hukums": [
         "noon-mushaddadah",
         "meem-mushaddadah"
@@ -213,7 +232,7 @@
         "qurancom": "qalaqah"
       },
       "color": "#dd0008",
-      "priority": 12,
+      "priority": 13,
       "hukums": [
         "qalqalah-sughra",
         "qalqalah-mutatarrifa",
@@ -229,7 +248,7 @@
         "qurancom": "ham_wasl"
       },
       "color": "#aaaaaa",
-      "priority": 13,
+      "priority": 14,
       "hukums": [
         "suqut-hamzat-al-wasl"
       ],
@@ -243,7 +262,7 @@
         "qurancom": "laam_shamsiyah"
       },
       "color": "#aaaaaa",
-      "priority": 14,
+      "priority": 15,
       "rules": [
         "laam-shamsiyyah.1",
         "laam-shamsiyyah.2",
@@ -254,12 +273,12 @@
     {
       "id": "slnt",
       "label": {
-        "ar": "الحرف الساكت",
+        "ar": "حرف لا يُنطق",
         "en": "Silent letter",
         "qurancom": "slnt"
       },
       "color": "#aaaaaa",
-      "priority": 15,
+      "priority": 16,
       "hukums": [
         "silent-letter"
       ],
@@ -305,14 +324,5 @@
     "izhar-shafawi-meem",
     "laam-shamsiyyah"
   ],
-  "missing": [
-    {
-      "class": "idgham_mutaqaribayn",
-      "label": {
-        "ar": "إدغام المتقاربين",
-        "en": "Idgham mutaqaribayn"
-      },
-      "reason": "The corpus covers only المتماثلين and المتجانسين (docs/coverage.md)."
-    }
-  ]
+  "missing": []
 }

@@ -30,9 +30,13 @@ exception is that of `dar-al-maarifa`; the colours were sampled from this editio
 
 Read on the same eleven pages in both copies:
 
-- **The lām of the word Allah** after a fatḥah or ḍammah is blue-grey (وَٱتَّقُواْ ٱللَّهَ، إِنَّ ٱللَّهَ،
-  فَٱللَّهُ); book 2134 leaves it black. The corpus rules for it are disabled, so the scheme lists it
-  under `missing`.
+- **The lām of the word Allah** after a fatḥah or ḍammah, and at the start of an āyah, is blue-grey on
+  both its lāms (وَٱتَّقُواْ ٱللَّهَ، إِنَّ ٱللَّهَ، فَٱللَّهُ، ٱللَّهُ لَآ إِلَٰهَ 2:255); after a kasrah it is black
+  (بِٱللَّهِ). Book 2134 leaves it black throughout. The scheme puts `lam-jalalah-tafkheem` in its
+  tafkheem class; read on pages 5, 42 and 284.
+- **Idghām mutaqāribayn** is grey, as in book 2134: the lām of قُل رَّبِّ (17:24) and the qāf of
+  نَخۡلُقكُّم (77:20), whose dots are grey too although it is a heavy letter. The class
+  `idgham-mutaqaribain` is ranked above tafkheem so that the qāf keeps the grey.
 - **A stop inside the āyah**: at a waqf sign (ۛ ۚ ۗ) this edition colours the stop ruling — the madd
   ʿāriḍ of فِيهِۛ and وَٱلۡمُؤۡمِنُونَۚ, the qalqalah of ٱلۡعَذَابِۗ، غَضَبٖۚ، وَلَدٞۚ. Book 2134 leaves them
   black, and so does the corpus, which applies stop rulings only at the end of an āyah.
@@ -46,7 +50,6 @@ Those of `dar-al-maarifa`, and:
 | Print | Scheme | Why |
 | --- | --- | --- |
 | a heavy letter with tanwīn blue-grey (رِّزۡقٗا، فَرِيقٗا، بِبَعۡضٖ، مُصَدِّقٞ) | not coloured | the tafkhīm rules list fatḥah, ḍammah, kasrah and sukūn, not tanwīn |
-| the lām of the word Allah blue-grey | not coloured | `lam-jalalah-tafkheem` is disabled |
 | stop rulings at a waqf sign inside the āyah | not coloured | the corpus stops only at the end of an āyah |
 | the small mīm of an iqlāb tanwīn at the end of an āyah green | not coloured | no span at the end of an āyah |
 

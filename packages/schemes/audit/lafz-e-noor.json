@@ -1,8 +1,8 @@
 {
-  "source": "sources/indo-pak.md — Lafz-e-Noor 13-line colour-coded tajweed Qurʾān, archive.org item tajweed-para, paras 1, 4, 16 and 30 (sha256 in the source file)",
+  "source": "sources/lafz-e-noor.md — Lafz-e-Noor 13-line colour-coded tajweed Qurʾān, archive.org item tajweed-para, paras 1, 4, 16 and 30 (sha256 in the source file)",
   "method": "Each sampled page rendered from the PDF at 300 dpi, and at 600 dpi where a colour was in doubt, and read word by word against this scheme applied to the corpus annotations for the same āyāt. Pages are the printed page numbers: para 1 starts at page 1, para 4 at 87, para 16 at 423, para 30 at 821.",
-  "scheme": "indo-pak",
-  "corpusVersion": "0.4.2",
+  "scheme": "lafz-e-noor",
+  "corpusVersion": "0.5.0",
   "pages": {
     "6": "2:5–13",
     "7": "2:13–20",
@@ -24,7 +24,8 @@
     "842": "96:9–98:1",
     "843": "98:1–99:2",
     "846": "103:1–105:2",
-    "847": "105:2–107:7"
+    "847": "105:2–107:7",
+    "448": "20:113–121"
   },
   "verdicts": {
     "agree": "the print and the scheme colour the same letters the same way",
@@ -790,5 +791,19 @@
         }
       ]
     }
-  }
+  },
+  "uncoloured": [
+    {
+      "page": 448,
+      "ayah": "20:114",
+      "word": "وَقُل رَّبِّ",
+      "verdict": "agree: the lām of an idghām mutaqāribayn is not coloured"
+    },
+    {
+      "page": 448,
+      "ayah": "20:113",
+      "word": "فَتَعَٰلَى ٱللَّهُ",
+      "verdict": "agree: lafẓ al-jalālah after a fatḥah, heavy, is not coloured"
+    }
+  ]
 }
