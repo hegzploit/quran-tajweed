@@ -2,7 +2,7 @@
   "source": "sources/dar-al-maarifa-tahfeez.md — archive.org Quran26, مصحف التجويد والتحفيظ، ملون، ط دار المعرفة; single pages from Quran26_jp2.zip, scan n = page + 8",
   "method": "Each sampled page read from the full-resolution jp2 (about 3830×5680), at full size where a colour was in doubt, word by word against this scheme applied to the corpus annotations for the same āyāt. Every sampled page (2, 5, 9, 13, 14, 49, 106, 187, 305, 483, 604) was read in this copy; book 2134 was read for the classes the two editions share, and the places where they differ are noted in each class.",
   "scheme": "dar-al-maarifa-tahfeez",
-  "corpusVersion": "0.4.2",
+  "corpusVersion": "0.5.0",
   "pages": {
     "2": "2:1–5",
     "5": "2:25–29",
@@ -14,7 +14,10 @@
     "187": "9:1–6",
     "305": "19:1–11",
     "483": "42:1–10",
-    "604": "112:1–114:6"
+    "604": "112:1–114:6",
+    "42": "2:253–256",
+    "284": "17:18–27",
+    "581": "77:20–50"
   },
   "verdicts": {
     "agree": "the print and the scheme colour the same letter the same way",
@@ -1296,6 +1299,34 @@
           "ayah": "42:7",
           "word": "وَفَرِيقٞ",
           "verdict": "diverge: the print colours the heavy letter; the corpus tafkhīm rules list each heavy letter with a fatḥah, ḍammah, kasrah or sukūn, but not with a tanwīn"
+        },
+        {
+          "page": 5,
+          "ayah": "2:26",
+          "word": "إِنَّ ٱللَّهَ",
+          "verdict": "agree",
+          "note": "lafẓ al-jalālah: both lāms blue-grey, the alef and hāʾ black"
+        },
+        {
+          "page": 5,
+          "ayah": "2:27",
+          "word": "أَمَرَ ٱللَّهُ",
+          "verdict": "agree",
+          "note": "lafẓ al-jalālah, heavy"
+        },
+        {
+          "page": 42,
+          "ayah": "2:255",
+          "word": "ٱللَّهُ لَآ إِلَٰهَ",
+          "verdict": "agree",
+          "note": "lafẓ al-jalālah at the start of the āyah, heavy"
+        },
+        {
+          "page": 284,
+          "ayah": "17:22",
+          "word": "مَعَ ٱللَّهِ",
+          "verdict": "agree",
+          "note": "lafẓ al-jalālah, heavy"
         }
       ],
       "pending": [
@@ -1304,16 +1335,17 @@
       "notes": [
         "The lām of the word Allah after a fatḥah or ḍammah is drawn in this colour too (2:26, 5:2, 42:5, 42:9). The corpus lam-jalalah rules are disabled, so the scheme lists it under missing."
       ],
-      "checked": 26,
+      "checked": 30,
       "surahs": [
         2,
+        17,
         19,
         42,
         112,
         113,
         114
       ],
-      "diverge": 10
+      "diverge": 0
     },
     "madd-2-waw": {
       "checks": [
@@ -1614,7 +1646,47 @@
         9
       ],
       "diverge": 0
+    },
+    "idgham-mutaqaribain": {
+      "checks": [
+        {
+          "page": 284,
+          "ayah": "17:24",
+          "word": "وَقُل رَّبِّ",
+          "verdict": "agree",
+          "note": "the lām grey; the qāf blue-grey for its tafkhīm"
+        },
+        {
+          "page": 581,
+          "ayah": "77:20",
+          "word": "نَخۡلُقكُّم",
+          "verdict": "agree",
+          "note": "the qāf and its dots grey; the خ blue-grey"
+        }
+      ],
+      "checked": 2,
+      "surahs": [
+        17,
+        77
+      ],
+      "diverge": 0,
+      "notes": [
+        "Its own class, ranked above tafkheem, because the qāf of نَخۡلُقكُّم is also a heavy letter and the print gives it the grey of the idghām."
+      ]
     }
   },
-  "uncoloured": []
+  "uncoloured": [
+    {
+      "page": 5,
+      "ayah": "2:28",
+      "word": "بِٱللَّهِ",
+      "verdict": "agree: lafẓ al-jalālah after a kasrah, light, is not coloured"
+    },
+    {
+      "page": 42,
+      "ayah": "2:256",
+      "word": "بِٱللَّهِ",
+      "verdict": "agree: nor here"
+    }
+  ]
 }

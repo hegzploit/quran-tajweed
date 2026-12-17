@@ -1,14 +1,16 @@
 {
-  "source": "sources/indo-pak-16-line.md — 16 Line Tajweed Quran, archive.org item 16_line_tajweed_quran (sha256 in the source file)",
+  "source": "sources/tajweed-quran-16-line.md — 16 Line Tajweed Quran, archive.org item 16_line_tajweed_quran (sha256 in the source file)",
   "method": "Each sampled page rendered from the PDF at 300 dpi, and at 600 dpi where a colour was in doubt, and read word by word against this scheme applied to the corpus annotations for the same āyāt. The scan is 720 pixels wide, so 600 dpi enlarges what is there and adds nothing; a colour that stayed in doubt was not recorded. Pages are the printed page numbers, which are also the PDF page numbers.",
-  "scheme": "indo-pak-16-line",
-  "corpusVersion": "0.4.2",
+  "scheme": "tajweed-quran-16-line",
+  "corpusVersion": "0.5.0",
   "pages": {
     "4": "2:5–17",
-    "80": "4:57–58",
+    "80": "4:57–64",
     "260": "17:52–61",
     "420": "39:59–70",
-    "545": "99:1–101:6"
+    "545": "99:1–101:6",
+    "39": "2:253–257",
+    "262": "17:70–82"
   },
   "verdicts": {
     "agree": "the print and the scheme colour the same letters the same way",
@@ -107,7 +109,7 @@
       ]
     },
     "tafkheem": {
-      "checked": 20,
+      "checked": 41,
       "surahs": [
         2,
         4,
@@ -117,7 +119,7 @@
         100,
         101
       ],
-      "diverge": 6,
+      "diverge": 7,
       "checks": [
         {
           "page": 4,
@@ -245,6 +247,137 @@
           "word": "كَٱلۡفَرَاشِ",
           "verdict": "diverge",
           "reason": "the print runs the green over the alef after the rāʾ (رَا), as it does after an istiʿlāʾ letter; the corpus rāʾ rule ends at the rāʾ"
+        },
+        {
+          "page": 4,
+          "ayah": "2:7",
+          "word": "خَتَمَ ٱللَّهُ",
+          "verdict": "agree",
+          "note": "lafẓ al-jalālah: both lāms green, the alef and hāʾ black"
+        },
+        {
+          "page": 4,
+          "ayah": "2:9",
+          "word": "يُخَٰدِعُونَ ٱللَّهَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 4,
+          "ayah": "2:10",
+          "word": "فَزَادَهُمُ ٱللَّهُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 4,
+          "ayah": "2:15",
+          "word": "ٱللَّهُ يَسۡتَهۡزِئُ",
+          "verdict": "agree",
+          "note": "at the start of the āyah"
+        },
+        {
+          "page": 4,
+          "ayah": "2:17",
+          "word": "ذَهَبَ ٱللَّهُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 39,
+          "ayah": "2:253",
+          "word": "كَلَّمَ ٱللَّهُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 39,
+          "ayah": "2:253",
+          "word": "وَلَٰكِنَّ ٱللَّهَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 39,
+          "ayah": "2:255",
+          "word": "ٱللَّهُ لَآ إِلَٰهَ",
+          "verdict": "agree",
+          "note": "at the start of the āyah"
+        },
+        {
+          "page": 39,
+          "ayah": "2:257",
+          "word": "ٱللَّهُ وَلِيُّ",
+          "verdict": "agree",
+          "note": "at the start of the āyah"
+        },
+        {
+          "page": 80,
+          "ayah": "4:58",
+          "word": "إِنَّ ٱللَّهَ يَأۡمُرُكُمۡ",
+          "verdict": "agree"
+        },
+        {
+          "page": 80,
+          "ayah": "4:58",
+          "word": "إِنَّ ٱللَّهَ نِعِمَّا",
+          "verdict": "agree"
+        },
+        {
+          "page": 80,
+          "ayah": "4:58",
+          "word": "إِنَّ ٱللَّهَ كَانَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 80,
+          "ayah": "4:59",
+          "word": "أَطِيعُواْ ٱللَّهَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 80,
+          "ayah": "4:59",
+          "word": "إِلَى ٱللَّهِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 80,
+          "ayah": "4:61",
+          "word": "أَنزَلَ ٱللَّهُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 80,
+          "ayah": "4:63",
+          "word": "يَعۡلَمُ ٱللَّهُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 420,
+          "ayah": "39:60",
+          "word": "عَلَى ٱللَّهِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 420,
+          "ayah": "39:64",
+          "word": "أَفَغَيۡرَ ٱللَّهِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 420,
+          "ayah": "39:67",
+          "word": "قَدَرُواْ ٱللَّهَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 420,
+          "ayah": "39:68",
+          "word": "شَآءَ ٱللَّهُ",
+          "verdict": "agree"
+        },
+        {
+          "page": 420,
+          "ayah": "39:62",
+          "word": "ٱللَّهُ خَٰلِقُ",
+          "verdict": "diverge",
+          "reason": "the print leaves this lafẓ al-jalālah at the start of the āyah black; it colours it at 2:15, 2:255 and 2:257, and every heavy one in the middle of an āyah read here"
         }
       ]
     },
@@ -792,5 +925,61 @@
         }
       ]
     }
-  }
+  },
+  "uncoloured": [
+    {
+      "page": 4,
+      "ayah": "2:8",
+      "word": "بِٱللَّهِ",
+      "verdict": "agree: lafẓ al-jalālah after a kasrah, light, is not coloured"
+    },
+    {
+      "page": 39,
+      "ayah": "2:256",
+      "word": "بِٱللَّهِ",
+      "verdict": "agree"
+    },
+    {
+      "page": 80,
+      "ayah": "4:59",
+      "word": "بِٱللَّهِ",
+      "verdict": "agree"
+    },
+    {
+      "page": 80,
+      "ayah": "4:62",
+      "word": "بِٱللَّهِ",
+      "verdict": "agree"
+    },
+    {
+      "page": 80,
+      "ayah": "4:64",
+      "word": "بِإِذۡنِ ٱللَّهِ",
+      "verdict": "agree"
+    },
+    {
+      "page": 420,
+      "ayah": "39:61",
+      "word": "وَيُنَجِّي ٱللَّهُ",
+      "verdict": "agree: light after the kasrah drawn out by the yāʾ"
+    },
+    {
+      "page": 420,
+      "ayah": "39:63",
+      "word": "بِـَٔايَٰتِ ٱللَّهِ",
+      "verdict": "agree"
+    },
+    {
+      "page": 420,
+      "ayah": "39:66",
+      "word": "بَلِ ٱللَّهَ",
+      "verdict": "agree"
+    },
+    {
+      "page": 262,
+      "ayah": "17:80",
+      "word": "وَقُل رَّبِّ",
+      "verdict": "agree: the lām of an idghām mutaqāribayn is not coloured; the qāf is green for its own tafkhīm"
+    }
+  ]
 }

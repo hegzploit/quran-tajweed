@@ -67,7 +67,8 @@ function buildSchemes(): void {
   for (const scheme of SCHEMES) {
     const option = document.createElement('option')
     option.value = scheme.id
-    option.textContent = scheme.name.en ?? scheme.name.ar
+    option.textContent = scheme.shortName.en ?? scheme.shortName.ar
+    option.title = scheme.name.en ?? scheme.name.ar
     schemeSelect.append(option)
   }
 }

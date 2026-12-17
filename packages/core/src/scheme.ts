@@ -106,6 +106,11 @@ export interface SchemeGap {
 export interface Scheme {
   readonly id: string
   readonly name: Label
+  /**
+   * What an app calls the mushaf on a button or in a list, in Arabic and English:
+   * the publisher or the print's own name, short. `name` is the full title.
+   */
+  readonly shortName: Label
   readonly riwayah: string
   /** The corpus version the mapping was audited against. */
   readonly corpusVersion: string

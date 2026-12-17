@@ -12,8 +12,8 @@ of mistake.
 
 | Topic | Ahkam | Notes |
 |---|---|---|
-| التفخيم والترقيق | 18 | Includes both Ibn al-Jazarī's five ranks and Ibn al-Ṭaḥḥān's three |
-| علاقات الحروف | 4 | المتماثلين and المتجانسين, الصغير only |
+| التفخيم والترقيق | 18 | Includes both Ibn al-Jazarī's five ranks and Ibn al-Ṭaḥḥān's three, and the lām of lafẓ al-jalālah |
+| علاقات الحروف | 5 | المتماثلين، المتجانسين and المتقاربين, الصغير only |
 | النون والتنوين | 15 | إظهار، إدغام بغنة وبغيرها، إقلاب، إخفاء حقيقي |
 | الميم الساكنة | 3 | إدغام، إخفاء، إظهار شفوي |
 | المشددتان | 2 | النون والميم المشددتان |
@@ -43,6 +43,12 @@ output:
   covered by `mutamathilain-idgham-kamil.23`. Whether it should *also* count as
   a lām shamsiyyah is a question of classification on which mushafs differ, and
   the corpus does not settle it: a scheme that wants it greyed can map that rule.
+- **The lām of lafẓ al-jalālah is heavy or light by the vowel read before it**
+  (`lam-jalalah-tafkheem`, `lam-jalalah-tarqeeq`): heavy after a fatḥah or ḍammah
+  and at the start of an āyah, light after a kasrah or tanwīn. The vowel is the
+  one pronounced, behind a madd letter or a silent alef if need be: قَالُواْ ٱللَّهُ
+  is heavy, فِي ٱللَّهِ light, يَأۡتِيَ ٱللَّهُ heavy. All 2,702 places were checked
+  against that vowel read off the text independently of the rules.
 - **همزة الوصل at the start of an āyah is not marked.** A reader who begins
   there pronounces it. One who joins the āyah to the one before drops it, which
   the text cannot know.
@@ -79,17 +85,16 @@ These are missing from the corpus entirely — not disabled, not partial, missin
   close to المد اللازم الكلمي that a loosely written pattern would swallow it by
   accident; the rule for المخفف is written as an exact word for exactly this
   reason.
-- **مد الصلة الكبرى.** The صغرى is covered; the كبرى is not.
 - **السكت.** The normaliser recognises the saktah mark and uses it to stop rules
   from matching across it, but no rule reports a saktah as a ruling of its own.
 - **الوقف والابتداء.** Waqf marks are kept in the text and never coloured, but
   they are not annotated.
 - **أحكام الاستعاذة والبسملة.**
-- **المتباعدين**, and the **الكبير** forms of المتماثلين والمتجانسين.
+- **المتباعدين**, and the **الكبير** forms of المتماثلين والمتجانسين والمتقاربين.
 
 ## Disabled within covered areas
 
-18 more rules exist in the corpus but are disabled, because the CASE notation
+16 more rules exist in the corpus but are disabled, because the CASE notation
 cannot express them yet. Two of those are the rules that would identify the راء
 in فِرْق and the two places of الإظهار المطلق. See
 [packages/rules/README.md](../packages/rules/README.md).

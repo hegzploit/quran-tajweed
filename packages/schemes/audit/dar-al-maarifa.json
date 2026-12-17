@@ -2,7 +2,7 @@
   "source": "sources/dar-al-maarifa.md — Quranpedia book 2134, Damascus, 4th printing 1420هـ (sha256 c23b7831a31cc9eda424b05b9322b5863f99f87e9b98cfc520cdc5526fac9f0f)",
   "method": "Each sampled page rendered from the scan at 150 dpi, and at 400–600 dpi where a colour was in doubt, and read word by word against this scheme applied to the corpus annotations for the same āyāt. Printed page = PDF page − 9; the pages follow the Madinah 604-page layout.",
   "scheme": "dar-al-maarifa",
-  "corpusVersion": "0.4.2",
+  "corpusVersion": "0.5.0",
   "pages": {
     "2": "2:1–5",
     "5": "2:25–29",
@@ -14,7 +14,9 @@
     "187": "9:1–6",
     "305": "19:1–11",
     "483": "42:1–10",
-    "604": "112:1–114:6"
+    "604": "112:1–114:6",
+    "284": "17:18–27",
+    "581": "77:20–50"
   },
   "verdicts": {
     "agree": "the print and the scheme colour the same letter the same way",
@@ -1363,6 +1365,33 @@
         9
       ],
       "diverge": 0
+    },
+    "idgham-mutaqaribain": {
+      "checks": [
+        {
+          "page": 284,
+          "ayah": "17:24",
+          "word": "وَقُل رَّبِّ",
+          "verdict": "agree",
+          "note": "the lām grey, the rāʾ blue for its own tafkhīm"
+        },
+        {
+          "page": 581,
+          "ayah": "77:20",
+          "word": "نَخۡلُقكُّم",
+          "verdict": "agree",
+          "note": "the qāf grey"
+        }
+      ],
+      "checked": 2,
+      "surahs": [
+        17,
+        77
+      ],
+      "diverge": 0,
+      "notes": [
+        "قُل رَّبِّ and نَخۡلُقكُّم, read at 400 dpi: the first letter of the idghām is grey, as the legend «ادغام ، ومالا يُلفَظ» shows it."
+      ]
     }
   },
   "uncoloured": [
@@ -1413,6 +1442,12 @@
       "ayah": "19:1",
       "word": "كٓهيعٓصٓ",
       "verdict": "agree: the two-count letters هـ and يـ of the disjoined letters are not coloured"
+    },
+    {
+      "page": 284,
+      "ayah": "17:22",
+      "word": "مَعَ ٱللَّهِ",
+      "verdict": "agree: lafẓ al-jalālah after a fatḥah, heavy, is not coloured"
     }
   ]
 }

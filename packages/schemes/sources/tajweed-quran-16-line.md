@@ -1,9 +1,9 @@
-# indo-pak-16-line — the source
+# tajweed-quran-16-line — the source
 
 A 16-line colour-coded tajweed Qurʾān in the Indo-Pak script, in the riwāyah of
 Ḥafṣ, coloured in four legend entries: Tafkheem, Ghunna, Qalqala and Ikhfa. It is
 a different print, with a different legend, from the 13-line Lafz-e-Noor edition
-behind `indo-pak`.
+behind `lafz-e-noor`.
 
 | | |
 |---|---|
@@ -41,7 +41,7 @@ below). Every other hukum is in `uncoloured`.
 
 ## How the print colours, and how the scheme follows
 
-Read off the pages listed in `audit/indo-pak-16-line.json`, at 300 dpi and at 600 dpi
+Read off the pages listed in `audit/tajweed-quran-16-line.json`, at 300 dpi and at 600 dpi
 where a colour was in doubt.
 
 - **Tafkheem**: the letter of istiʿlāʾ, and the rāʾ with tafkhīm, alone (قُلُوبِهِمۡ,
@@ -57,7 +57,7 @@ where a colour was in doubt.
     Qalqala, and the letter is green. A sākin bāʾ, jīm or dāl is blue.
   - The letter before the qalqalah stays its own colour (لَقَدۡ: qāf green, dāl blue).
 - **Ghunna, on a mushaddad nūn or mīm**: the letter and the one heard before it (إِنَّ,
-  ءَامَنَّا, جَهَنَّمَ). This is `focus-from-previous`. As in `indo-pak`:
+  ءَامَنَّا, جَهَنَّمَ). This is `focus-from-previous`. As in `lafz-e-noor`:
   - The letter before is the one heard, not the one written: وَمِنَ ٱلنَّاسِ is red
     from نَ, and بِٱلنَّاسِ from the bāʾ.
   - In لِّلنَّاسِ, where the alef of ٱل has dropped after the lām of jarr, both
@@ -85,7 +85,7 @@ where a colour was in doubt.
 | an istiʿlāʾ letter with dammatan or kasratan green (مَرَضٞ 2:10, بَعۡضٖ 17:55) | the ruling after it (pink, red), or black | about 290 letters | the corpus has no tafkhīm rule for an istiʿlāʾ letter with dammatan or kasratan, closed or open; fathatan is covered |
 | a rāʾ with tanwīn green (مَسۡطُورٗا 17:58, كَبِيرٗا 17:60) | black | the print is not consistent: زَبُورٗا 17:55 and مَحۡذُورٗا 17:57 are black | the corpus has no rāʾ rule for a rāʾ with tanwīn (1,266 letters) |
 | the rāʾ in ٱلۡقُرۡءَانِ green | the qāf only | 17:60 | `raa-tafkheem.2` does not reach a sākin rāʾ after a tafkhīm letter |
-| the lām of the lafẓ al-jalālah green after a fatḥah or ḍammah (39:60, 39:67, 39:68) | black | the print is not consistent: 39:64 and 4:58 are black | the corpus defines `lam-jalalah-tafkheem` but has no rule for it yet. The class lists the hukum, so it will be coloured once the rule exists |
+| lafẓ al-jalālah at the start of an āyah black (ٱللَّهُ خَٰلِقُ 39:62) | its lāms green | the print is not consistent: it colours the same place at 2:15, 2:255 and 2:257 | the heavy lām is green on both lāms everywhere else read: 20 places on pages 4, 39, 80 and 420, and black after a kasrah at 8 |
 | the green of a rāʾ run on over the alef after it (كَٱلۡفَرَاشِ 101:4) | the rāʾ only | — | the corpus rāʾ rule ends at the rāʾ |
 | a colour run over a letter joined to the coloured one: بِمَن فِي 17:55, رَبَّهُم بِهِمۡ 100:11, بِهِم مَّرَضٞ 2:10, مِّن رَّبِّهِمۡ 2:5 | the ruling's own letters | the print is not consistent: بَيۡنَهُم بِٱلۡحَقِّ 39:69 and هُم بِمُؤۡمِنِينَ 2:8 are not run on | a colour for the joined letter, not for a ruling |
 | ظُنُّ in وَتَظُنُّونَ green | ظُ green, نُّ red | 17:52 | every other mushaddad nūn on these pages is red |

@@ -2,7 +2,7 @@
  "source": "api.quran.com/api/v4/quran/verses/uthmani_tajweed, all 6,236 āyāt",
  "method": "scripts/audit-scheme-qurancom.ts: letters aligned by longest common subsequence, compared letter by letter",
  "scheme": "qurancom",
- "corpusVersion": "0.4.2",
+ "corpusVersion": "0.5.0",
  "alignment": {
   "alignedLetters": 325048,
   "unalignedLetters": 2552
@@ -1280,24 +1280,6 @@
     "78:38",
     "89:19",
     "90:6"
-   ]
-  },
-  "idgham_mutaqaribayn → —": {
-   "letters": 13,
-   "ayahs": [
-    "4:158",
-    "6:147",
-    "17:24",
-    "17:80",
-    "18:22",
-    "20:114",
-    "21:56",
-    "23:29",
-    "23:93",
-    "23:97",
-    "23:118",
-    "28:85",
-    "77:20"
    ]
   },
   "laam-shamsiyah → —": {

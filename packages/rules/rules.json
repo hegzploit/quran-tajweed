@@ -1,6 +1,6 @@
 {
   "$schema": "./schema/rules.schema.json",
-  "version": "0.4.2",
+  "version": "0.5.0",
   "riwayah": "hafs-an-asim",
   "provenance": {
     "source": "tajweed.quranpedia.net",
@@ -119,6 +119,13 @@
       "topic": "letter-relations",
       "label": {
         "ar": "المتجانسين الصغير"
+      }
+    },
+    {
+      "id": "mutaqaribain-sagheer",
+      "topic": "letter-relations",
+      "label": {
+        "ar": "المتقاربين الصغير"
       }
     },
     {
@@ -462,6 +469,13 @@
       "category": "mutajanisain-sagheer",
       "label": {
         "ar": "الاخفاء الشفوي"
+      }
+    },
+    {
+      "id": "mutaqaribain-idgham-kamil",
+      "category": "mutaqaribain-sagheer",
+      "label": {
+        "ar": "الإدغام الكامل"
       }
     },
     {
@@ -1071,27 +1085,45 @@
     {
       "id": "lam-jalalah-tafkheem.1",
       "hukum": "lam-jalalah-tafkheem",
-      "case": "[ــــــــَ ـــــــــُـــــــ ـــــَّـــــ ـــــــــُّــــــــــــ] + [الله اللهم]",
-      "focus": [1, 1],
-      "scope": "across-words",
-      "status": "disabled",
-      "gap": "ambiguous-wildcard",
-      "statusReason": "The group mixes the ــ wildcard with a multi-part sequence. Because space is the alternation separator, the sequence is compiled as alternatives instead, and the wildcard matches diacritics and spaces as readily as letters.",
+      "case": "[ـُا ـَ ـَّ ـَا ـَّا ـَى ـَّى ـَىا ـَّىا ـُ ـُّ ـُو ـُّو ـُوا ـُّوا] + ٱ + ل + ل + [هِ هُ هَ هُم] + نهاية الكلمة",
+      "focus": [2, 3],
+      "scope": "either",
+      "status": "stable",
       "label": {
         "ar": "إذا جاء قبل لفظ الجلالة (الله أو اللهم) فتحة أو ضمة"
       }
     },
     {
+      "id": "lam-jalalah-tafkheem.2",
+      "hukum": "lam-jalalah-tafkheem",
+      "case": "بداية الآية + ٱ + ل + ل + [هِ هُ هَ هُم] + نهاية الكلمة",
+      "focus": [2, 3],
+      "scope": "within-word",
+      "status": "stable",
+      "label": {
+        "ar": "إذا بُدئ بلفظ الجلالة (الله أو اللهم) أول الآية"
+      }
+    },
+    {
       "id": "lam-jalalah-tarqeeq.1",
       "hukum": "lam-jalalah-tarqeeq",
-      "case": "[ ــــــــِـــــــ ــــِّـــــــ ـــــــــٌ ــــــــً ـــــــٍ ًا ةً ًى] + [الله اللهم]",
-      "focus": [1, 1],
-      "scope": "across-words",
-      "status": "disabled",
-      "gap": "ambiguous-wildcard",
-      "statusReason": "The group mixes the ــ wildcard with a multi-part sequence. Because space is the alternation separator, the sequence is compiled as alternatives instead, and the wildcard matches diacritics and spaces as readily as letters.",
+      "case": "[ـِ ـِّ ـِي ـِّي ـِى ـٍ ـٌ ـً ـًا ـًى ـٍّ ـٌّ] + ٱ + ل + ل + [هِ هُ هَ هُم] + نهاية الكلمة",
+      "focus": [2, 3],
+      "scope": "either",
+      "status": "stable",
       "label": {
         "ar": "إذا جاء قبل لفظ الجلالة (الله أو اللهم) كسرة أو تنوين"
+      }
+    },
+    {
+      "id": "lam-jalalah-tarqeeq.2",
+      "hukum": "lam-jalalah-tarqeeq",
+      "case": "لِ + ل + هِ + نهاية الكلمة",
+      "focus": [1, 1],
+      "scope": "within-word",
+      "status": "stable",
+      "label": {
+        "ar": "لفظ الجلالة بعد لام الجر المكسورة (لِلَّهِ)"
       }
     },
     {
@@ -1842,6 +1874,28 @@
         "ar": "اذا جاءت ميم ساكنة بعدها باء"
       },
       "startFrom": "مْ"
+    },
+    {
+      "id": "mutaqaribain-idgham-kamil.1",
+      "hukum": "mutaqaribain-idgham-kamil",
+      "case": "لْ + رّ",
+      "focus": [0, 1],
+      "scope": "across-words",
+      "status": "stable",
+      "label": {
+        "ar": "اللام الساكنة في آخر الكلمة، وبعدها راء مشددة: قُل رَّبِّ، بَل رَّفَعَهُ"
+      }
+    },
+    {
+      "id": "mutaqaribain-idgham-kamil.2",
+      "hukum": "mutaqaribain-idgham-kamil",
+      "case": "قْ + كّ",
+      "focus": [0, 1],
+      "scope": "either",
+      "status": "stable",
+      "label": {
+        "ar": "القاف الساكنة وبعدها كاف مشددة: أَلَمۡ نَخۡلُقكُّم"
+      }
     },
     {
       "id": "mutamathilain-izhar.3",

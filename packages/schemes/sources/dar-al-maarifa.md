@@ -24,16 +24,16 @@ The header of the legend page reads «بثلاثة ألوان رئيسية (أح
 أزرق) (بينما اللون الرمادي لا يُلْفَظ) تطبق ٢٨ حكماً». The labels in the scheme
 are the legend's own, as printed; the English labels are ours.
 
-| Legend | Quran26 (the scheme) | Book 27116 | Book 2134 | Scheme classes |
-| --- | --- | --- | --- | --- |
-| مدّ ٦ حركات لزوماً | `#C73754` | `#C84E4E` | `#985652` | `madd-lazim` |
-| مدّواجب ٤ أو ٥ حركات | `#FE3242` | `#FC5258` | `#ED6259` | `madd-wajib` |
-| مدّ ٢ أو ٤ أو ٦ جوازاً | `#FB6C4D` | `#FD8426` | `#E2824C` | `madd-jaiz` |
-| مدّ حركتان | `#FCA045` | `#DF992C` | `#A7824D` | `madd-2`, `madd-2-waw`, `madd-2-ya` |
-| إخفاء، ومواقع الغُنَّة (حركتان) | `#5E996E` | `#008A52` | `#5D8867` | `ghunnah`, `ghunnah-idgham`, `ghunnah-tanween`, `ghunnah-iqlab`, `ghunnah-iqlab-tanween` |
-| ادغام ، ومالا يُلفَظ | `#A5A3A4` | `#B5B7B6` | `#807B68` | `silent-al`, `silent`, `silent-ya`, `iqlab`, `idgham`, `idgham-tanween`, `idgham-mutajanisain` |
-| تفخيم الراء | `#49759C` | `#006FA3` | `#4E5F67` | `raa-tafkheem` |
-| قلقلة | `#069BE4` | `#0098E7` | `#558DB6` | `qalqalah` |
+| Legend | Shown (the scheme) | Quran26 | Book 27116 | Book 2134 | Scheme classes |
+| --- | --- | --- | --- | --- | --- |
+| مدّ ٦ حركات لزوماً | `#9A1040` | `#C73754` | `#C84E4E` | `#985652` | `madd-lazim` |
+| مدّواجب ٤ أو ٥ حركات | `#FF1F3A` | `#FE3242` | `#FC5258` | `#ED6259` | `madd-wajib` |
+| مدّ ٢ أو ٤ أو ٦ جوازاً | `#FF7A1A` | `#FB6C4D` | `#FD8426` | `#E2824C` | `madd-jaiz` |
+| مدّ حركتان | `#E8B830` | `#FCA045` | `#DF992C` | `#A7824D` | `madd-2`, `madd-2-waw`, `madd-2-ya` |
+| إخفاء، ومواقع الغُنَّة (حركتان) | `#5E996E` | `#5E996E` | `#008A52` | `#5D8867` | `ghunnah`, `ghunnah-idgham`, `ghunnah-tanween`, `ghunnah-iqlab`, `ghunnah-iqlab-tanween` |
+| ادغام ، ومالا يُلفَظ | `#A5A3A4` | `#A5A3A4` | `#B5B7B6` | `#807B68` | `silent-al`, `silent`, `silent-ya`, `iqlab`, `idgham`, `idgham-tanween`, `idgham-mutajanisain`, `idgham-mutaqaribain` |
+| تفخيم الراء | `#264F86` | `#49759C` | `#006FA3` | `#4E5F67` | `raa-tafkheem` |
+| قلقلة | `#12A8F0` | `#069BE4` | `#0098E7` | `#558DB6` | `qalqalah` |
 
 Colours are the median of the centre of each legend dot. Book 2134, the copy
 audited, has aged towards brown and lost its contrast: its paper reads
@@ -43,6 +43,17 @@ white (255, 255, 255): pages n147 and n141 give the same dots within a few
 levels, and on n147 the coloured letters of the madd classes match their dots
 (the ink of the six-count madd reads `#CB3145` against the dot's `#C73754`).
 The dots are shaded like spheres, so the centre is the darkest, fullest part.
+
+The scheme shows the sampled colours spread apart, not as sampled. The legend
+grades one red through four madd classes, and the two blues sit close; as
+sampled, the six-count and the obligatory madd differ by ΔE₀₀ 13.7, the
+obligatory and the permissible by 10.5, and the rāʾ and the qalqalah by 15.1,
+too close to tell apart on a screen at reading size. Each shown colour keeps
+the print's hue and its place in the order, darkest to lightest: the six-count
+madd is the deep crimson the print uses, the obligatory madd its full red, the
+permissible madd the orange of book 27116, the two-count madd its ochre; the
+heavy rāʾ the dark blue and the qalqalah the light. No two classes of the
+scheme are now closer than ΔE₀₀ 22. Green and grey are as sampled.
 
 Several classes share one legend entry. They are split because they colour
 different letters of a ruling, or must rank differently; `schemeLegend()` joins
@@ -75,7 +86,8 @@ Read off the pages listed in `audit/dar-al-maarifa.json`, at 150 dpi and at
   (بِٱلۡغَيۡبِ، وَٱلَّذِينَ، فَٱقۡتُلُواْ); the letters marked ۟ (قَالُواْ، أُوْلَٰٓئِكَ); the wāw of
   ٱلصَّلَوٰةَ، ٱلزَّكَوٰةَ، ٱلۡحَيَوٰةَ, whose dagger alef is ochre (`madd-2-waw`); the yāʾ
   of a ىٰ inside a word; the dāl merged into a tāʾ (عَٰهَدتُّم، وَجَدتُّمُوهُمۡ, class
-  `idgham-mutajanisain`).
+  `idgham-mutajanisain`); the lām of قُل رَّبِّ and the qāf of نَخۡلُقكُّم (pages 284
+  and 581, class `idgham-mutaqaribain`).
 - **Not grey, though one might expect it**: a hamzat al-waṣl that begins its
   word (ذَٰلِكَ ٱلۡكِتَٰبُ); lafẓ al-jalālah; ٱلَّذِينَ; the first letter of an idghām
   mutamāthilayn (بَل لَّعَنَهُمُ، ٱضۡرِب بِّعَصَاكَ). The scheme leaves them

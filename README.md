@@ -43,8 +43,8 @@ toHtml(text, spans, corpus, { scheme: darAlMaarifa })
 | --- | --- | --- |
 | `dar-al-maarifa` | Dār al-Maʿrifa, Damascus, colour-coded (تفخيم الراء) | [Quranpedia, book 2134](https://quranpedia.net/book/2134) |
 | `dar-al-maarifa-tahfeez` | Dār al-Maʿrifa, مصحف التجويد والتحفيظ (تفخيم, every heavy letter) | [archive.org `Quran26`](https://archive.org/details/Quran26) |
-| `indo-pak` | Lafz-e-Noor, 13 lines, Indo-Pak script | [archive.org `tajweed-para`](https://archive.org/details/tajweed-para) |
-| `indo-pak-16-line` | 16 lines, Indo-Pak script, four colours | [archive.org `16_line_tajweed_quran`](https://archive.org/details/16_line_tajweed_quran) |
+| `lafz-e-noor` | Lafz-e-Noor, 13 lines, Indo-Pak script | [archive.org `tajweed-para`](https://archive.org/details/tajweed-para) |
+| `tajweed-quran-16-line` | 16 lines, Indo-Pak script, four colours | [archive.org `16_line_tajweed_quran`](https://archive.org/details/16_line_tajweed_quran) |
 | `qurancom` | Quran.com's tajweed markup | [Quran.com API](https://api.quran.com/api/v4/quran/verses/uthmani_tajweed?chapter_number=1) |
 
 Each one is audited against its copy, and every place where it and the print

@@ -4,7 +4,7 @@
   "title": "Tajweed Mushaf Colour Scheme",
   "description": "The colour legend of one printed tajweed mushaf, mapped onto the ahkam of @quran.ws/tajweed-rules. Every hukum of the corpus is either in a class or listed as uncoloured.",
   "type": "object",
-  "required": ["id", "name", "riwayah", "corpusVersion", "source", "printed", "classes", "uncoloured"],
+  "required": ["id", "name", "shortName", "riwayah", "corpusVersion", "source", "printed", "classes", "uncoloured"],
   "additionalProperties": false,
   "$defs": {
     "label": {
@@ -19,6 +19,10 @@
     "$schema": { "type": "string" },
     "id": { "$ref": "#/$defs/id" },
     "name": { "$ref": "#/$defs/label" },
+    "shortName": {
+      "description": "What an app calls this mushaf on a button or in a list: the publisher or the print's own name, short, in Arabic and English. Not a description: «Indo-Pak» or «16 lines» names a script or a layout that many prints share.",
+      "allOf": [{ "$ref": "#/$defs/label" }, { "required": ["ar", "en"] }]
+    },
     "riwayah": { "const": "hafs-an-asim" },
     "corpusVersion": {
       "type": "string",

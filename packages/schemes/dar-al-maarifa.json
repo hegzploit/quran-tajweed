@@ -4,8 +4,12 @@
     "ar": "مصحف التجويد الملوّن — دار المعرفة، دمشق",
     "en": "Colour-coded Tajweed Mushaf — Dar al-Maʿrifa, Damascus"
   },
+  "shortName": {
+    "ar": "دار المعرفة",
+    "en": "Dar al-Maʿrifa"
+  },
   "riwayah": "hafs-an-asim",
-  "corpusVersion": "0.4.2",
+  "corpusVersion": "0.5.0",
   "source": "sources/dar-al-maarifa.md",
   "printed": [
     "ar"
@@ -17,7 +21,7 @@
         "ar": "مدّ ٦ حركات لزوماً",
         "en": "Necessary madd, 6 counts"
       },
-      "color": "#c73754",
+      "color": "#9a1040",
       "priority": 0,
       "hukums": [
         "madd-lazim-kalimi-muthaqqal",
@@ -32,7 +36,7 @@
         "ar": "مدّواجب ٤ أو ٥ حركات",
         "en": "Obligatory madd, 4 or 5 counts"
       },
-      "color": "#fe3242",
+      "color": "#ff1f3a",
       "priority": 1,
       "hukums": [
         "madd-muttasil",
@@ -48,7 +52,7 @@
         "ar": "مدّ ٢ أو ٤ أو ٦ جوازاً",
         "en": "Permissible madd, 2, 4 or 6 counts"
       },
-      "color": "#fb6c4d",
+      "color": "#ff7a1a",
       "priority": 2,
       "hukums": [
         "madd-arid-lissukoon"
@@ -61,7 +65,7 @@
         "ar": "مدّ حركتان",
         "en": "Madd of 2 counts"
       },
-      "color": "#fca045",
+      "color": "#e8b830",
       "priority": 3,
       "hukums": [
         "madd-tabee-kalimi",
@@ -89,7 +93,7 @@
         "ar": "مدّ حركتان",
         "en": "Madd of 2 counts"
       },
-      "color": "#fca045",
+      "color": "#e8b830",
       "priority": 4,
       "rules": [
         "madd-tabee-kalimi.1"
@@ -125,7 +129,7 @@
         "ar": "مدّ حركتان",
         "en": "Madd of 2 counts"
       },
-      "color": "#fca045",
+      "color": "#e8b830",
       "priority": 6,
       "rules": [
         "silent-letter.2"
@@ -216,6 +220,20 @@
       "audit": "audit/dar-al-maarifa.json#idgham-mutajanisain"
     },
     {
+      "id": "idgham-mutaqaribain",
+      "label": {
+        "ar": "ادغام ، ومالا يُلفَظ",
+        "en": "Idghām, and letters not pronounced"
+      },
+      "color": "#a5a3a4",
+      "priority": 20,
+      "hukums": [
+        "mutaqaribain-idgham-kamil"
+      ],
+      "target": "focus-first",
+      "audit": "audit/dar-al-maarifa.json#idgham-mutaqaribain"
+    },
+    {
       "id": "ghunnah",
       "label": {
         "ar": "إخفاء، ومواقع الغُنَّة (حركتان)",
@@ -281,7 +299,7 @@
         "ar": "تفخيم الراء",
         "en": "Heavy rāʾ"
       },
-      "color": "#49759c",
+      "color": "#264f86",
       "priority": 14,
       "hukums": [
         "raa-tafkheem"
@@ -294,7 +312,7 @@
         "ar": "قلقلة",
         "en": "Qalqalah"
       },
-      "color": "#069be4",
+      "color": "#12a8f0",
       "priority": 15,
       "hukums": [
         "qalqalah-sughra",

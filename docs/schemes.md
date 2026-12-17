@@ -117,6 +117,8 @@ adjusting the scheme.
    sample the colours from the copy. List the legend's languages in `printed`:
    every class label must carry those keys, and only those are the print's
    text. A label in any other language is ours, and says nothing about the print.
+   Give it a `shortName` in Arabic and English for buttons and lists: the
+   publisher or the print's own name, not its script or its number of lines.
 3. Place **every** hukum in the corpus: in a class, or in `uncoloured`. `pnpm
    schemes:validate` refuses a hukum placed in neither, or placed twice except
    in a `focus-first` and a `focus-last` class, so a hukum
