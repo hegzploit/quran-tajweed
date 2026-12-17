@@ -1,6 +1,6 @@
 {
   "name": "@quran.ws/tajweed-annotations",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "description": "Precomputed tajweed annotations for the whole mushaf: spans as code-point offsets, pinned to the digest of the text edition they were computed against.",
   "license": "CC-BY-4.0",
   "publishConfig": {

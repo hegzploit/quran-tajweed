@@ -1,6 +1,6 @@
 {
   "name": "@quran.ws/tajweed-schemes",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "The colour legends of printed tajweed mushafs, as data: which ahkam each mushaf colours, in which colour, and which wins where two meet. Each audited against a copy of the print.",
   "license": "CC-BY-4.0",
   "publishConfig": {
