@@ -1,5 +1,7 @@
 # @quran.ws/tajweed-react
 
+React components that render Quran text with its tajweed (tajwid) rulings colour-marked, plus a legend of the rulings.
+
 ```bash
 npm install @quran.ws/tajweed-react @quran.ws/tajweed-rules @quran.ws/tajweed-annotations
 ```

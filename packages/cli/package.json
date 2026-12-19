@@ -1,15 +1,22 @@
 {
   "name": "@quran.ws/tajweed-cli",
-  "version": "0.2.1",
-  "description": "Command line for the tajweed rule corpus and engine.",
+  "version": "0.2.2",
+  "description": "Command line for Quran tajweed: look up tajweed rules, explain a rule, and annotate Arabic text with its tajweed spans.",
   "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
   "type": "module",
-  "bin": { "tajweed": "./dist/index.js" },
-  "files": ["dist/", "README.md"],
-  "scripts": { "build": "tsc -p tsconfig.json" },
+  "bin": {
+    "tajweed": "./dist/index.js"
+  },
+  "files": [
+    "dist/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
   "dependencies": {
     "@quran.ws/tajweed": "workspace:*",
     "@quran.ws/tajweed-rules": "workspace:*",
@@ -20,5 +27,22 @@
     "url": "git+https://github.com/quran-ws/quran-tajweed.git",
     "directory": "packages/cli"
   },
-  "keywords": ["quran", "tajweed", "cli"]
+  "keywords": [
+    "quran",
+    "qur'an",
+    "koran",
+    "tajweed",
+    "tajwid",
+    "cli",
+    "command-line",
+    "arabic",
+    "hafs",
+    "uthmani",
+    "islam",
+    "recitation",
+    "ayah"
+  ],
+  "bugs": {
+    "url": "https://github.com/quran-ws/quran-tajweed/issues"
+  }
 }

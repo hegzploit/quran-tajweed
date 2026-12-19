@@ -1,7 +1,7 @@
 {
   "name": "@quran.ws/tajweed",
-  "version": "0.4.0",
-  "description": "Compiles the tajweed rule corpus and reports where each rule applies in Quranic text, as code-point offsets.",
+  "version": "0.4.1",
+  "description": "Tajweed engine for Quran text: finds where each tajweed rule applies in Hafs ayahs and returns code-point spans (Uthmani script).",
   "license": "MIT",
   "publishConfig": {
     "access": "public"
@@ -29,9 +29,21 @@
   },
   "keywords": [
     "quran",
+    "qur'an",
+    "koran",
     "tajweed",
-    "arabic",
+    "tajwid",
+    "tajweed-rules",
+    "ayah",
+    "surah",
+    "hafs",
     "uthmani",
-    "hafs"
-  ]
+    "arabic",
+    "islam",
+    "recitation",
+    "typescript"
+  ],
+  "bugs": {
+    "url": "https://github.com/quran-ws/quran-tajweed/issues"
+  }
 }
