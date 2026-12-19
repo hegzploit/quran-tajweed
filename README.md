@@ -14,9 +14,9 @@ Use it for Tajweed colouring, explaining rules while reading, and building recit
 
 | | |
 |---|---|
-| **Package** | `@quran.ws/tajweed-annotations` · `0.2.1` |
-| **Rules** | 197 authored · 179 produce spans |
-| **Spans** | 175,901 precomputed |
+| **Package** | `@quran.ws/tajweed-annotations` · `1.0.0` |
+| **Rules** | 201 authored · 185 produce spans |
+| **Spans** | 178,616 precomputed |
 | **Licence** | CC BY 4.0 (the corpus, annotations and editions) · MIT (the engine and tools) |
 
 ```sh
@@ -24,7 +24,7 @@ npm i @quran.ws/tajweed @quran.ws/tajweed-rules @quran.ws/tajweed-annotations
 
 # The Python package is not published; take the dataset from a release,
 # whose assets are the whole corpus:
-gh release download v0.4.3 -R quran-ws/quran-tajweed
+gh release download v1.0.0 -R quran-ws/quran-tajweed
 ```
 
 ## Colouring like a printed mushaf

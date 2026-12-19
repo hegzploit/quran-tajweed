@@ -1,6 +1,6 @@
 {
   "name": "@quran.ws/tajweed",
-  "version": "0.4.1",
+  "version": "1.0.0",
   "description": "Tajweed engine for Quran text: finds where each tajweed rule applies in Hafs ayahs and returns code-point spans (Uthmani script).",
   "license": "MIT",
   "publishConfig": {

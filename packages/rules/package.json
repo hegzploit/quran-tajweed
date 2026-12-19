@@ -1,6 +1,6 @@
 {
   "name": "@quran.ws/tajweed-rules",
-  "version": "0.3.1",
+  "version": "1.0.0",
   "description": "Tajweed rules for the Quran as versioned JSON: a scholar-authored corpus of topics, categories, ahkam and rules for Hafs 'an 'Asim.",
   "license": "CC-BY-4.0",
   "publishConfig": {

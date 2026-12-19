@@ -1,6 +1,6 @@
 {
   "name": "@quran.ws/tajweed-react",
-  "version": "0.2.3",
+  "version": "1.0.0",
   "description": "React components that render Quran text with tajweed rulings colour-marked, plus a legend; accessible and never alters the text.",
   "license": "MIT",
   "publishConfig": {

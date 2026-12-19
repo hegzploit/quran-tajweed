@@ -1,6 +1,6 @@
 {
   "name": "@quran.ws/tajweed-annotations",
-  "version": "0.3.1",
+  "version": "1.0.0",
   "description": "Precomputed tajweed annotations for the whole Quran (Hafs, Uthmani): rule spans per ayah as code-point offsets, ready to render without an engine.",
   "license": "CC-BY-4.0",
   "publishConfig": {

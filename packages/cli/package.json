@@ -1,6 +1,6 @@
 {
   "name": "@quran.ws/tajweed-cli",
-  "version": "0.2.2",
+  "version": "1.0.0",
   "description": "Command line for Quran tajweed: look up tajweed rules, explain a rule, and annotate Arabic text with its tajweed spans.",
   "license": "MIT",
   "publishConfig": {

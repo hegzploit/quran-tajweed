@@ -1,6 +1,6 @@
 {
   "name": "@quran.ws/tajweed-schemes",
-  "version": "0.3.1",
+  "version": "1.0.0",
   "description": "Tajweed colour schemes of printed tajweed mushafs (Quran.com, Dar al-Maarifa and others) as JSON data, each audited against its print.",
   "license": "CC-BY-4.0",
   "publishConfig": {
