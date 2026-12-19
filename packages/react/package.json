@@ -1,7 +1,7 @@
 {
   "name": "@quran.ws/tajweed-react",
-  "version": "0.2.2",
-  "description": "React components for rendering Quranic text with its tajweed rulings marked.",
+  "version": "0.2.3",
+  "description": "React components that render Quran text with tajweed rulings colour-marked, plus a legend; accessible and never alters the text.",
   "license": "MIT",
   "publishConfig": {
     "access": "public"
@@ -10,17 +10,50 @@
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
-    ".": { "types": "./dist/index.d.ts", "default": "./dist/index.js" }
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
   },
-  "files": ["dist/", "README.md"],
-  "scripts": { "build": "tsc -p tsconfig.json" },
-  "peerDependencies": { "react": ">=18" },
-  "dependencies": { "@quran.ws/tajweed": "workspace:*" },
-  "devDependencies": { "@types/react": "^19.0.1", "react": "^19.0.0" },
+  "files": [
+    "dist/",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "dependencies": {
+    "@quran.ws/tajweed": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.1",
+    "react": "^19.0.0"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/quran-ws/quran-tajweed.git",
     "directory": "packages/react"
   },
-  "keywords": ["quran", "tajweed", "react"]
+  "keywords": [
+    "quran",
+    "qur'an",
+    "koran",
+    "tajweed",
+    "tajwid",
+    "react",
+    "react-component",
+    "arabic",
+    "ayah",
+    "hafs",
+    "uthmani",
+    "islam",
+    "recitation",
+    "mushaf"
+  ],
+  "bugs": {
+    "url": "https://github.com/quran-ws/quran-tajweed/issues"
+  }
 }

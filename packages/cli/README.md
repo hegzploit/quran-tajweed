@@ -1,5 +1,11 @@
 # @quran.ws/tajweed-cli
 
+Command line for Quran tajweed (tajwid): look up the tajweed rules for Hafs, explain a rule, and annotate Arabic Quran text with where each rule applies.
+
+```bash
+npm install -g @quran.ws/tajweed-cli
+```
+
 ```bash
 npx @quran.ws/tajweed-cli rules qalqalah
 npx @quran.ws/tajweed-cli explain madd-lazim-harfi.1

@@ -1,7 +1,7 @@
 {
   "name": "@quran.ws/tajweed-schemes",
-  "version": "0.3.0",
-  "description": "The colour legends of printed tajweed mushafs, as data: which ahkam each mushaf colours, in which colour, and which wins where two meet. Each audited against a copy of the print.",
+  "version": "0.3.1",
+  "description": "Tajweed colour schemes of printed tajweed mushafs (Quran.com, Dar al-Maarifa and others) as JSON data, each audited against its print.",
   "license": "CC-BY-4.0",
   "publishConfig": {
     "access": "public"
@@ -28,8 +28,21 @@
   },
   "keywords": [
     "quran",
+    "qur'an",
+    "koran",
     "tajweed",
+    "tajwid",
     "mushaf",
-    "colour"
-  ]
+    "colour",
+    "color",
+    "color-scheme",
+    "arabic",
+    "islam",
+    "recitation",
+    "dataset",
+    "json"
+  ],
+  "bugs": {
+    "url": "https://github.com/quran-ws/quran-tajweed/issues"
+  }
 }

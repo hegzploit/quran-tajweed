@@ -1,7 +1,7 @@
 {
   "name": "@quran.ws/tajweed-rules",
-  "version": "0.3.0",
-  "description": "A scholar-authored corpus of tajweed rules for the riwayah of Hafs 'an 'Asim, as versioned JSON.",
+  "version": "0.3.1",
+  "description": "Tajweed rules for the Quran as versioned JSON: a scholar-authored corpus of topics, categories, ahkam and rules for Hafs 'an 'Asim.",
   "license": "CC-BY-4.0",
   "publishConfig": {
     "access": "public"
@@ -25,9 +25,21 @@
   },
   "keywords": [
     "quran",
+    "qur'an",
+    "koran",
     "tajweed",
-    "arabic",
+    "tajwid",
+    "tajweed-rules",
     "hafs",
-    "uthmani"
-  ]
+    "riwayah",
+    "arabic",
+    "uthmani",
+    "islam",
+    "recitation",
+    "dataset",
+    "json"
+  ],
+  "bugs": {
+    "url": "https://github.com/quran-ws/quran-tajweed/issues"
+  }
 }

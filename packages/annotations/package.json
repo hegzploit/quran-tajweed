@@ -1,7 +1,7 @@
 {
   "name": "@quran.ws/tajweed-annotations",
-  "version": "0.3.0",
-  "description": "Precomputed tajweed annotations for the whole mushaf: spans as code-point offsets, pinned to the digest of the text edition they were computed against.",
+  "version": "0.3.1",
+  "description": "Precomputed tajweed annotations for the whole Quran (Hafs, Uthmani): rule spans per ayah as code-point offsets, ready to render without an engine.",
   "license": "CC-BY-4.0",
   "publishConfig": {
     "access": "public"
@@ -24,9 +24,21 @@
   },
   "keywords": [
     "quran",
+    "qur'an",
+    "koran",
     "tajweed",
+    "tajwid",
     "annotations",
+    "ayah",
+    "surah",
+    "hafs",
     "uthmani",
-    "hafs"
-  ]
+    "arabic",
+    "islam",
+    "recitation",
+    "dataset"
+  ],
+  "bugs": {
+    "url": "https://github.com/quran-ws/quran-tajweed/issues"
+  }
 }
