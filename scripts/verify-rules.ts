@@ -361,6 +361,13 @@ const EXPECTATIONS: readonly Expectation[] = [
     exactlyOccurrences: 51,
     why: 'وَٱرۡكَعُواْ، وَٱرۡحَمۡنَآۚ — الراء الساكنة بعد همزة الوصل مفخمة، لأن الكسر قبلها عارض أو منفصل',
   },
+  {
+    rule: 'madd-lazim-kalimi-muthaqqal.4',
+    matches: ['6:143', '6:144', '10:59', '27:59'],
+    avoids: ['1:1', '10:51', '10:91'],
+    exactlyOccurrences: 4,
+    why: 'همزة الاستفهام على لام التعريف المدغمة: الألف المبدلة من همزة الوصل يمد لها مدًّا لازمًا على وجه الإبدال',
+  },
 ]
 
 let failures = 0

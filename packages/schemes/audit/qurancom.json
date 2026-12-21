@@ -88,10 +88,10 @@
   },
   "madda-necessary": {
    "theirLetters": 143,
-   "ourLetters": 150,
+   "ourLetters": 154,
    "agree": 143,
    "recall": "100.00%",
-   "precision": "95.33%"
+   "precision": "92.86%"
   },
   "madda-normal": {
    "theirLetters": 8834,

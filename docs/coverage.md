@@ -56,6 +56,11 @@ output:
   wāw; after a kasrah or a yāʾ sākinah it is light and is not marked (103
   places). A rāʾ with kasratān is light. The ruling sits on the letter; the
   tanwīn keeps the colour of its own nūn ruling.
+- **مد الفرق is المد اللازم الكلمي المثقل** (`madd-lazim-kalimi-muthaqqal.4`): where
+  the hamzah of a question falls on the lām of the article and the lām is
+  merged into the next letter, at 6:143, 6:144, 10:59 and 27:59. The corpus marks
+  the reading that changes the hamzat al-waṣl into an alef, the one put first;
+  the other, تسهيل, has no madd. `madd-badal.1` also fires on the same alef.
 - **همزة الوصل at the start of an āyah is not marked.** A reader who begins
   there pronounces it. One who joins the āyah to the one before drops it, which
   the text cannot know.

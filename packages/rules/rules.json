@@ -3798,6 +3798,23 @@
       ]
     },
     {
+      "id": "madd-lazim-kalimi-muthaqqal.4",
+      "hukum": "madd-lazim-kalimi-muthaqqal",
+      "case": "ءَ + آ + [لذَّكَرَيۡنِ للَّهُ] + نهاية الكلمة",
+      "focus": [1, 1],
+      "scope": "within-word",
+      "matchAgainst": "original",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "مد الفرق: همزة الاستفهام وبعدها ألف مبدلة من همزة الوصل، وبعدها لام مدغمة"
+      },
+      "notes": {
+        "ar": "يقع في كلمتين في أربعة مواضع: 6:143 و6:144 و10:59 و27:59. والمد اللازم على وجه إبدال همزة الوصل ألفا، وهو المقدم في الأداء. والوجه الثاني تسهيلها بين بين، ولا مد فيه. وجُعلت القاعدة على اللفظ نفسه كما في madd-lazim-kalimi-mukhaffaf.1. المصدر: هداية القاري للمرصفي 1/341، وغاية المريد لعطية قابل نصر 1/286."
+      }
+    },
+    {
       "id": "madd-lazim-kalimi-mukhaffaf.1",
       "hukum": "madd-lazim-kalimi-mukhaffaf",
       "case": "[ءَآلۡـَٰٔنَ]",
