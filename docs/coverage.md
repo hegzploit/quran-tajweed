@@ -48,7 +48,9 @@ output:
   and at the start of an āyah, light after a kasrah or tanwīn. The vowel is the
   one pronounced, behind a madd letter or a silent alef if need be: قَالُواْ ٱللَّهُ
   is heavy, فِي ٱللَّهِ light, يَأۡتِيَ ٱللَّهُ heavy. All 2,702 places were checked
-  against that vowel read off the text independently of the rules.
+  against that vowel read off the text independently of the rules. Two more,
+  after the hamzah of a question at 10:59 and 27:59, are heavy too
+  (`lam-jalalah-tafkheem.3`): 2,704 in all.
 - **A heavy letter keeps its tafkhīm under a tanwīn** (`raa-tafkheem.6`–`.8`,
   `tafkheem-rank-*-tahhan.4`). A rāʾ with fatḥatān is heavy everywhere, and one
   with ḍammatān inside the āyah. At the end of an āyah, where the reader stops on

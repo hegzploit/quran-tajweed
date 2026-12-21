@@ -1,7 +1,7 @@
 # @quran.ws/tajweed-annotations
 
-Precomputed tajweed annotations for the whole muṣḥaf: **179,921 spans** from
-**202 rules**, across **6,235 of the 6,236 āyāt** of the riwāyah of
+Precomputed tajweed annotations for the whole muṣḥaf: **179,923 spans** from
+**203 rules**, across **6,235 of the 6,236 āyāt** of the riwāyah of
 **Ḥafṣ ʿan ʿĀṣim**.
 
 This package is data only. It has no dependencies and no code. It exists so an
@@ -19,7 +19,7 @@ import annotations from '@quran.ws/tajweed-annotations'
 annotations.corpusVersion   // '0.6.0'
 annotations.riwayah         // 'hafs-an-asim'
 annotations.edition.sha256  // 'b5d29736…' — the text these offsets are measured against
-annotations.ruleIds.length  // 202
+annotations.ruleIds.length  // 203
 ```
 
 ## The shape
@@ -29,7 +29,7 @@ by two more numbers when the ruling is about only part of the match:
 
 ```js
 annotations.spans['1:1']
-// [[4, 14, 27, 8, 10], [4, 8, 198, 7, 8], [8, 10, 63], [12, 16, 198, 15, 16], [15, 20, 193, 16, 17], [17, 18, 29], [22, 25, 142, 24, 25], [25, 29, 198, 28, 29], [28, 33, 193, 29, 30], [30, 31, 29], [33, 38, 181, 35, 36], [33, 36, 144, 35, 36]]
+// [[4, 14, 28, 8, 10], [4, 8, 199, 7, 8], [8, 10, 64], [12, 16, 199, 15, 16], [15, 20, 194, 16, 17], [17, 18, 30], [22, 25, 143, 24, 25], [25, 29, 199, 28, 29], [28, 33, 194, 29, 30], [30, 31, 30], [33, 38, 182, 35, 36], [33, 36, 145, 35, 36]]
 //   ↑  ↑  ↑    ↑  ↑
 //   │  │  │    └──┴─ focusStart, focusEnd — present only when the focus is narrower
 //   │  │  └───────── index into annotations.ruleIds
@@ -48,11 +48,11 @@ annotations.ruleIds[rule]                            // 'lam-jalalah-tarqeeq.1'
 
 `start` and `end` cover the whole match, condition included. The fourth and
 fifth numbers, when present, are `focusStart` and `focusEnd`: the letter or
-letters the ruling is about. Colour those. In `[4, 14, 27, 8, 10]` the match is
+letters the ruling is about. Colour those. In `[4, 14, 28, 8, 10]` the match is
 `مِ ٱللَّهِ`, from the kasrah that makes the lām of lafẓ al-jalālah light, and the
-ruling is on its two lāms; in `[4, 8, 198, 7, 8]` the match is
+ruling is on its two lāms; in `[4, 8, 199, 7, 8]` the match is
 `مِ ٱ`, the hamzat al-waṣl and the letter before it that shows the reading
-continues, and the ruling is on `ٱ` alone; in `[22, 25, 142, 24, 25]` the match
+continues, and the ruling is on `ٱ` alone; in `[22, 25, 143, 24, 25]` the match
 is `مَٰ` and the ruling is on `ٰ` alone; in قلقلة صغرى the match is the
 qalqalah letter and the letter after it, and the focus is the qalqalah letter.
 A three-number span's focus is the whole span. Idgham and izhar, rulings

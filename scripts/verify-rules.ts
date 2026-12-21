@@ -449,6 +449,13 @@ const EXPECTATIONS: readonly Expectation[] = [
     exactlyOccurrences: 40,
     why: 'القاف المتحركة في آخر الآية تسكن للوقف فتُقلقل؛ وليس منها قاف فاتحة الشورى، فهي اسم حرف آخره فاء',
   },
+  {
+    rule: 'lam-jalalah-tafkheem.3',
+    matches: ['10:59', '27:59'],
+    avoids: ['1:1', '6:143'],
+    exactlyOccurrences: 2,
+    why: 'لام لفظ الجلالة بعد الألف المبدلة من همزة الوصل بعد همزة الاستفهام مفخمة، لأن قبلها فتحًا',
+  },
 ]
 
 let failures = 0

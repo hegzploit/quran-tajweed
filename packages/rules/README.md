@@ -1,6 +1,6 @@
 # @quran.ws/tajweed-rules
 
-The tajweed rule corpus: **8 topics → 32 categories → 64 ahkam → 217 rules**, for the riwayah of **Hafs ʿan ʿĀsim**.
+The tajweed rule corpus: **8 topics → 32 categories → 64 ahkam → 218 rules**, for the riwayah of **Hafs ʿan ʿĀsim**.
 
 This package is data only. It has no dependencies and no code. The engine that
 runs it lives in [`@quran.ws/tajweed`](../core).
@@ -13,7 +13,7 @@ npm install @quran.ws/tajweed-rules
 import corpus from '@quran.ws/tajweed-rules'
 
 corpus.riwayah // 'hafs-an-asim'
-corpus.rules.filter((rule) => rule.status === 'stable').length // 193
+corpus.rules.filter((rule) => rule.status === 'stable').length // 194
 ```
 
 ## Shape
@@ -57,7 +57,7 @@ Quranic annotation marks are always allowed between groups, in every scope.
 
 ## Status, and why disabled rules ship anyway
 
-193 rules are `stable`. 15 are `disabled` — published, but not matched by
+194 rules are `stable`. 15 are `disabled` — published, but not matched by
 default.
 
 They are kept rather than deleted because a silently missing rule looks exactly

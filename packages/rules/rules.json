@@ -1153,6 +1153,22 @@
       }
     },
     {
+      "id": "lam-jalalah-tafkheem.3",
+      "hukum": "lam-jalalah-tafkheem",
+      "case": "ءَ + ا + ل + ل + [هِ هُ هَ] + نهاية الكلمة",
+      "focus": [2, 3],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "لام لفظ الجلالة بعد همزة الاستفهام والألف المبدلة من همزة الوصل"
+      },
+      "notes": {
+        "ar": "تقع في 10:59 و27:59. قبل اللام ألف بعد فتح، فاللام مفخمة، على وجه الإبدال وعلى وجه التسهيل. المصدر: غاية المريد لعطية قابل نصر 1/159، وهداية القاري للمرصفي 1/113."
+      }
+    },
+    {
       "id": "lam-jalalah-tarqeeq.1",
       "hukum": "lam-jalalah-tarqeeq",
       "case": "[ـِ ـِّ ـِي ـِّي ـِى ـٍ ـٌ ـً ـًا ـًى ـٍّ ـٌّ] + ٱ + ل + ل + [هِ هُ هَ هُم] + نهاية الكلمة",
