@@ -49,6 +49,13 @@ output:
   one pronounced, behind a madd letter or a silent alef if need be: قَالُواْ ٱللَّهُ
   is heavy, فِي ٱللَّهِ light, يَأۡتِيَ ٱللَّهُ heavy. All 2,702 places were checked
   against that vowel read off the text independently of the rules.
+- **A heavy letter keeps its tafkhīm under a tanwīn** (`raa-tafkheem.6`–`.8`,
+  `tafkheem-rank-*-tahhan.4`). A rāʾ with fatḥatān is heavy everywhere, and one
+  with ḍammatān inside the āyah. At the end of an āyah, where the reader stops on
+  a sukūn, a rāʾ with ḍammatān is heavy only after a fatḥah, ḍammah, alef or
+  wāw; after a kasrah or a yāʾ sākinah it is light and is not marked (103
+  places). A rāʾ with kasratān is light. The ruling sits on the letter; the
+  tanwīn keeps the colour of its own nūn ruling.
 - **همزة الوصل at the start of an āyah is not marked.** A reader who begins
   there pronounces it. One who joins the āyah to the one before drops it, which
   the text cannot know.

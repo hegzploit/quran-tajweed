@@ -9,7 +9,7 @@
     "en": "16 Line Tajweed Quran"
   },
   "riwayah": "hafs-an-asim",
-  "corpusVersion": "0.5.0",
+  "corpusVersion": "0.6.0",
   "source": "sources/tajweed-quran-16-line.md",
   "printed": [
     "ar",

@@ -82,8 +82,8 @@ where a colour was in doubt.
 
 | Print | Scheme | Where | Why |
 | --- | --- | --- | --- |
-| an istiʿlāʾ letter with dammatan or kasratan green (مَرَضٞ 2:10, بَعۡضٖ 17:55) | the ruling after it (pink, red), or black | about 290 letters | the corpus has no tafkhīm rule for an istiʿlāʾ letter with dammatan or kasratan, closed or open; fathatan is covered |
-| a rāʾ with tanwīn green (مَسۡطُورٗا 17:58, كَبِيرٗا 17:60) | black | the print is not consistent: زَبُورٗا 17:55 and مَحۡذُورٗا 17:57 are black | the corpus has no rāʾ rule for a rāʾ with tanwīn (1,266 letters) |
+| a rāʾ or istiʿlāʾ letter with tanwīn before a ghunnah, idghām or ikhfāʾ: the scheme gives the letter the tafkhīm colour and the tanwīn the colour of the ruling after it | — | 1,271 words | this print colours the heavy letter green as the scheme now does; where it leaves such a letter black, it is not consistent (row below) |
+| a rāʾ with tanwīn black (زَبُورٗا 17:55, مَحۡذُورٗا 17:57) | green | the print is not consistent: مَسۡطُورٗا 17:58 and كَبِيرٗا 17:60 are green | `raa-tafkheem.6`–`.8` rule a rāʾ with fatḥatān, and one with ḍammatān inside the āyah or after a fatḥah, ḍammah, alef or wāw at its end, heavy |
 | the rāʾ in ٱلۡقُرۡءَانِ green | the qāf only | 17:60 | `raa-tafkheem.2` does not reach a sākin rāʾ after a tafkhīm letter |
 | lafẓ al-jalālah at the start of an āyah black (ٱللَّهُ خَٰلِقُ 39:62) | its lāms green | the print is not consistent: it colours the same place at 2:15, 2:255 and 2:257 | the heavy lām is green on both lāms everywhere else read: 20 places on pages 4, 39, 80 and 420, and black after a kasrah at 8 |
 | the green of a rāʾ run on over the alef after it (كَٱلۡفَرَاشِ 101:4) | the rāʾ only | — | the corpus rāʾ rule ends at the rāʾ |

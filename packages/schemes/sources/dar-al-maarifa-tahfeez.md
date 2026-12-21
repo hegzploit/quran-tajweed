@@ -49,7 +49,6 @@ Those of `dar-al-maarifa`, and:
 
 | Print | Scheme | Why |
 | --- | --- | --- |
-| a heavy letter with tanwīn blue-grey (رِّزۡقٗا، فَرِيقٗا، بِبَعۡضٖ، مُصَدِّقٞ) | not coloured | the tafkhīm rules list fatḥah, ḍammah, kasrah and sukūn, not tanwīn |
 | stop rulings at a waqf sign inside the āyah | not coloured | the corpus stops only at the end of an āyah |
 | the small mīm of an iqlāb tanwīn at the end of an āyah green | not coloured | no span at the end of an āyah |
 

@@ -311,6 +311,49 @@ const EXPECTATIONS: readonly Expectation[] = [
     exactlyOccurrences: 1217,
     why: 'تنوين فتح على حرف مشدد يليه حرف من حروف «يومن» — الشدة لا تمنع الحكم',
   },
+  {
+    rule: 'raa-tafkheem.6',
+    matches: ['2:17', '2:26', '2:61', '2:109'],
+    avoids: ['1:1', '112:1'],
+    exactlyOccurrences: 608,
+    why: 'نَارٗا، كَثِيرٗا — الراء المنونة بالفتح مفخمة وصلا ووقفا',
+  },
+  {
+    rule: 'raa-tafkheem.7',
+    matches: ['2:36', '2:54', '2:61', '2:68'],
+    // 74:9 ends in a rāʾ with ḍammatān after a yāʾ: light when stopped on, so not this rule.
+    avoids: ['1:1', '74:9'],
+    exactlyOccurrences: 341,
+    why: 'مُسۡتَقَرّٞ وَمَتَٰعٌ، خَيۡرٞ لَّكُمۡ — الراء المنونة بالضم وبعدها كلام في الآية',
+  },
+  {
+    rule: 'raa-tafkheem.8',
+    matches: ['11:9', '11:10', '14:34', '22:60'],
+    avoids: ['35:7', '74:9'],
+    exactlyOccurrences: 16,
+    why: 'كَفُورٞ، فَخُورٌ — الراء المنونة بالضم آخر الآية بعد واو أو ألف أو فتح أو ضم، مفخمة وقفا',
+  },
+  {
+    rule: 'tafkheem-rank-1-tahhan.4',
+    matches: ['2:10', '2:22', '2:25'],
+    avoids: ['1:1', '112:1'],
+    exactlyOccurrences: 200,
+    why: 'مَرَضٗاۖ، رِزۡقٗا — حرف الاستعلاء المنون بالفتح في مرتبة المفتوح',
+  },
+  {
+    rule: 'tafkheem-rank-2-tahhan.4',
+    matches: ['2:10', '2:19', '2:68'],
+    avoids: ['1:1', '112:1'],
+    exactlyOccurrences: 118,
+    why: 'مَّرَضٞ، وَبَرۡقٞ — حرف الاستعلاء المنون بالضم في مرتبة المضموم',
+  },
+  {
+    rule: 'tafkheem-rank-3-relative-tahhan.4',
+    matches: ['2:36', '2:76', '2:85'],
+    avoids: ['1:1', '112:1'],
+    exactlyOccurrences: 188,
+    why: 'لِبَعۡضٍ، بَعۡضٖ — حرف الاستعلاء المنون بالكسر في مرتبة المكسور',
+  },
 ]
 
 let failures = 0

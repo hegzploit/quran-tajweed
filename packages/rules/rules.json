@@ -1,6 +1,6 @@
 {
   "$schema": "./schema/rules.schema.json",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "riwayah": "hafs-an-asim",
   "provenance": {
     "source": "tajweed.quranpedia.net",
@@ -908,6 +908,22 @@
       }
     },
     {
+      "id": "tafkheem-rank-1-tahhan.4",
+      "hukum": "tafkheem-rank-1-tahhan",
+      "case": "[خ ص ض غ ط ق ظ خّ صّ ضّ غّ طّ قّ ظّ] + [ً ًّ]",
+      "focus": [0, 0],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "إذا جاء حرف الاستعلاء (خ ص ض غ ط ق ظ) منونا بالفتح"
+      },
+      "notes": {
+        "ar": "المنون بالفتح مفتوح، فمرتبته مرتبة المفتوح. المصدر: هداية القاري للمرصفي 1/105–106 (مراتب التفخيم)."
+      }
+    },
+    {
       "id": "tafkheem-rank-2-tahhan.1",
       "hukum": "tafkheem-rank-2-tahhan",
       "case": "[ خُ صُ ضُ غُ طُ قُ ظُ]",
@@ -941,6 +957,22 @@
       }
     },
     {
+      "id": "tafkheem-rank-2-tahhan.4",
+      "hukum": "tafkheem-rank-2-tahhan",
+      "case": "[خ ص ض غ ط ق ظ خّ صّ ضّ غّ طّ قّ ظّ] + [ٌ ٌّ]",
+      "focus": [0, 0],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "إذا جاء حرف الاستعلاء (خ ص ض غ ط ق ظ) منونا بالضم"
+      },
+      "notes": {
+        "ar": "المنون بالضم مضموم، فمرتبته مرتبة المضموم. المصدر: هداية القاري للمرصفي 1/105–106 (مراتب التفخيم)."
+      }
+    },
+    {
       "id": "tafkheem-rank-3-relative-tahhan.1",
       "hukum": "tafkheem-rank-3-relative-tahhan",
       "case": "[ خِ صِ ضِ غِ طِ قِ ظِ]",
@@ -971,6 +1003,22 @@
       "statusReason": "The rule permits an optional hamzat wasl between two groups ([همزة وصل أو بدون]). The notation has no optional-group syntax.",
       "label": {
         "ar": "إذا جاء حرف الاستعلاء (خ ص ض غ ط ق ظ) ساكنا بعد كسر"
+      }
+    },
+    {
+      "id": "tafkheem-rank-3-relative-tahhan.4",
+      "hukum": "tafkheem-rank-3-relative-tahhan",
+      "case": "[خ ص ض غ ط ق ظ خّ صّ ضّ غّ طّ قّ ظّ] + [ٍ ٍّ]",
+      "focus": [0, 0],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "إذا جاء حرف الاستعلاء (خ ص ض غ ط ق ظ) منونا بالكسر"
+      },
+      "notes": {
+        "ar": "المنون بالكسر مكسور، فمرتبته مرتبة المكسور. وحروف الاستعلاء لا تُرقق، والكسر يُنزلها إلى أدنى مراتب التفخيم. المصدر: هداية القاري للمرصفي 1/105–106 (مراتب التفخيم)."
       }
     },
     {
@@ -1188,6 +1236,54 @@
       },
       "notes": {
         "ar": "باستثناء كلمة فرق - الشعراء 63"
+      }
+    },
+    {
+      "id": "raa-tafkheem.6",
+      "hukum": "raa-tafkheem",
+      "case": "[ر رّ] + [ً ًّ]",
+      "focus": [0, 0],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "إذا كانت الراء منونة بالفتح"
+      },
+      "notes": {
+        "ar": "المنون بالفتح مفتوح، فراؤه مفخمة وصلا، وتُفخم وقفا كذلك لأن الوقف عليه بالألف. والحكم على الراء وحدها، وللتنوين حكمه. المصدر: هداية القاري للمرصفي 1/121–122."
+      }
+    },
+    {
+      "id": "raa-tafkheem.7",
+      "hukum": "raa-tafkheem",
+      "case": "[ر رّ] + [ٌ ٌّ] + [ء أ إ ؤ ئ ا ٱ ب ت ث ج ح خ د ذ ر ز س ش ص ض ط ظ ع غ ف ق ك ل م ن ه و ي]",
+      "focus": [0, 0],
+      "scope": "either",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "إذا كانت الراء منونة بالضم في أثناء الآية"
+      },
+      "notes": {
+        "ar": "المنون بالضم مضموم، فراؤه مفخمة في الوصل. وقُيدت القاعدة بأن يكون بعد الراء حرف في الآية، لأن الوقف عليها يسكّنها فيتبع حكمها ما قبلها. المصدر: هداية القاري للمرصفي 1/121–122."
+      }
+    },
+    {
+      "id": "raa-tafkheem.8",
+      "hukum": "raa-tafkheem",
+      "case": "[ــَ ــُ ا و] + [ر رّ] + [ٌ ٌّ] + نهاية الآية",
+      "focus": [1, 1],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "إذا كانت الراء منونة بالضم في آخر الآية وقبلها فتح أو ضم أو ألف أو واو"
+      },
+      "notes": {
+        "ar": "إذا وُقف على الراء سكنت وفُخمت بعد الفتح والضم والألف والواو، فهي مفخمة وصلا ووقفا. وأما بعد الكسر والياء الساكنة فتُرقق وقفا، ولم تشملها القاعدة. المصدر: هداية القاري للمرصفي 1/129 (شروط تفخيم الراء المتطرفة الساكنة في الوقف)."
       }
     },
     {

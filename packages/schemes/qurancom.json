@@ -10,7 +10,7 @@
     "en": "Quran.com"
   },
   "riwayah": "hafs-an-asim",
-  "corpusVersion": "0.5.0",
+  "corpusVersion": "0.6.0",
   "source": "sources/qurancom.md",
   "printed": [],
   "classes": [

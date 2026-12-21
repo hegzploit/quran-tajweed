@@ -1,5 +1,5 @@
 {
-  "corpusVersion": "0.5.0",
+  "corpusVersion": "0.6.0",
   "note": "Two editions of one riwayah, and the distance between them. Regenerate with `pnpm edition:diff` and read the diff. A change in these numbers is a change in where every annotation lands.",
   "editions": {
     "reference": {
@@ -91,10 +91,10 @@
     ]
   },
   "rules": {
-    "compiled": 185,
+    "compiled": 191,
     "spans": {
-      "reference": 178616,
-      "other": 178618
+      "reference": 180087,
+      "other": 180089
     },
     "matchingDifferently": [
       {

@@ -1,5 +1,5 @@
 {
- "corpusVersion": "0.5.0",
+ "corpusVersion": "0.6.0",
  "edition": {
   "id": "uthmani-hafs",
   "sha256": "b5d29736bb3ef49d9d331c4e60a59d83fe899b921e9e8dc35911bd4a18ce55f3",
@@ -6310,6 +6310,11 @@
    "occurrences": 0,
    "digest": "e3b0c44298fc1c14"
   },
+  "tafkheem-rank-1-tahhan.4": {
+   "ayahs": 190,
+   "occurrences": 200,
+   "digest": "35479ced08c6e480"
+  },
   "tafkheem-rank-2-tahhan.1": {
    "ayahs": 2016,
    "occurrences": 2793,
@@ -6325,6 +6330,11 @@
    "occurrences": 0,
    "digest": "e3b0c44298fc1c14"
   },
+  "tafkheem-rank-2-tahhan.4": {
+   "ayahs": 114,
+   "occurrences": 118,
+   "digest": "17ce17fb8db01449"
+  },
   "tafkheem-rank-3-relative-tahhan.1": {
    "ayahs": 2149,
    "occurrences": 2900,
@@ -6339,6 +6349,11 @@
    "ayahs": 139,
    "occurrences": 151,
    "digest": "e729c6ed4121516c"
+  },
+  "tafkheem-rank-3-relative-tahhan.4": {
+   "ayahs": 184,
+   "occurrences": 188,
+   "digest": "3f49b6cf2c7571ca"
   },
   "always-tarqeeq.1": {
    "ayahs": 6236,
@@ -6429,6 +6444,21 @@
    "ayahs": 6,
    "occurrences": 6,
    "digest": "7c8e0367143ad896"
+  },
+  "raa-tafkheem.6": {
+   "ayahs": 542,
+   "occurrences": 608,
+   "digest": "7f09a34f2faa3d66"
+  },
+  "raa-tafkheem.7": {
+   "ayahs": 317,
+   "occurrences": 341,
+   "digest": "26552be3591a5eaa"
+  },
+  "raa-tafkheem.8": {
+   "ayahs": 16,
+   "occurrences": 16,
+   "digest": "8afe5b69a9633544"
   },
   "raa-tarqeeq.1": {
    "ayahs": 1735,

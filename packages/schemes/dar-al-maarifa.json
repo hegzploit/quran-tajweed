@@ -9,7 +9,7 @@
     "en": "Dar al-Maʿrifa"
   },
   "riwayah": "hafs-an-asim",
-  "corpusVersion": "0.5.0",
+  "corpusVersion": "0.6.0",
   "source": "sources/dar-al-maarifa.md",
   "printed": [
     "ar"
@@ -191,7 +191,7 @@
         "en": "Idghām, and letters not pronounced"
       },
       "color": "#a5a3a4",
-      "priority": 17,
+      "priority": 16,
       "hukums": [
         "idgham-bi-ghunnah-tanween",
         "idgham-bila-ghunnah-tanween"
@@ -300,7 +300,7 @@
         "en": "Heavy rāʾ"
       },
       "color": "#264f86",
-      "priority": 14,
+      "priority": 18,
       "hukums": [
         "raa-tafkheem"
       ],
@@ -313,7 +313,7 @@
         "en": "Qalqalah"
       },
       "color": "#12a8f0",
-      "priority": 15,
+      "priority": 14,
       "hukums": [
         "qalqalah-sughra",
         "qalqalah-mutatarrifa",
@@ -328,7 +328,7 @@
         "en": "Ikhfāʾ and ghunnah (2 counts)"
       },
       "color": "#5e996e",
-      "priority": 16,
+      "priority": 15,
       "hukums": [
         "ikhfa-haqiqi-tanween"
       ],
@@ -342,7 +342,7 @@
         "en": "Ikhfāʾ and ghunnah (2 counts)"
       },
       "color": "#5e996e",
-      "priority": 18,
+      "priority": 17,
       "hukums": [
         "iqlab-tanween"
       ],

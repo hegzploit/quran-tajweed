@@ -9,7 +9,7 @@
     "en": "Dar al-Maʿrifa: Tajweed and Memorisation"
   },
   "riwayah": "hafs-an-asim",
-  "corpusVersion": "0.5.0",
+  "corpusVersion": "0.6.0",
   "source": "sources/dar-al-maarifa-tahfeez.md",
   "printed": [
     "ar"
@@ -191,7 +191,7 @@
         "en": "Idghām, and letters not pronounced"
       },
       "color": "#a5a3a4",
-      "priority": 17,
+      "priority": 16,
       "hukums": [
         "idgham-bi-ghunnah-tanween",
         "idgham-bila-ghunnah-tanween"
@@ -226,7 +226,7 @@
         "en": "Idghām, and letters not pronounced"
       },
       "color": "#a5a3a4",
-      "priority": 18,
+      "priority": 19,
       "hukums": [
         "mutaqaribain-idgham-kamil"
       ],
@@ -300,7 +300,7 @@
         "en": "Tafkhīm"
       },
       "color": "#264f86",
-      "priority": 14,
+      "priority": 18,
       "hukums": [
         "raa-tafkheem"
       ],
@@ -313,7 +313,7 @@
         "en": "Tafkhīm"
       },
       "color": "#264f86",
-      "priority": 19,
+      "priority": 20,
       "hukums": [
         "tafkheem-rank-1-tahhan",
         "tafkheem-rank-2-tahhan",
@@ -331,7 +331,7 @@
         "en": "Qalqalah"
       },
       "color": "#12a8f0",
-      "priority": 15,
+      "priority": 14,
       "hukums": [
         "qalqalah-sughra",
         "qalqalah-mutatarrifa",
@@ -346,7 +346,7 @@
         "en": "Ikhfāʾ and ghunnah (2 counts)"
       },
       "color": "#5e996e",
-      "priority": 16,
+      "priority": 15,
       "hukums": [
         "ikhfa-haqiqi-tanween"
       ],
@@ -360,7 +360,7 @@
         "en": "Ikhfāʾ and ghunnah (2 counts)"
       },
       "color": "#5e996e",
-      "priority": 20,
+      "priority": 17,
       "hukums": [
         "iqlab-tanween"
       ],

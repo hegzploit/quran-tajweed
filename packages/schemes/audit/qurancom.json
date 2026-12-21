@@ -2,7 +2,7 @@
  "source": "api.quran.com/api/v4/quran/verses/uthmani_tajweed, all 6,236 āyāt",
  "method": "scripts/audit-scheme-qurancom.ts: letters aligned by longest common subsequence, compared letter by letter",
  "scheme": "qurancom",
- "corpusVersion": "0.5.0",
+ "corpusVersion": "0.6.0",
  "alignment": {
   "alignedLetters": 325048,
   "unalignedLetters": 2552
