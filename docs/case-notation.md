@@ -22,6 +22,7 @@ the text, as described below.
 | `ــــ` | a wildcard — any single character (written as a run of tatweel) |
 | `نهاية الكلمة` | the end of a word — a position, not a character |
 | `بداية الكلمة` | the start of a word |
+| `متحرك` | the letter before carries a vowel or a tanwīn — a position, not a character |
 | `الألف الخنجرية` | ٰ U+0670 |
 | `واو صغيرة` / `ياء صغيرة` | ۥ U+06E5 / ۦ U+06E6 |
 | `علامة المد` | ٓ U+0653 |

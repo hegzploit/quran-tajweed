@@ -95,17 +95,17 @@
   },
   "madda-normal": {
    "theirLetters": 8834,
-   "ourLetters": 8640,
+   "ourLetters": 8641,
    "agree": 8413,
    "recall": "95.23%",
-   "precision": "97.37%"
+   "precision": "97.36%"
   },
   "madda-obligatory": {
    "theirLetters": 5165,
-   "ourLetters": 5159,
-   "agree": 5158,
-   "recall": "99.86%",
-   "precision": "99.98%"
+   "ourLetters": 5169,
+   "agree": 5159,
+   "recall": "99.88%",
+   "precision": "99.81%"
   },
   "madda-permissible": {
    "theirLetters": 4543,
@@ -123,9 +123,9 @@
   },
   "slnt": {
    "theirLetters": 4159,
-   "ourLetters": 4172,
-   "agree": 4159,
-   "recall": "100.00%",
+   "ourLetters": 4170,
+   "agree": 4157,
+   "recall": "99.95%",
    "precision": "99.69%"
   }
  }

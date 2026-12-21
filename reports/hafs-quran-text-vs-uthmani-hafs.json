@@ -91,18 +91,11 @@
     ]
   },
   "rules": {
-    "compiled": 195,
+    "compiled": 201,
     "spans": {
-      "reference": 180146,
-      "other": 180148
+      "reference": 179922,
+      "other": 179923
     },
-    "matchingDifferently": [
-      {
-        "id": "madd-muttasil.3",
-        "reference": 25,
-        "other": 26,
-        "delta": 1
-      }
-    ]
+    "matchingDifferently": []
   }
 }

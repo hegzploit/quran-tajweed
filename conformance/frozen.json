@@ -7121,9 +7121,9 @@
    "digest": "d96f72929ba761fd"
   },
   "madd-muttasil.1": {
-   "ayahs": 1564,
-   "occurrences": 2094,
-   "digest": "c681d7011fa1c339"
+   "ayahs": 1390,
+   "occurrences": 1785,
+   "digest": "d9fb4ae697d8043a"
   },
   "madd-muttasil.2": {
    "ayahs": 54,
@@ -7235,10 +7235,40 @@
    "occurrences": 240,
    "digest": "c8084a1bf0f54aff"
   },
+  "madd-munfasil.6": {
+   "ayahs": 2,
+   "occurrences": 2,
+   "digest": "0e3be0e919890b9d"
+  },
+  "madd-munfasil.7": {
+   "ayahs": 1,
+   "occurrences": 1,
+   "digest": "d95a7d5bb332e612"
+  },
+  "madd-munfasil.8": {
+   "ayahs": 2,
+   "occurrences": 2,
+   "digest": "a18ee253ca2ba056"
+  },
   "madd-muttasil.4": {
    "ayahs": 2,
    "occurrences": 2,
    "digest": "0a5e203c83ac1fc9"
+  },
+  "madd-muttasil.5": {
+   "ayahs": 69,
+   "occurrences": 73,
+   "digest": "23ce52b94156e1a1"
+  },
+  "madd-muttasil.6": {
+   "ayahs": 1,
+   "occurrences": 1,
+   "digest": "126c40b6073af00a"
+  },
+  "madd-muttasil.7": {
+   "ayahs": 6,
+   "occurrences": 6,
+   "digest": "e335bdddbe643701"
   },
   "madd-silah-kubra.1": {
    "ayahs": 308,

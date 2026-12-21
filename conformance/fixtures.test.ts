@@ -73,7 +73,7 @@ const pinned = new Set(pinnedRules)
  * check in the first place. Deriving it would rebuild the defect inside its own
  * fix.
  */
-const EXPECTED_FIXTURE_COUNT = 44
+const EXPECTED_FIXTURE_COUNT = 52
 
 /**
  * Rules that SHOULD have a fixture and do not. Pinned by name, not waved through.
@@ -101,7 +101,6 @@ const KNOWN_UNPINNED_ORIGINAL = [
 
 const KNOWN_UNPINNED_NEEDS_REVIEW = [
   'madd-muttasil.2',
-  'madd-muttasil.3',
 ]
 
 describe('the fixtures in scripts/verify-rules.ts', () => {

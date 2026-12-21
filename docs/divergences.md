@@ -391,3 +391,36 @@ of the start, and in joining it is on the end of the word before. Both make the
 rāʾ heavy (Ghāyat al-Murīd 1/167, al-Mīzān 1/104). The Dār al-Maʿrifa prints
 colour every one of these rāʾs.
 
+## «يا» and «ها» joined in the rasm are munfasil, and a hamzah's seat is not a madd
+
+`madd-muttasil.1` listed يَ and هَ in its first group, so it ruled muttasil the
+madd of the vocative yā and the hā of tanbīh where the rasm joins them to the
+next word: 234 spans, each also claimed munfasil by `madd-munfasil.5`. The rule
+was `disputed` for this. Al-Marṣafī counts these as الانفصال الحكمي — a madd
+letter dropped in the rasm and kept in the reading — and names both particles
+(Hidāyat al-Qārī 1/283). The two letters now leave `.1`. Inside a word, after a
+letter with a kasrah or a sukūn, or after فَ, they are the word's own letters
+and go to `madd-muttasil.5` (73); the verbal noun of 69:19, whose alef is
+written in full, goes to `madd-muttasil.6` (1).
+
+A new anchor, `متحرك`, requires the hamzah to carry a vowel or a tanwīn. At 2:72
+the alef before a sākin hamzah is the seat the rasm gives it (al-Nashr 1/447),
+and no madd is read. `madd-muttasil.3` no longer takes a yāʾ with kasrah as the
+letter before the madd: at 35:43 in the hafs-quran-text edition that yāʾ is
+followed by the yāʾ that seats a hamzah.
+
+Four rules add places no rule reached: `madd-muttasil.7`, the hamzah written
+under a yāʾ after an alef (6 places); `madd-munfasil.6`, the alef written as a
+wāw with a silent alef after it (2:278, 3:130); `madd-munfasil.7` and `.8`, a
+small yāʾ or wāw at the end of a word before a hamzah (2:26; 4:135, 18:16).
+
+| | uthmani-hafs | hafs-quran-text |
+|---|---|---|
+| `madd-muttasil.1` | 2,094 → 1,785 | 2,094 → 1,785 |
+| `madd-muttasil.3` | 28 → 28 | 29 → 28 |
+| `madd-muttasil.5`, `.6`, `.7` | 73, 1, 6 | 73, 1, 6 |
+| `madd-munfasil.6`, `.7`, `.8` | 2, 1, 2 | 2, 1, 2 |
+
+No other span moves. Every place a muttasil rule left is a `madd-munfasil.5`
+place, 2:72, or 35:43.
+

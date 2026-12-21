@@ -89,6 +89,11 @@ const ANCHORS: Readonly<Record<string, string>> = {
   // the engine is used — this is رأس الآية, where stopping is the norm and a
   // ruling that depends on stopping is therefore realised.
   'نهاية الآية': `(?=[\\s${ALLOWED_MARKS.map(escapeCodePoint).join('')}]*$)`,
+  // The letter before carries a vowel or a tanwīn. A madd letter meets a hamzah
+  // only if the hamzah is voiced: where a sākin hamzah follows an alef, the alef
+  // is the seat the rasm gives the hamzah, not a madd (2:72; al-Nashr 1/447).
+  // Written as a lookahead because the notation has no negation.
+  'متحرك': '(?=[\\u{064B}-\\u{0650}])',
   // The letter that follows is not doubled, so this one is released rather than
   // merged into it.
   //

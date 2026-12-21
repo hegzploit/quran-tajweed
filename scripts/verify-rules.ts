@@ -382,6 +382,64 @@ const EXPECTATIONS: readonly Expectation[] = [
     exactlyOccurrences: 1,
     why: 'لام التعريف وبعدها لام مشددة ثم هاء ثم باء: ليست لام لفظ الجلالة، فهي شمسية',
   },
+  {
+    rule: 'madd-muttasil.1',
+    matches: ['2:6', '2:17', '2:19'],
+    // 2:21: the vocative yā is munfasil (madd-munfasil.5).
+    // 2:72: the alef before the sākin hamzah is its seat, and no madd is read.
+    avoids: ['2:21', '2:72'],
+    exactlyOccurrences: 1785,
+    why: 'ألف مدية بعد حرف مفتوح وبعدها همزة متحركة في الكلمة نفسها — مد متصل؛ وليس منه «يا» النداء ولا «ها» التنبيه',
+  },
+  {
+    rule: 'madd-muttasil.3',
+    matches: ['2:81', '4:4'],
+    avoids: ['35:43'],
+    exactlyOccurrences: 28,
+    why: 'ياء مدية بعد حرف مكسور وبعدها همزة في الكلمة نفسها؛ والياء التي هي كرسي الهمزة بعد ياء مشددة ليست حرف مد',
+  },
+  {
+    rule: 'madd-muttasil.5',
+    matches: ['2:13', '2:91', '2:154'],
+    avoids: ['2:21', '2:31'],
+    exactlyOccurrences: 73,
+    why: 'ألف بعد ياء أو هاء مفتوحة في وسط الكلمة وبعدها همزة — مد متصل، بخلاف «يا» و«ها» في أول الكلمة',
+  },
+  {
+    rule: 'madd-muttasil.6',
+    matches: ['69:19'],
+    avoids: ['2:21', '3:66'],
+    exactlyOccurrences: 1,
+    why: 'اسم الفعل «ها» بمعنى خذوا، والهمزة من بنيته — مد متصل',
+  },
+  {
+    rule: 'madd-muttasil.7',
+    matches: ['10:15', '16:90', '20:130', '30:8', '30:16', '42:51'],
+    avoids: ['1:1'],
+    exactlyOccurrences: 6,
+    why: 'ألف مدية وبعدها همزة مكسورة مرسومة تحت الياء في الكلمة نفسها — مد متصل',
+  },
+  {
+    rule: 'madd-munfasil.6',
+    matches: ['2:278', '3:130'],
+    avoids: ['2:275'],
+    exactlyOccurrences: 2,
+    why: 'الألف المرسومة واوًا وبعدها ألف لا تُقرأ، والهمزة أول الكلمة التالية — مد منفصل',
+  },
+  {
+    rule: 'madd-munfasil.7',
+    matches: ['2:26'],
+    avoids: ['33:53'],
+    exactlyOccurrences: 1,
+    why: 'ياء مدية محذوفة رسمًا مكتوبة ياءً صغيرة آخر الكلمة، والهمزة أول التالية — مد منفصل حكمًا',
+  },
+  {
+    rule: 'madd-munfasil.8',
+    matches: ['4:135', '18:16'],
+    avoids: ['1:1'],
+    exactlyOccurrences: 2,
+    why: 'واو مدية محذوفة رسمًا مكتوبة واوًا صغيرة، وبعدها ألف لا تُقرأ، والهمزة أول الكلمة التالية — مد منفصل حكمًا',
+  },
 ]
 
 let failures = 0

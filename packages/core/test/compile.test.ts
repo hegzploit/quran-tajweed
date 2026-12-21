@@ -133,6 +133,15 @@ describe('compiled behaviour', () => {
     expect(findIn(start, BA + FATHA + ' ' + HA + FATHA)).toHaveLength(0)
   })
 
+  it('anchors متحرك on a letter that carries a vowel or a tanwīn, not a sukūn', () => {
+    const voiced = `${BA} + متحرك`
+    expect(findIn(voiced, BA + FATHA)).toHaveLength(1)
+    expect(findIn(voiced, BA + KASRA)).toHaveLength(1)
+    expect(findIn(voiced, BA + FATHATAN)).toHaveLength(1)
+    expect(findIn(voiced, BA + SUKOON)).toHaveLength(0)
+    expect(findIn(voiced, BA)).toHaveLength(0)
+  })
+
   it('leaves a bare letter unguarded when the group is not a madd group', () => {
     // Only a group holding BOTH forms is read as a madd group; a group with just
     // the bare letter still matches it however it is vowelled.
