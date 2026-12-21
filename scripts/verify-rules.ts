@@ -256,9 +256,10 @@ const EXPECTATIONS: readonly Expectation[] = [
   },
   {
     rule: 'qalqalah-kubra.1',
-    matches: ['112:1', '112:2', '112:3', '112:4', '111:1'],
+    matches: ['112:1', '112:2', '112:3', '112:4', '111:1', '94:7', '96:19'],
     // Neither ends in a qalqalah letter.
     avoids: ['1:1', '1:7'],
+    exactlyOccurrences: 381,
     why: 'أَحَدٌ، ٱلصَّمَدُ، يُولَدْ، وَتَبَّ — حرف قلقلة في آخر الآية، والوقف على رؤوس الآي سنة',
   },
   {
@@ -439,6 +440,14 @@ const EXPECTATIONS: readonly Expectation[] = [
     avoids: ['1:1'],
     exactlyOccurrences: 2,
     why: 'واو مدية محذوفة رسمًا مكتوبة واوًا صغيرة، وبعدها ألف لا تُقرأ، والهمزة أول الكلمة التالية — مد منفصل حكمًا',
+  },
+  {
+    rule: 'qalqalah-kubra.2',
+    matches: ['2:200', '3:181', '13:20'],
+    // 42:2 ends in the letter name qāf, whose last letter is a sākin fāʾ.
+    avoids: ['42:2', '1:1'],
+    exactlyOccurrences: 40,
+    why: 'القاف المتحركة في آخر الآية تسكن للوقف فتُقلقل؛ وليس منها قاف فاتحة الشورى، فهي اسم حرف آخره فاء',
   },
 ]
 

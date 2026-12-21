@@ -424,3 +424,16 @@ small yāʾ or wāw at the end of a word before a hamzah (2:26; 4:135, 18:16).
 No other span moves. Every place a muttasil rule left is a `madd-munfasil.5`
 place, 2:72, or 35:43.
 
+## No qalqalah on the qāf that ends the opening of 42:2
+
+`qalqalah-kubra.1` took any qalqalah letter at the end of an āyah, and so took
+the qāf that ends the opening of 42:2. That qāf is a letter name, read *qāf*,
+and the reader stops on the sākin fāʾ of the name, which is not a qalqalah
+letter (Ghāyat al-Murīd 1/110). The rule was `disputed` for this one span.
+
+The qāf now has its own rule, `qalqalah-kubra.2`, which takes a qāf that carries
+a vowel or a tanwīn — every other qāf at the end of an āyah (40). `.1` keeps
+ط ب ج د as before, with a sukūn or bare, because 94:7, 94:8, 96:19 and 112:3
+end in one. 422 spans become 421, on both editions; no other span moves, and
+in the draws of the five schemes only 42:2 changes.
+

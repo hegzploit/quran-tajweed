@@ -3509,10 +3509,17 @@
     {
       "id": "qalqalah-kubra.1",
       "hukum": "qalqalah-kubra",
-      "case": "[ق ط ب ج د] + نهاية الآية",
+      "case": "[ط ب ج د] + نهاية الآية",
       "focus": [0, 0],
       "scope": "within-word",
-      "status": "disputed",
+      "status": "stable",
+      "corrections": [
+        {
+          "field": "case",
+          "was": "[ق ط ب ج د] + نهاية الآية",
+          "reason": "Matched the qāf that ends the opening of 42:2. That qāf is the name of a letter, read qāf, and the letter stopped on is the sākin fāʾ of the name, which has no qalqalah: the letters of the openings are read by their names, of three letters with a madd letter between and the third sākin (ʿAṭiyyah Qābil Naṣr, Ghāyat al-Murīd 1/110). The qāf leaves this rule; qalqalah-kubra.2 takes a qāf that carries a vowel, which is every other qāf at the end of an āyah (40)."
+        }
+      ],
       "needsReview": true,
       "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
       "label": {
@@ -3520,13 +3527,22 @@
       },
       "notes": {
         "ar": "القلقلة الكبرى تكون بالوقف على الحرف المتطرف، والوقف على رؤوس الآي سنة، فالحكم واقع في الغالب. ومن وصل الآية بما بعدها فلا قلقلة فيه إن كان الحرف متحركا. وقد اقتُصر على رؤوس الآي دون سائر الكلمات لأن الوقف في غيرها اختيار من القارئ لا يدل عليه الرسم."
+      }
+    },
+    {
+      "id": "qalqalah-kubra.2",
+      "hukum": "qalqalah-kubra",
+      "case": "ق + متحرك + نهاية الآية",
+      "focus": [0, 0],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "إذا جاءت القاف متحركة في آخر الآية"
       },
-      "disputed": {
-        "finding": "Fires on the qāf of the opening of 42:2, where the auditor holds there is no qalqala at all. Its reasoning, recorded as given: the opening is recited ʿayn sīn qāf, so the letter stopped on is the fāʾ of the name قاف, not the qāf — the qāf is the first letter of a three-letter name and is not sākin at the stop, and fāʾ is not a qalqala letter. The correct annotation is none. The auditor checked all 29 openings and found this the only instance: 50:1 and 38:1 correctly stay silent because they continue into more text. Same class as the madd-lazim-harfi.1 finding — the engine reading a letter NAME as if it were a letter. One false span in the muṣḥaf, out of 422 the rule emits; the other 421 are not in question. Unresolved pending a human scholar. Narrowing the pattern would be writing a rule, which is not done here.",
-        "raised_by": "integration audit, 2026-09-12; all 29 openings checked",
-        "occurrences": [
-          "42:2"
-        ]
+      "notes": {
+        "ar": "فُصلت القاف عن qalqalah-kubra.1 لأن فاتحة 42:2 تنتهي بقاف لا حركة عليها، وهي اسم الحرف «قاف»، فالموقوف عليه الفاء ولا قلقلة. والقاف في سائر رؤوس الآي متحركة في الرسم، فتسكن للوقف وتُقلقل. المصدر: غاية المريد لعطية قابل نصر 1/110، وهداية القاري للمرصفي 1/84."
       }
     },
     {

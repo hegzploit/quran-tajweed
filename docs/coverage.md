@@ -89,7 +89,7 @@ These are missing from the corpus entirely — not disabled, not partial, missin
 
   Ayah endings are different, and they *are* annotated: stopping at the end of
   an ayah is sunnah and the normal way to recite, so the ruling actually happens
-  there. That is `qalqalah-kubra`, 422 ayahs — أَحَدٌ، ٱلصَّمَدُ، وَتَبَّ. A reciter
+  there. That is `qalqalah-kubra`, 421 ayahs — أَحَدٌ، ٱلصَّمَدُ، وَتَبَّ. A reciter
   who joins one ayah into the next would not pronounce it on a vowelled letter,
   which is why the rule covers ayah ends only, and not every place a reciter
   might choose to stop.
