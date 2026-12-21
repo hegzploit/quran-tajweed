@@ -123,7 +123,6 @@ text.
 | Print | Scheme | Places | Why |
 | --- | --- | --- | --- |
 | rāʾ with ḍammatān at the end of an āyah after a kasrah or a yāʾ sākinah | not coloured | 103 | light when stopped on, like ٱلۡمَصِيرُ below; `raa-tafkheem.8` covers only the heavy ones after a fatḥah, ḍammah, alef or wāw |
-| rāʾ sākinah after hamzat al-waṣl blue (وَٱرۡحَمۡنَآ) | not coloured | — | `raa-tafkheem.4` is disabled |
 | rāʾ at the end of an āyah after a yāʾ sākinah black (ٱلۡمَصِيرُ) | blue | — | the print reads the stop (tarqīq for waqf); the corpus reads the rāʾ with its vowel |
 | the small yāʾ of يَسۡتَحۡيِۦٓ red | not coloured | 3 (2:26, 4:135, 18:16) | no madd ruling on a small wāw or yāʾ with maddah that is not a ṣilah |
 | a madd at the end of an āyah red when the next āyah begins with a hamzah (زَكَرِيَّآ ۝ إِذۡ) | not coloured | — | the corpus does not read across āyāt |

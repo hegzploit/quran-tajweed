@@ -1209,12 +1209,18 @@
     {
       "id": "raa-tafkheem.4",
       "hukum": "raa-tafkheem",
-      "case": "همزة وصل + رْ",
+      "case": "ٱ + رْ",
       "focus": [1, 1],
       "scope": "within-word",
-      "status": "disabled",
-      "gap": "unsupported-token",
-      "statusReason": "The rule refers to hamzat wasl by name as a group of its own. The notation has named tokens only for الألف الخنجرية, واو صغيرة and ياء صغيرة.",
+      "status": "stable",
+      "needsReview": true,
+      "corrections": [
+        {
+          "field": "case",
+          "was": "همزة وصل + رْ",
+          "reason": "The rule named hamzat al-wasl in words, which the notation has no token for, so it was disabled and matched nothing. The normalised text keeps ٱ apart from a plain alef, so the letter itself says it. Atiyyah Qabil Nasr (Ghayat al-Murid 1/167) and Faryal al-Abd (al-Mizan 1/104) rule this raa heavy: the kasrah before it is on the hamzah of a start or on the end of the word before, and so is incidental or separate."
+        }
+      ],
       "label": {
         "ar": "إذا كانت الراء ساكنة وقبلها همزة وصل"
       },

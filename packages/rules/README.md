@@ -13,7 +13,7 @@ npm install @quran.ws/tajweed-rules
 import corpus from '@quran.ws/tajweed-rules'
 
 corpus.riwayah // 'hafs-an-asim'
-corpus.rules.filter((rule) => rule.status === 'stable').length // 180
+corpus.rules.filter((rule) => rule.status === 'stable').length // 181
 ```
 
 ## Shape
@@ -57,7 +57,7 @@ Quranic annotation marks are always allowed between groups, in every scope.
 
 ## Status, and why disabled rules ship anyway
 
-180 rules are `stable`. 16 are `disabled` — published, but not matched by
+181 rules are `stable`. 15 are `disabled` — published, but not matched by
 default.
 
 They are kept rather than deleted because a silently missing rule looks exactly
@@ -72,7 +72,6 @@ what the CASE notation cannot yet say:
 | `unsupported-negation` | 2 | `وليس بعده ألف` — a rule defined by what does *not* follow |
 | `needs-rule-composition` | 2 | "any letter ruled tafkheem" — depends on other rules' results |
 | `not-a-pattern` | 2 | Prose naming specific words at specific places |
-| `unsupported-token` | 1 | Hamzat wasl as a named group |
 
 Together, this table is the to-do list for the next version of the notation,
 not a list of bugs.

@@ -372,8 +372,22 @@ before a closing bracket. No pattern changed. Both editions move the same way:
 The removed spans are the misreadings above, or the same rāʾ found from a
 different start. One heavy rāʾ is lost: لَّٱرۡتَابَ (29:48) was claimed only because
 the stray wildcard stepped over its hamzat al-waṣl. A rāʾ after hamzat al-waṣl
-is `raa-tafkheem.4`, which stays disabled until the notation can name that
-letter; وَٱرۡحَمۡنَآ (2:286) is the same case and was never claimed.
+is `raa-tafkheem.4`, which was then disabled; it now claims this place and
+2:286 (see below).
 
 Found by reading the Dār al-Maʿrifa muṣḥaf against its colour scheme: the print
 colours every one of these rāʾs.
+
+## A rāʾ sākinah after hamzat al-waṣl is heavy
+
+`raa-tafkheem.4` named hamzat al-waṣl in words, as `همزة وصل`, and the notation
+has no such token, so the rule was disabled and matched nothing. The normalised
+text keeps `ٱ` apart from a plain alef, so the letter can be written as itself:
+`ٱ + رْ`. The rule now matches 51 rāʾs in 50 āyāt, on both editions, and no other
+span moves.
+
+The kasrah before such a rāʾ is never its own: in a start it is on the hamzah
+of the start, and in joining it is on the end of the word before. Both make the
+rāʾ heavy (Ghāyat al-Murīd 1/167, al-Mīzān 1/104). The Dār al-Maʿrifa prints
+colour every one of these rāʾs.
+

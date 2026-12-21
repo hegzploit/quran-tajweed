@@ -101,7 +101,7 @@ These are missing from the corpus entirely — not disabled, not partial, missin
 
 ## Disabled within covered areas
 
-16 more rules exist in the corpus but are disabled, because the CASE notation
+15 more rules exist in the corpus but are disabled, because the CASE notation
 cannot express them yet. Two of those are the rules that would identify the راء
 in فِرْق and the two places of الإظهار المطلق. See
 [packages/rules/README.md](../packages/rules/README.md).

@@ -354,6 +354,13 @@ const EXPECTATIONS: readonly Expectation[] = [
     exactlyOccurrences: 188,
     why: 'لِبَعۡضٍ، بَعۡضٖ — حرف الاستعلاء المنون بالكسر في مرتبة المكسور',
   },
+  {
+    rule: 'raa-tafkheem.4',
+    matches: ['2:40', '2:43', '2:286', '29:48'],
+    avoids: ['1:1', '112:1'],
+    exactlyOccurrences: 51,
+    why: 'وَٱرۡكَعُواْ، وَٱرۡحَمۡنَآۚ — الراء الساكنة بعد همزة الوصل مفخمة، لأن الكسر قبلها عارض أو منفصل',
+  },
 ]
 
 let failures = 0
