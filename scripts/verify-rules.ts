@@ -368,6 +368,20 @@ const EXPECTATIONS: readonly Expectation[] = [
     exactlyOccurrences: 4,
     why: 'همزة الاستفهام على لام التعريف المدغمة: الألف المبدلة من همزة الوصل يمد لها مدًّا لازمًا على وجه الإبدال',
   },
+  {
+    rule: 'laam-shamsiyyah.5',
+    matches: ['6:32', '6:143', '6:144'],
+    avoids: ['1:1', '2:2'],
+    exactlyOccurrences: 3,
+    why: 'لام التعريف بعد لام الابتداء أو بعد الألف المبدلة من همزة الوصل، وبعدها حرف شمسي: تُكتب ولا تُلفظ',
+  },
+  {
+    rule: 'laam-shamsiyyah.6',
+    matches: ['77:31'],
+    avoids: ['1:1', '6:32'],
+    exactlyOccurrences: 1,
+    why: 'لام التعريف وبعدها لام مشددة ثم هاء ثم باء: ليست لام لفظ الجلالة، فهي شمسية',
+  },
 ]
 
 let failures = 0

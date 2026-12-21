@@ -4096,6 +4096,38 @@
       "notes": {
         "ar": "إذا دخلت لام الجر على المعرَّف بأل حُذفت همزة الوصل من الرسم، فتلي لامُ التعريف لامَ الجر مباشرة. وحكمها حكم لام التعريف: تُكتب ولا تُلفظ إذا جاء بعدها حرف شمسي."
       }
+    },
+    {
+      "id": "laam-shamsiyyah.5",
+      "hukum": "laam-shamsiyyah",
+      "case": "[لَ ا] + لْ + [تّ ثّ دّ ذّ رّ زّ سّ شّ صّ ضّ طّ ظّ نّ]",
+      "focus": [1, 1],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "لام التعريف بعد لام الابتداء أو بعد همزة الاستفهام، وبعدها حرف شمسي"
+      },
+      "notes": {
+        "ar": "لا تُرسم همزة الوصل في هذه الكلمات، فتلي لامُ التعريف لامَ الابتداء (6:32) أو الألفَ المبدلة (6:143 و6:144). وحكمها حكم لام التعريف: تُكتب ولا تُلفظ إذا جاء بعدها حرف شمسي. المصدر: غاية المريد لعطية قابل نصر 1/84."
+      }
+    },
+    {
+      "id": "laam-shamsiyyah.6",
+      "hukum": "laam-shamsiyyah",
+      "case": "ٱ + لْ + لّ + هَ + ب",
+      "focus": [1, 1],
+      "scope": "within-word",
+      "status": "stable",
+      "needsReview": true,
+      "statusReason": "Authored for this corpus rather than inherited from the source. The pattern was derived from the text and pinned to passages whose ruling is not in dispute (see scripts/verify-rules.ts), but it has not been signed off by a qualified reviewer.",
+      "label": {
+        "ar": "لام التعريف في الكلمة الأخيرة من 77:31"
+      },
+      "notes": {
+        "ar": "هي اللام بعدها لام مشددة ثم هاء مفتوحة ثم باء، فليست من لفظ الجلالة. وفُصلت لأن laam-shamsiyyah.2 تترك كل لام بعدها لام مشددة وهاء. المصدر: غاية المريد لعطية قابل نصر 1/84."
+      }
     }
   ]
 }

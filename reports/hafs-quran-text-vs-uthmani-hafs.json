@@ -91,10 +91,10 @@
     ]
   },
   "rules": {
-    "compiled": 193,
+    "compiled": 195,
     "spans": {
-      "reference": 180142,
-      "other": 180144
+      "reference": 180146,
+      "other": 180148
     },
     "matchingDifferently": [
       {
