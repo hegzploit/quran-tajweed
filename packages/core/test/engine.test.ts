@@ -216,6 +216,14 @@ describe('focus', () => {
     expect(focus.endsWith('و')).toBe(true)
   })
 
+  it('narrows المد اللازم المخفف to its alef, though the rule is written as the whole word', () => {
+    for (const reference of ['10:51', '10:91']) {
+      const text = ayah(reference)
+      const span = engine.analyze(text).find((s) => s.ruleId === 'madd-lazim-kalimi-mukhaffaf.1')!
+      expect([...text].slice(span.focusStart, span.focusEnd).join('')).toBe('\u{0627}\u{0653}')
+    }
+  })
+
   it('is the whole span for a rule without a focus', () => {
     for (const span of engine.analyze(text)) {
       const rule = typed.rules.find((r) => r.id === span.ruleId)!

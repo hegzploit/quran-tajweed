@@ -3698,7 +3698,8 @@
     {
       "id": "madd-lazim-kalimi-mukhaffaf.1",
       "hukum": "madd-lazim-kalimi-mukhaffaf",
-      "case": "[ءَآلۡـَٰٔنَ]",
+      "case": "ءَ + آ + لۡـَٰٔنَ",
+      "focus": [1, 1],
       "scope": "within-word",
       "matchAgainst": "original",
       "status": "stable",
@@ -3709,7 +3710,14 @@
       },
       "notes": {
         "ar": "لا يقع هذا في القرآن إلا في كلمة ءَآلۡـَٰٔنَ في موضعين من سورة يونس (٥١ و٩١)، والرسم فيهما متطابق حرفا بحرف. وقد جُعلت القاعدة على اللفظ نفسه لا على وصف بنيته، لأن الوصف البنيوي يشمل معه فواتح السور وكلمات مد الفرق، وهي أحكام أخرى."
-      }
+      },
+      "corrections": [
+        {
+          "field": "case",
+          "was": "[ءَآلۡـَٰٔنَ]",
+          "reason": "The whole word was one group, so the focus, the letter the ruling is on, was the whole word, and every letter of it was coloured as the madd. It is now three groups; the match is unchanged and the focus is the alef alone, with its maddah."
+        }
+      ]
     },
     {
       "id": "madd-lazim-harfi.1",

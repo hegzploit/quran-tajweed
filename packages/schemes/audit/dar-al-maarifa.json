@@ -25,12 +25,13 @@
   },
   "classes": {
     "madd-lazim": {
-      "checked": 12,
+      "checked": 14,
       "surahs": [
         1,
         2,
         5,
         6,
+        10,
         16,
         19,
         24,
@@ -112,10 +113,23 @@
           "ayah": "89:18",
           "word": "تَحَٰٓضُّونَ",
           "verdict": "agree"
+        },
+        {
+          "page": 214,
+          "ayah": "10:51",
+          "word": "ءَآلۡـَٰٔنَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 219,
+          "ayah": "10:91",
+          "word": "ءَآلۡـَٰٔنَ",
+          "verdict": "agree"
         }
       ],
       "notes": [
-        "A madd written as a small alef over its letter (6:80, 16:27, 24:41, 37:1, 67:19 and 89:18, all six places) is dark red alone, with its maddah: the letter under it keeps its ink or the colour of its own ruling."
+        "A madd written as a small alef over its letter (6:80, 16:27, 24:41, 37:1, 67:19 and 89:18, all six places) is dark red alone, with its maddah: the letter under it keeps its ink or the colour of its own ruling.",
+        "In 10:51 and 10:91 the alef and its maddah are dark red, and no other letter of the word is. The small alef after the hamza is ochre in the print and uncoloured here (madd-badal)."
       ]
     },
     "madd-wajib": {

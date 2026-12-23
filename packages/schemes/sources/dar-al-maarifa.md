@@ -134,5 +134,5 @@ compiler was fixed to read `ــُــ` as one letter (`docs/divergences.md`).
 ## Not yet checked
 
 The sample is nine pages in nine sūrahs (see the audit). Not yet compared:
-the seven alefs, the saktāt, the madd of ءَآلۡـَٰٔنَ, the rāʾ of فِرۡقٖ and مِصۡرَ, and
+the seven alefs, the saktāt, the rāʾ of فِرۡقٖ and مِصۡرَ, and
 madd al-līn at a stop, which the print may colour orange and the scheme does not.

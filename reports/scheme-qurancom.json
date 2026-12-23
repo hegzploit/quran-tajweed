@@ -9,7 +9,7 @@
  },
  "disagreements": {
   "madda-normal → —": {
-   "letters": 418,
+   "letters": 420,
    "ayahs": [
     "2:29",
     "2:61",
@@ -155,7 +155,9 @@
     "10:30",
     "10:38",
     "10:50",
+    "10:51",
     "10:56",
+    "10:91",
     "10:104",
     "11:13",
     "11:27",
@@ -1345,14 +1347,6 @@
     "44:33"
    ]
   },
-  "— → madda-necessary": {
-   "letters": 5,
-   "ayahs": [
-    "10:51",
-    "10:91",
-    "93:7"
-   ]
-  },
   "madda-obligatory → slnt": {
    "letters": 4,
    "ayahs": [
@@ -1385,13 +1379,6 @@
     "47:4"
    ]
   },
-  "madda-normal → madda-necessary": {
-   "letters": 2,
-   "ayahs": [
-    "10:51",
-    "10:91"
-   ]
-  },
   "iqlab → —": {
    "letters": 2,
    "ayahs": [
@@ -1420,6 +1407,12 @@
    "letters": 1,
    "ayahs": [
     "44:33"
+   ]
+  },
+  "— → madda-necessary": {
+   "letters": 1,
+   "ayahs": [
+    "93:7"
    ]
   }
  }
