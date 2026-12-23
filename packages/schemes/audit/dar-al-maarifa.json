@@ -25,13 +25,19 @@
   },
   "classes": {
     "madd-lazim": {
-      "checked": 6,
+      "checked": 12,
       "surahs": [
         1,
         2,
         5,
+        6,
+        16,
         19,
-        42
+        24,
+        37,
+        42,
+        67,
+        89
       ],
       "diverge": 0,
       "checks": [
@@ -70,7 +76,46 @@
           "ayah": "42:2",
           "word": "عٓسٓقٓ",
           "verdict": "agree"
+        },
+        {
+          "page": 137,
+          "ayah": "6:80",
+          "word": "أَتُحَٰٓجُّوٓنِّي",
+          "verdict": "agree"
+        },
+        {
+          "page": 270,
+          "ayah": "16:27",
+          "word": "تُشَٰٓقُّونَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 355,
+          "ayah": "24:41",
+          "word": "صَٰٓفَّٰتٖۖ",
+          "verdict": "agree"
+        },
+        {
+          "page": 446,
+          "ayah": "37:1",
+          "word": "وَٱلصَّٰٓفَّٰتِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 563,
+          "ayah": "67:19",
+          "word": "صَٰٓفَّٰتٖ",
+          "verdict": "agree"
+        },
+        {
+          "page": 593,
+          "ayah": "89:18",
+          "word": "تَحَٰٓضُّونَ",
+          "verdict": "agree"
         }
+      ],
+      "notes": [
+        "A madd written as a small alef over its letter (6:80, 16:27, 24:41, 37:1, 67:19 and 89:18, all six places) is dark red alone, with its maddah: the letter under it keeps its ink or the colour of its own ruling."
       ]
     },
     "madd-wajib": {
@@ -172,13 +217,17 @@
       ]
     },
     "madd-jaiz": {
-      "checked": 11,
+      "checked": 17,
       "surahs": [
         2,
         4,
         5,
         9,
+        13,
+        26,
+        32,
         42,
+        55,
         114
       ],
       "diverge": 0,
@@ -248,7 +297,46 @@
           "ayah": "2:2",
           "word": "فِيهِۛ",
           "verdict": "agree"
+        },
+        {
+          "page": 31,
+          "ayah": "2:197",
+          "word": "ٱلۡأَلۡبَٰبِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 255,
+          "ayah": "13:43",
+          "word": "ٱلۡكِتَٰبِ",
+          "verdict": "agree"
+        },
+        {
+          "page": 371,
+          "ayah": "26:94",
+          "word": "وَٱلۡغَاوُۥنَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 376,
+          "ayah": "26:224",
+          "word": "ٱلۡغَاوُۥنَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 416,
+          "ayah": "32:18",
+          "word": "يَسۡتَوُۥنَ",
+          "verdict": "agree"
+        },
+        {
+          "page": 531,
+          "ayah": "55:3",
+          "word": "ٱلۡإِنسَٰنَ",
+          "verdict": "agree"
         }
+      ],
+      "notes": [
+        "A madd at a stop written as a small alef (55 places) or a small wāw (26:94, 26:224, 32:18) is orange alone: the letter under it keeps its ink or the colour of its own ruling. All 58 places were read in this copy, one word each; six of them are listed here."
       ]
     },
     "madd-2": {

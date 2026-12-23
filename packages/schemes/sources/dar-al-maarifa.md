@@ -103,8 +103,8 @@ tanween of هُدٗى مِّن. Classes with `marks: true` do the same: where th
 ruling's focus starts on a mark, the span starts there and the letter keeps the
 page's ink.
 
-- `madd-2` and `madd-wajib` colour the small alef, wāw or yāʾ and its maddah
-  (أُوْلَٰٓئِكَ: the ٰٓ alone is red);
+- `madd-2`, `madd-wajib`, `madd-lazim` and `madd-jaiz` colour the small alef,
+  wāw or yāʾ and its maddah (أُوْلَٰٓئِكَ: the ٰٓ alone is red);
 - `ghunnah-tanween` colours the tanween of ikhfāʾ or iqlāb green;
 - `idgham-tanween` colours the tanween of idghām grey. The print draws that
   tanween as two strokes, one grey and one black; the text has one character

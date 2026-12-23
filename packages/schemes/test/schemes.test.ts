@@ -13,7 +13,10 @@ import { join } from 'node:path'
 import { describe, expect, it } from 'vitest'
 
 import corpus from '../../rules/rules.json' with { type: 'json' }
+import { Tajweed } from '../../core/src/engine.js'
+import { applyScheme } from '../../core/src/scheme.js'
 import type { Corpus } from '../../core/src/types.js'
+import { edition } from '../../core/test/fixtures.js'
 import { loadSchemes, schemeProblems, schemesDir } from '../../../scripts/validate-schemes.js'
 
 const typed = corpus as unknown as Corpus
@@ -39,3 +42,22 @@ for (const [file, scheme] of schemes) {
     })
   })
 }
+
+describe('Dār al-Maʿrifa', () => {
+  const engine = new Tajweed(typed)
+
+  // The print colours a small alef or a small wāw alone. The letter it is written over stays in ink,
+  // or in the colour of its own ruling. A madd letter written in full is coloured whole.
+  it.each(['dar-al-maarifa.json', 'dar-al-maarifa-tahfeez.json'])('%s colours the madd letter, not the letter under it', (file) => {
+    for (const [reference, classId, letters] of [
+      ['37:1', 'madd-lazim', '\u{0670}\u{0653}'],
+      ['13:43', 'madd-jaiz', '\u{0670}'],
+      ['26:224', 'madd-jaiz', '\u{06E5}'],
+      ['1:7', 'madd-lazim', '\u{0627}\u{0653}'],
+    ] as const) {
+      const text = edition.ayahs[reference]!
+      const drawn = applyScheme(text, engine.analyze(text), schemes.get(file)!).filter((span) => span.classId === classId)
+      expect(drawn.map((span) => [...text].slice(span.start, span.end).join('')), reference).toEqual([letters])
+    }
+  })
+})

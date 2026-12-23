@@ -28,6 +28,7 @@
         "madd-lazim-kalimi-mukhaffaf",
         "madd-lazim-harfi"
       ],
+      "marks": true,
       "audit": "audit/dar-al-maarifa.json#madd-lazim"
     },
     {
@@ -57,6 +58,7 @@
       "hukums": [
         "madd-arid-lissukoon"
       ],
+      "marks": true,
       "audit": "audit/dar-al-maarifa.json#madd-jaiz"
     },
     {
